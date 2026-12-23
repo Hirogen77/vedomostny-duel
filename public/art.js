@@ -4,8 +4,13 @@ export const face = (i, bot) => `<span class="av" style="--c:var(--c${i});--on:v
 export const HERO = '<img class="hero" src="img/hero.webp" width="1536" height="1024" alt="Dve sochy hláv proti sebe, modrá a červená, medzi nimi svieti pohár" fetchpriority="high">';
 
 const ORDER = ['Zemepis', 'Slovensko', 'Dejiny', 'Literatúra', 'Film a seriály', 'Hudba', 'Šport', 'Veda a technika', 'Príroda', 'Ľudské telo a zdravie', 'Slová a jazyk', 'Umenie a architektúra', 'Mytológia a náboženstvo', 'Jedlo a nápoje', 'Vesmír', 'Osobnosti', 'Matematika a logika', 'pohár'];
-export const icon = name => { const i = Math.max(0, ORDER.indexOf(name)); return `<i class="ob" style="background-position:${i % 6 * 20}% ${Math.floor(i / 6) * 50}%" aria-hidden="true"></i>`; };
-export const preload = () => ['ikony', 'p0', 'p1', 'p2', 'p3', 'p4', 'p5'].forEach(n => { new Image().src = `img/${n}.webp`; });
+// Druhý hárok: kategórie 18 až 27 a dve rezervné ikony.
+const ORDER2 = ['Zvieratá', 'Dom a záhrada', 'Doprava a autá', 'Počítače a internet', 'Hry a hračky', 'Rozprávky a komiksy', 'Značky a firmy', 'Sviatky a tradície', 'Cestovanie a pamiatky', 'Cudzie jazyky', 'Peniaze', 'Stroje'];
+export const icon = name => {
+  const k = ORDER2.indexOf(name), i = Math.max(0, k < 0 ? ORDER.indexOf(name) : k);
+  return `<i class="ob${k < 0 ? '' : ' ob2'}" style="background-position:${i % 6 * 20}% ${Math.floor(i / 6) * (k < 0 ? 50 : 100)}%" aria-hidden="true"></i>`;
+};
+export const preload = () => ['ikony', 'ikony2', 'p0', 'p1', 'p2', 'p3', 'p4', 'p5'].forEach(n => { new Image().src = `img/${n}.webp`; });
 
 const svg = (d, c = 'ic') => `<svg class="${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 export const UI = {

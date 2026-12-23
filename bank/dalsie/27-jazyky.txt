@@ -1,0 +1,33 @@
+# Cudzie jazyky
+@t latinský výraz a význam | Čo znamená latinský výraz {}? | Ktorý latinský výraz znamená: {}?
+carpe diem=užívaj dňa;veni, vidi, vici=prišiel som, videl som, zvíťazil som;alea iacta est=kocky sú hodené;cogito ergo sum=myslím, teda som;errare humanum est=mýliť sa je ľudské;in vino veritas=vo víne je pravda;per aspera ad astra=cez prekážky ku hviezdam;ad hoc=na tento účel;status quo=súčasný stav;pro forma=len naoko;alma mater=univerzita, matka živiteľka;persona non grata=nežiaduca osoba;nota bene=dobre si všimni;et cetera=a tak ďalej;ave=buď pozdravený;pax=mier;terra incognita=neznáma zem;perpetuum mobile=večný pohyb;tabula rasa=nepopísaná tabuľa;memento mori=pamätaj na smrť;curriculum vitae=životopis;quo vadis=kam ideš;sine qua non=nevyhnutná podmienka;ultima ratio=posledný prostriedok;mens sana in corpore sano=v zdravom tele zdravý duch;repetitio mater studiorum=opakovanie matka múdrosti;vox populi=hlas ľudu;casus belli=dôvod na vojnu;de iure=podľa práva;de facto=v skutočnosti;homo homini lupus=človek človeku vlkom;panem et circenses=chlieb a hry
+@t výraz v slovenčine a jazyk pôvodu | Z ktorého jazyka pochádza slovo {}? | -
+futbal=angličtina;šnúra=nemčina;pizza=taliančina;robot=čeština;sauna=fínčina;jogurt=turečtina;tsunami=japončina;kakao=jazyk Aztékov;guláš=maďarčina;garáž=francúzština;algebra=arabčina;siesta=španielčina;filozofia=gréčtina;víkend=angličtina;kindžal=kaukazské jazyky;džungľa=hindčina;ombudsman=švédčina;fjord=nórčina;bumerang=jazyk austrálskych domorodcov;kajak=inuitčina;gejša=japončina;samovar=ruština;trema=taliančina;blic=nemčina;omeleta=francúzština;karavána=perzština;tajfún=čínština;sputnik=ruština;bonbón=francúzština;špagety=taliančina;hurikán=karibské jazyky
+@t fráza a jazyk s významom | Čo znamená cudzojazyčná fráza {}? | -
+Guten Morgen=dobré ráno;Danke schön=pekne ďakujem;Auf Wiedersehen=dovidenia;Bonjour=dobrý deň po francúzsky;Merci beaucoup=veľmi pekne ďakujem;S’il vous plaît=prosím;Buongiorno=dobrý deň po taliansky;Grazie mille=tisícnásobná vďaka;Hasta luego=zatiaľ dovidenia;Por favor=prosím po španielsky;Te amo=ľúbim ťa;Je t’aime=milujem ťa po francúzsky;Ich liebe dich=milujem ťa po nemecky;Köszönöm=ďakujem po maďarsky;Dziękuję=ďakujem po poľsky;Spasibo=ďakujem po rusky;Obrigado=ďakujem po portugalsky;Arigató=ďakujem po japonsky;Bon appétit=dobrú chuť;Guten Appetit=dobrú chuť po nemecky;Wie geht es dir?=ako sa máš;¿Cómo estás?=ako sa máš po španielsky;C’est la vie=taký je život;Déjà vu=už videné;Prost=na zdravie po nemecky;Salud=na zdravie po španielsky;Kippis=na zdravie po fínsky;Kampai=na zdravie po japonsky;Sprechen Sie Deutsch?=hovoríte po nemecky?;Do you speak English?=hovoríte po anglicky?;Jó napot=dobrý deň po maďarsky;Dzień dobry=dobrý deň po poľsky;Dobar dan=dobrý deň po chorvátsky;Kaliméra=dobré ráno po grécky;Tschüss=ahoj na rozlúčku;Arrivederci=dovidenia po taliansky;Au revoir=dovidenia po francúzsky;Do svidanija=dovidenia po rusky;Shalom=pokoj, hebrejský pozdrav;Merhaba=ahoj po turecky;Aloha=havajský pozdrav;Namasté=indický pozdrav
+@t anglická skratka a význam | Čo znamená v angličtine skratka {}? | Ktorá anglická skratka znamená: {}?
+ASAP=čo najskôr;BTW=mimochodom;LOL=nahlas sa smejem;OMG=preboha;FYI=pre tvoju informáciu;DIY=urob si sám;RIP=odpočívaj v pokoji;VIP=veľmi dôležitá osoba;PS=dodatok k listu;ETA=predpokladaný čas príchodu;AKA=známy aj ako;BRB=hneď som späť;IMHO=podľa môjho skromného názoru;TBA=bude oznámené;CEO=výkonný riaditeľ;FOMO=strach, že o niečo prídem;TGIF=vďakabohu, je piatok;P.M.=popoludní;A.M.=dopoludnia;UFO=neidentifikovaný lietajúci objekt
+@t idióm a význam | Čo znamená anglický idióm „{}“? | Ktorý anglický idióm znamená: {}?
+It’s raining cats and dogs=leje ako z krhly;piece of cake=hračka, veľmi ľahká vec;break a leg=zlom väz;once in a blue moon=raz za uhorský rok;spill the beans=prezradiť tajomstvo;under the weather=necítiť sa dobre;hit the sack=ísť spať;cost an arm and a leg=stáť majland;when pigs fly=keď naprší a uschne;let the cat out of the bag=vykecať tajomstvo nechtiac;bite the bullet=zahryznúť do kyslého jablka;couch potato=povaľač pri televízore;the last straw=posledná kvapka;kill two birds with one stone=zabiť dve muchy jednou ranou;call it a day=skončiť s prácou na dnes;cold feet=dostať strach tesne pred akciou;black sheep=čierna ovca rodiny;pull someone’s leg=robiť si z niekoho žarty;on cloud nine=v siedmom nebi;an apple a day keeps the doctor away=jablko denne lekára vyženie
+@t jazyk a písmo alebo krajina | Kde sa hovorí najmä jazykom {}? | -
+portugalčina=Brazília;hebrejčina=Izrael;flámčina=Belgicko;katalánčina=Barcelona a okolie;gaelčina=Írsko;amharčina=Etiópia;farsí=Irán;urdčina=Pakistan;swahilčina=východná Afrika;kečuánčina=Peru a Bolívia;maorčina=Nový Zéland;baskičtina=sever Španielska a juh Francúzska;tagalog=Filipíny;khmérčina=Kambodža;bengálčina=Bangladéš;afrikánčina=Južná Afrika;mandarínčina=Čína;gréčtina=Cyprus
+@s | Ktorý jazyk patrí medzi {}? | Medzi aké jazyky patrí {}? | Ktorý jazyk NEPATRÍ medzi {}?
+slovanské:slovenčina;poľština;ruština;bulharčina;slovinčina;ukrajinčina
+románske:taliančina;francúzština;španielčina;rumunčina;katalánčina
+germánske:nemčina;švédčina;holandčina;angličtina;islandčina
+ugrofínske:maďarčina;fínčina;estónčina
+keltské:írčina;waleština;bretónčina
+@q
+Ktorý jazyk má na svete najviac rodených hovoriacich?|mandarínska čínština|angličtina|španielčina|hindčina
+Ako sa volá najznámejší umelo vytvorený medzinárodný jazyk?|esperanto|latinčina|klingónčina|sanskrit
+Kto vytvoril esperanto?|Ludwik Zamenhof|J. R. R. Tolkien|Noam Chomsky|Ľudovít Štúr
+Ako sa volá písmo, ktorým sa píše po rusky?|azbuka|latinka|alfabeta|hlaholika
+Ktoré písmeno má nemecká abeceda navyše?|ß|ř|ł|ñ
+Ktoré písmeno je typické pre češtinu?|ř|ł|ß|ø
+Ktoré písmeno je typické pre poľštinu?|ł|ř|ß|ñ
+Ktoré písmeno je typické pre španielčinu?|ñ|ř|ł|ß
+Koľko písmen má anglická abeceda?|26|24|28|46
+Koľko písmen má slovenská abeceda?|46|26|42|33
+Koľko úradných jazykov má Európska únia?|24|27|12|30
+Ktorým smerom sa píše po arabsky?|sprava doľava|zľava doprava|zdola nahor|odstredu
+Ako sa volajú tri japonské sústavy písma?|kandži, hiragana, katakana|azbuka, latinka, hlaholika|alfa, beta, gama|sumo, džudo, karate

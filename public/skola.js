@@ -3,7 +3,7 @@
 export const PREDMETY = {
   sjl: { nazov: 'Slovenský jazyk', kratko: 'Slovenčina', od: 1, do: 9, ikona: 'Slová a jazyk' },
   mat: { nazov: 'Matematika', od: 1, do: 9, ikona: 'Matematika a logika' },
-  anj: { nazov: 'Anglický jazyk', kratko: 'Angličtina', od: 3, do: 9, ikona: 'Slová a jazyk' },
+  anj: { nazov: 'Anglický jazyk', kratko: 'Angličtina', od: 3, do: 9, ikona: 'Cudzie jazyky' },
   pvo: { nazov: 'Prvouka', od: 1, do: 2, ikona: 'Príroda' },
   pda: { nazov: 'Prírodoveda', od: 3, do: 4, ikona: 'Príroda' },
   vla: { nazov: 'Vlastiveda', od: 3, do: 4, ikona: 'Slovensko' },
@@ -13,14 +13,14 @@ export const PREDMETY = {
   fyz: { nazov: 'Fyzika', od: 6, do: 9, ikona: 'Vesmír' },
   che: { nazov: 'Chémia', od: 7, do: 9, ikona: 'Veda a technika' },
   obn: { nazov: 'Občianska náuka', kratko: 'Občianska', od: 6, do: 9, ikona: 'Osobnosti' },
-  inf: { nazov: 'Informatika', od: 3, do: 8, ikona: 'Veda a technika' },
+  inf: { nazov: 'Informatika', od: 3, do: 8, ikona: 'Počítače a internet' },
   etv: { nazov: 'Etická výchova', kratko: 'Etická', od: 1, do: 9, ikona: 'Osobnosti', vychova: true },
   nab: { nazov: 'Náboženská výchova', kratko: 'Náboženská', od: 1, do: 9, ikona: 'Literatúra', vychova: true },
   hud: { nazov: 'Hudobná výchova', kratko: 'Hudobná', od: 1, do: 8, ikona: 'Hudba', vychova: true },
   vyt: { nazov: 'Výtvarná výchova', kratko: 'Výtvarná', od: 1, do: 9, ikona: 'Umenie a architektúra', vychova: true },
   tev: { nazov: 'Telesná výchova', kratko: 'Telesná', od: 1, do: 9, ikona: 'Šport', vychova: true },
-  pvc: { nazov: 'Pracovné vyučovanie', kratko: 'Pracovné', od: 3, do: 4, ikona: 'Veda a technika', vychova: true },
-  thd: { nazov: 'Technika', od: 5, do: 9, ikona: 'Veda a technika', vychova: true },
+  pvc: { nazov: 'Pracovné vyučovanie', kratko: 'Pracovné', od: 3, do: 4, ikona: 'Dom a záhrada', vychova: true },
+  thd: { nazov: 'Technika', od: 5, do: 9, ikona: 'Stroje', vychova: true },
 };
 export const ROCNIKY = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 export const predmety = r => Object.keys(PREDMETY).filter(p => PREDMETY[p].od <= r && r <= PREDMETY[p].do);

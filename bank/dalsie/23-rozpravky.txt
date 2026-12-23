@@ -1,0 +1,44 @@
+# Rozprávky a komiksy
+@t rozprávka a autor alebo zberateľ | Kto napísal alebo zaznamenal rozprávku {}? | -
+Snehová kráľovná=Hans Christian Andersen;Škaredé káčatko=Hans Christian Andersen;Cisárove nové šaty=Hans Christian Andersen;Soľ nad zlato=Pavol Dobšinský;Zlatá priadka=Pavol Dobšinský;O dvanástich mesiačikoch=Pavol Dobšinský;Janko a Marienka=bratia Grimmovci;Snehulienka=bratia Grimmovci;Pipi Dlhá Pančucha=Astrid Lindgrenová;Malý princ=Antoine de Saint-Exupéry;Pinocchio=Carlo Collodi;Alica v krajine zázrakov=Lewis Carroll;Peter Pan=James Matthew Barrie;Medvedík Pu=Alan Alexander Milne;Kniha džunglí=Rudyard Kipling;Čarodejník z krajiny Oz=Lyman Frank Baum;Mumínovci=Tove Janssonová;Kocúr v čižmách=Charles Perrault;Maťko a Kubko=Marianna Grznárová;Dášeňka=Karel Čapek;Ferdo Mravec=Ondřej Sekora;Harry Potter=J. K. Rowlingová;Charlie a továreň na čokoládu=Roald Dahl;Gruffalo=Julia Donaldsonová;Osmijanko=Krista Bendová;Spievankovo=Mária Podhradská a Richard Čanaky
+@t postava a rozprávka alebo príbeh | V ktorom príbehu vystupuje {}? | Kto vystupuje v príbehu {}?
+zlý vlk v babkinej čiapke=Červená čiapočka;sedem trpaslíkov=Snehulienka;Cililing=Peter Pan;Maruška a Holena=O dvanástich mesiačikoch;Geppetto=Pinocchio;Biely králik s hodinkami=Alica v krajine zázrakov;Simba=Leví kráľ;Olaf=Ľadové kráľovstvo;Nemov otec Marlin=Hľadá sa Nemo;šerif Woody=Príbeh hračiek;Osol=Shrek;Blesk McQueen=Autá;Džin z lampy=Aladin;krab Sebastián=Malá morská víla;Mauglí=Kniha džunglí;Remy=Ratatouille;Sulley a Mike=Príšerky, s.r.o.;oslík Íáčik=Medvedík Pu;Gargamel=Šmolkovia;Obelix=Asterix;Hiccup a Bezzubka=Ako si vycvičiť draka
+@t večerníček a hrdina alebo znak | Čo je typické pre večerníček {}? | Pre ktorý večerníček je typické: {}?
+Maťko a Kubko=dvaja valasi na salaši;Pat a Mat=dvaja nešikovní kutili;Krtko=krtko v lese od Zdeňka Milera;Ferdo Mravec=mravec s bodkovanou šatkou;Rumcajs=zbojník z lesa Řáholec;Macko Uško=medvedík od Marianny Grznárovej;Bob a Bobek=králiky z klobúka;Mach a Šebestová=kúzelné odtrhnuté slúchadlo;Jen počkej, zajac=vlk naháňajúci zajaca;Slimák Maťko a škriatok Klinček=slimák a malý škriatok;Včielka Maja=zvedavá včela;Dedo Večerníček=zapaľuje hviezdy ako lampár;O psíčkovi a mačičke=spoločné hospodárenie psíka a mačičky;Tom a Jerry=mačka naháňa myš;Garfield=lenivý kocúr, ktorý miluje lasagne
+@t superhrdina a pravé meno | Aké je skutočné meno superhrdinu menom {}? | Ako sa volá superhrdina, ktorým je {}?
+Superman=Clark Kent;Batman=Bruce Wayne;Spider-Man=Peter Parker;Iron Man=Tony Stark;Captain America=Steve Rogers;Hulk=Bruce Banner;Flash=Barry Allen;Wonder Woman=Diana Princeová;Black Widow=Nataša Romanovová;Wolverine=Logan;Aquaman=Arthur Curry;Daredevil=Matt Murdock;Black Panther=T’Challa;Hawkeye=Clint Barton;Deadpool=Wade Wilson;Ant-Man=Scott Lang;Robin=Dick Grayson;Supergirl=Kara Danversová;Green Lantern=Hal Jordan;Scarlet Witch=Wanda Maximovová;Star-Lord=Peter Quill;Captain Marvel=Carol Danversová
+@t komiks a tvorca | Kto vytvoril komiks {}? | -
+Tintin=Hergé;Asterix=René Goscinny a Albert Uderzo;Garfield=Jim Davis;Peanuts so Snoopym=Charles M. Schulz;Šmolkovia=Peyo;Lucky Luke=Morris;Rychlé šípy=Jaroslav Foglar;Štvorlístok=Jaroslav Němeček;Batman=Bob Kane a Bill Finger;Superman=Jerry Siegel a Joe Shuster;Calvin a Hobbes=Bill Watterson;Dragon Ball=Akira Torijama;Naruto=Masaši Kišimoto;One Piece=Eiičiró Oda;Jožinko, dieťa svojich rodičov=Jozef Schek;Hellboy=Mike Mignola;Maus=Art Spiegelman;Watchmen=Alan Moore a Dave Gibbons;Sandman=Neil Gaiman
+@s | Kto patrí k {}? | Kam patrí {}? | Kto NEPATRÍ k {}?
+svetu Marvel:Thor;Loki;Thanos;Iron Man;Spider-Man;Groot;Venom
+svetu DC:Batman;Joker;Superman;Wonder Woman;Harley Quinnová;Aquaman;Lex Luthor
+svetu Harryho Pottera:Hermiona;Dumbledore;Hagrid;Voldemort;sova Hedviga;Dobby
+Pánovi prsteňov:Frodo;Gandalf;Glum;Legolas;Aragorn;Saruman
+Star Wars:Yoda;Darth Vader;Leia;Chewbacca;R2-D2;Han Solo
+svetu myšiaka Mickeyho:Goofy;Pluto;Donald;strýko Držgroš;Minnie
+Astérixovej dedine:Obelix;druid Panoramix;pes Idefix;náčelník Majestatix;bard Trubadix
+@s | Čo je v rozprávkach typické pre {}? | Pre koho je v rozprávkach typické: {}? | Čo NIE JE v rozprávkach typické pre {}?
+ježibabu:perníková chalúpka;metla;kotol s odvarom;domček na stračej nôžke
+draka:viac hláv;chŕlenie ohňa;únos princezny;jaskyňa s pokladom
+princa:biely kôň;meč;hľadanie nevesty;záchrana kráľovstva
+vodníka:zelený frak, z ktorého kvapká;hrnčeky na dušičky;rybník;fajka pri vŕbe
+piráta:drevená noha;papagáj na pleci;mapa pokladu;čierna páska na oku
+vílu:tanec na čistinke;priesvitné krídla;kúzelná palička;spev pri mesiaci
+@t rozprávkový predmet a príbeh | V ktorej rozprávke je dôležitý predmet: {}? | Aký predmet je dôležitý v rozprávke {}?
+stratená črievička=Popoluška;otrávené jablko=Snehulienka;vreteno=Šípková Ruženka;kúzelná fazuľa=Jack a obrovská fazuľa;košík s koláčom=Červená čiapočka;hrach pod matracmi=Princezná na hrášku;perníková strecha=Janko a Marienka;prestri sa stolček=Stolček, prestri sa;obuv kocúra=Kocúr v čižmách;zrkadlový črep v oku=Snehová kráľovná;červené topánočky z Kansasu=Čarodejník z krajiny Oz;lampa=Aladin;zlatý lístok v čokoláde=Charlie a továreň na čokoládu;nos, ktorý rastie=Pinocchio;ruža pod sklom=Kráska a zviera
+@y | V ktorom roku {}? | -
+nakrútili animovanú Snehulienku od Disneyho=1937;vyšiel prvý diel Harryho Pottera=1997;vyšiel Malý princ=1943;objavil sa Superman prvý raz v komikse=1938;objavil sa Batman=1939;objavil sa Spider-Man=1962;mala premiéru Perinbaba=1985;premietali Levieho kráľa prvý raz=1994;premietali Príbeh hračiek prvý raz=1995;premietali Shreka prvý raz=2001;premietali Ľadové kráľovstvo prvý raz=2013;vznikol Mickey Mouse=1928;mali premiéru Tri oriešky pre Popolušku=1973;vyšiel prvý komiks o Asterixovi=1959;vyšla Pipi Dlhá Pančucha=1945;premietali Hľadá sa Nemo prvý raz=2003
+@q
+Ako sa začína väčšina slovenských rozprávok?|Kde bolo, tam bolo|Milé deti, dobrý večer|Vážení prítomní|Raz v budúcnosti
+Koľko mesiačikov sedí okolo ohňa v Dobšinského rozprávke?|12|7|10|4
+Koľko trpaslíkov má Snehulienka?|7|6|8|12
+Koľko orieškov dostane Popoluška v známom československom filme?|tri|dva|sedem|jeden
+Aká je farba Shreka?|zelená|modrá|fialová|sivá
+Aké zviera je Bambi?|srnec alebo jeleň|zajac|líška|medveď
+Aké zviera je Dumbo?|slon|myš|lev|žirafa
+Aké zviera je Balú z Knihy džunglí?|medveď|tiger|panter|opica
+Aké zviera je Bagheera?|čierny panter|tiger|medveď|had
+Aké zviera je Ka z Knihy džunglí?|had|vlk|slon|opica
+Akú farbu majú Šmolkovia?|modrú|zelenú|žltú|ružovú
+Kto hral Perinbabu vo filme Juraja Jakubiska?|Giulietta Masina|Libuše Šafránková|Božidara Turzonovová|Magda Vášáryová
+Kto hral Popolušku v Troch orieškoch?|Libuše Šafránková|Magda Vášáryová|Emília Vášáryová|Giulietta Masina

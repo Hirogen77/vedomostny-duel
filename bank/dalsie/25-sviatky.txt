@@ -1,0 +1,47 @@
+# Sviatky a tradície
+@t meno a dátum menín | Kedy má na Slovensku meniny {}? | Kto má na Slovensku meniny {}?
+Jozef=19. marca;Peter a Pavol=29. júna;Anna=26. júla;Katarína=25. novembra;Barbora=4. decembra;Mikuláš=6. decembra;Lucia=13. decembra;Adam a Eva=24. decembra;Štefan=26. decembra;Silvester=31. decembra;Juraj=24. apríla;Ján=24. júna;Cyril a Metod=5. júla;Martin=11. novembra;Ondrej=30. novembra;Valentín=14. februára;Žofia=15. mája;Michal=29. septembra;Václav=28. septembra;Mária=12. septembra;Zuzana=11. augusta;Jakub=25. júla;Tomáš=21. decembra;Alžbeta=19. novembra;Cecília=22. novembra;Karol=4. novembra;Marek=25. apríla
+@t sviatok a dátum | Kedy je {}? | Čo pripadá na dátum {}?
+Deň vzniku Slovenskej republiky=1. januára;Sviatok práce=1. mája;Deň víťazstva nad fašizmom=8. mája;výročie SNP=29. augusta;Deň Ústavy Slovenskej republiky=1. septembra;Sedembolestná Panna Mária=15. septembra;Sviatok všetkých svätých=1. novembra;Deň boja za slobodu a demokraciu=17. novembra;Štedrý deň=24. decembra;Medzinárodný deň žien=8. marca;Deň učiteľov na Slovensku=28. marca;Medzinárodný deň detí=1. júna;Deň Zeme=22. apríla;Halloween=31. októbra;Hromnice=2. februára;Deň nezávislosti USA=4. júla;Deň dobytia Bastily=14. júla;Deň svätého Patrika=17. marca;Svetový deň zvierat=4. októbra;Deň hviezdnych vojen=4. mája;Deň čísla pí=14. marca;Svetový deň vody=22. marca;Svetový deň zdravia=7. apríla;Medzinárodný deň materinského jazyka=21. februára;Deň otcov=tretiu júnovú nedeľu;Deň matiek=druhú májovú nedeľu;Deň vďakyvzdania v USA=štvrtý novembrový štvrtok
+@s | Čo patrí k sviatku alebo obdobiu: {}? | Ku ktorému sviatku alebo obdobiu patrí {}? | Čo NEPATRÍ k sviatku alebo obdobiu: {}?
+Vianoce:kapor;oplátky s medom;stromček;koledy;betlehem;prskavky;bobáľky
+Veľká noc:korbáč;oblievačka;kraslice;šunka a chren;baránok;zajačik
+fašiangy:šišky;masky;pochovávanie basy;ples;turoň
+Halloween:vyrezávaná tekvica;koleda alebo psina;kostým strašidla;netopiere ako výzdoba
+Silvester:ohňostroj;prípitok o polnoci;šošovicová polievka pre šťastie;novoročné predsavzatie
+Dušičky:kahance na hroboch;chryzantémy;spomienka na zosnulých;veniec na cintoríne
+svadba:čepčenie;redový tanec;únos nevesty;hádzanie kytice;rozbíjanie taniera
+prvý máj:stavanie mája;bozk pod čerešňou;lampiónový sprievod;stužky na strome pre dievča
+Mikuláš:čižma v okne;čert a anjel;uhlie pre neposlušných;mandarínky a orechy
+@s | Čo patrí k náboženským sviatkom: {}? | V ktorom náboženstve je sviatkom alebo zvykom {}? | Čo NEPATRÍ k náboženským sviatkom: {}?
+židovské:chanuka;pesach;jom kipur;purim;roš hašana;sukot
+islamské:ramadán;íd al-fitr;sviatok obety;púť do Mekky
+kresťanské:Turíce;Zelený štvrtok;Zjavenie Pána;Nanebovzatie Panny Márie;advent
+hinduistické:díválí;holi;ganéš čaturthí;kumbhaméla
+@t sviatok sveta a krajina | V ktorej krajine je najznámejší sviatok alebo slávnosť {}? | -
+Oktoberfest=Nemecko;Deň mŕtvych=Mexiko;karneval v Riu=Brazília;La Tomatina=Španielsko;Songkran, vodný Nový rok=Thajsko;Lampiónový festival=Čína;holi, sviatok farieb=India;Deň vďakyvzdania=USA;sviatok svätej Lucie s vencom sviec=Švédsko;Hanami, obdivovanie sakúr=Japonsko;Deň svätého Patrika=Írsko;Burns Night s haggisom=Škótsko;Kráľov deň v oranžovom=Holandsko;Inti Raymi, sviatok slnka=Peru;beh s býkmi v Pamplone=Španielsko;karneval masiek s gondolami=Taliansko;Deň Waitangi=Nový Zéland;Vappu, študentský prvý máj=Fínsko;Boxing Day, tradične s futbalom=Spojené kráľovstvo
+@t vianočná postava alebo zvyk a krajina | Kde nosí darčeky alebo patrí k Vianociam {}? | -
+Santa Claus=USA;Befana=Taliansko;Dedo Mráz=Rusko;Sinterklaas=Holandsko;Joulupukki=Fínsko;Père Noël=Francúzsko;Christkind=Nemecko a Rakúsko;Traja králi s darčekmi v januári=Španielsko;Father Christmas=Spojené kráľovstvo;trinásť vianočných chlapcov=Island;hostina z KFC=Japonsko;slamená koza z Gävle=Švédsko;grilovanie na pláži=Austrália
+@t pranostika a pokračovanie | Ako pokračuje pranostika: {} …? | Ako sa začína pranostika, ktorá sa končí: … {}?
+Lucia=noci upíja, ale dňa nepridá;Katarína na ľade=Vianoce na blate;Studený máj=v stodole raj;Marec=poberaj sa, starec;Na Hromnice=o hodinu více;Svätý Martin=prichádza na bielom koni;Medardova kvapka=štyridsať dní kvapká;Apríl=bláznivý, ešte sa s ním čert ženil;Na svätého Jána=otvára sa letu brána;Svätá Anna=chladná zrána;Na Tri krále=o krok ďalej;Na Ondreja=lejeme olovo
+@t zvyk a význam | Čo znamená alebo prináša podľa ľudovej povery {}? | Čo podľa ľudovej povery znamená alebo prináša toto: {}?
+štvorlístok=šťastie pre nálezcu;rozbité zrkadlo=sedem rokov nešťastia;čierna mačka cez cestu=smolu;kominár=šťastie, keď sa chytíme gombíka;podkova nad dverami=ochranu domu;svrbenie ľavej dlane=príchod peňazí;rozsypaná soľ=hádku;šupina z kapra v peňaženke=dostatok peňazí po celý rok;padajúca hviezda=splnenie želania;hviezdička v rozkrojenom jablku=zdravie;piatok trinásteho=nešťastný deň;prechod pod rebríkom=nešťastie na stavbe;bozk pod imelom=lásku;spadnutý nôž=príchod muža na návštevu;spadnutá lyžica=príchod ženy na návštevu;rozbitý tanier na svadbe=šťastie novomanželom;štikútanie=niekto na nás spomína;zvonenie v uchu=niekto o nás hovorí
+@t svadobné výročie a názov | Ako sa volá svadba po {} rokoch? | Po koľkých rokoch je {} svadba?
+25=strieborná;50=zlatá;60=diamantová;10=cínová alebo ružová;30=perlová;40=rubínová;5=drevená;15=krištáľová;20=porcelánová;1=papierová;70=platinová
+@t znamenie zverokruhu a obdobie | V ktorom období sa rodia ľudia v znamení {}? | Ktoré znamenie patrí k obdobiu {}?
+Baran=21. marec až 20. apríl;Býk=21. apríl až 21. máj;Blíženci=22. máj až 21. jún;Rak=22. jún až 22. júl;Lev=23. júl až 23. august;Panna=24. august až 23. september;Váhy=24. september až 23. október;Škorpión=24. október až 22. november;Strelec=23. november až 21. december;Kozorožec=22. december až 20. január;Vodnár=21. január až 19. február;Ryby=20. február až 20. marec
+@t folklór a význam | Čo je {}? | Čo z ľudovej kultúry opisuje: {}?
+kroj=tradičný ľudový odev;fujara=dlhá pastierska píšťala zapísaná v UNESCO;valaška=palica so sekerkou;čičmianske vzory=biele ornamenty na drevených domoch;modrotlač=látka s bielymi vzormi na indigu;paličkovaná čipka=ozdoba z nití tvorená na herduli;dožinky=slávnosť po žatve;Morena=slamená postava zimy, ktorú hodíme do vody;kraslica=ozdobené vajce;črpák=drevená nádobka na žinčicu;salaš=obydlie bačov;bača=hlavný pastier;honelník=pomocník na salaši;odzemok=mužský tanec so skokmi;priadky=zimné večery pri spracovaní ľanu;regrút=mladík odvedený na vojnu;vinš=blahoželanie vo veršoch;krpce=kožená ľudová obuv;gajdy=nástroj s kozím mechom;mátoha=strašidlo z ľudových povier;zmok=domáci duch, často mokré kurča;Jánošík=legendárny zbojník z Terchovej
+@q
+Koľko dní trvá pôst pred Veľkou nocou?|40|30|7|50
+Ktorým dňom sa začína pôst?|Popolcovou stredou|Zeleným štvrtkom|Kvetnou nedeľou|Hromnicami
+Koľko adventných nedieľ je pred Vianocami?|4|3|5|2
+Koľko chodov má podľa starej tradície štedrovečerný stôl na pamiatku apoštolov?|12|7|3|20
+Čo prekrajujú na Štedrý večer, aby zistili zdravie?|jablko|chlieb|kapra|cibuľu
+Aké zviera patrí k Hromniciam v USA?|svišť|zajac|líška|medveď
+Koľko hodín má deň, keď prechádzame na letný čas?|23|24|25|22
+Koľko hodín má deň, keď prechádzame na zimný čas?|25|23|24|26
+Kto napísal text piesne Tichá noc?|Joseph Mohr|Wolfgang Amadeus Mozart|Johann Strauss|Hans Christian Andersen
+Ktoré zviera bolo v čínskom horoskope patrónom roka 2024?|drak|tiger|had|zajac
+Ktoré zviera bolo v čínskom horoskope patrónom roka 2025?|had|drak|kôň|koza
+Koľko zvierat má čínsky horoskop?|12|10|8|13

@@ -1,0 +1,37 @@
+# Cestovanie a pamiatky
+@t pamiatka a mesto | V ktorom meste je {}? | Ktorá pamiatka alebo miesto je v meste {}?
+Koloseum=Rím;Eiffelova veža=Paríž;Big Ben=Londýn;Sagrada Família=Barcelona;Akropola=Atény;Brandenburská brána=Berlín;Karlov most=Praha;Socha slobody=New York;Opera v tvare plachiet=Sydney;Červené námestie=Moskva;Hagia Sofia=Istanbul;Burdž Chalífa=Dubaj;šikmá veža=Pisa;Manneken Pis=Brusel;Malá morská víla=Kodaň;Schönbrunn=Viedeň;Prado=Madrid;zámok Wawel=Krakov;Golden Gate=San Francisco;Socha Krista Spasiteľa=Rio de Janeiro;Zakázané mesto=Peking;Tádž Mahal=Ágra;Dóžov palác=Benátky;Palazzo Vecchio=Florencia;Rybárska bašta=Budapešť;Alhambra=Granada;Gateway Arch=Saint Louis;Space Needle=Seattle;CN Tower=Toronto;veža Tokyo Skytree=Tokio;Veža Belém=Lisabon;Oriental Pearl Tower=Šanghaj;Table Mountain=Kapské Mesto;Múr nárekov=Jeruzalem;Marina Bay Sands=Singapur;Dóm s dvoma vežami pri Rýne=Kolín
+@t pamiatka alebo prírodný div a krajina | V ktorej krajine je {}? | -
+Machu Picchu=Peru;Petra=Jordánsko;Stonehenge=Anglicko;Angkor Vat=Kambodža;Chichén Itzá=Mexiko;Veľký kaňon=USA;Neuschwanstein=Nemecko;Mont-Saint-Michel=Francúzsko;Uluru=Austrália;Pompeje=Taliansko;zátoka Ha Long=Vietnam;Plitvické jazerá=Chorvátsko;Meteora=Grécko;Abú Simbel=Egypt;Moherské útesy=Írsko;Geirangerfjord=Nórsko;Blue Lagoon=Island;Kappadokia=Turecko;Borobudur=Indonézia;hora Fudži=Japonsko;Bledské jazero=Slovinsko;Matterhorn=Švajčiarsko a Taliansko;Iguazú=Argentína a Brazília;Sochy moai=Čile;Kilimandžáro=Tanzánia;Viktóriine vodopády=Zambia a Zimbabwe;Hallstatt=Rakúsko;Auschwitz-Birkenau=Poľsko;hrad Bran=Rumunsko;Salar de Uyuni=Bolívia;Bagan=Mjanmarsko;Lalibela=Etiópia;Sigirija=Srí Lanka;Banffský národný park=Kanada;Milford Sound=Nový Zéland;Marrákešská Džemá el-Fná=Maroko;Kotorský záliv=Čierna Hora
+@t slovenské miesto a zaujímavosť | Čo nájde turista v mieste {}? | Kam má ísť turista, ktorý chce vidieť toto: {}?
+Bojnice=zámok a najstaršiu slovenskú zoo;Banská Štiavnica=tajchy a kalváriu;Bardejov=UNESCO námestie s radnicou;Vlkolínec=drevenú dedinu nad Ružomberkom;Betliar=kaštieľ Andrášiovcov;Devín=hrad nad sútokom Dunaja a Moravy;Čičmany=domy s bielymi ornamentmi;Levoča=najvyšší gotický oltár sveta;Košice=Dóm svätej Alžbety;Trenčín=hrad a rímsky nápis;Demänovská dolina=Jaskyňu slobody;Skalnaté pleso=lanovku na Lomnický štít;Piešťany=liečivé bahno a Kúpeľný most;Štrbské Pleso=skokanské mostíky a jazero v Tatrách;Vrátna=Jánošíkove diery v okolí Terchovej;Svidník=vojenské múzeum a Údolie smrti;Medzilaborce=Múzeum Andyho Warhola;Oravský Podzámok=hrad z filmu Nosferatu;Spišské Podhradie=jeden z najväčších hradných areálov Európy;Kremnica=mincovňu;Topoľčianky=žrebčín;Hronsek=drevený artikulárny kostol pri Banskej Bystrici;Pribylina=múzeum liptovskej dediny;Domica=jaskyňu s podzemnou plavbou;Gánovce=travertínovú kopu s neandertálcom;Skalka pri Trenčíne=najstaršie pútnické miesto;Čachtice=zrúcaninu krvavej grófky;Komárno=rozsiahlu pevnosť pri Dunaji
+@s | Čo nájdeme v krajine: {}? | V ktorej krajine nájdeme {}? | Čo NENÁJDEME v krajine: {}?
+Taliansko:Vezuv;Benátky;Verona;Fontána di Trevi;Sicília;Bari
+Francúzsko:Louvre;Nice;Versailles;Azúrové pobrežie;Provensalsko
+Španielsko:Ibiza;Sevilla;Santiago de Compostela;Tenerife;Toledo
+Grécko:Kréta;Delfy;Santorini;Solún;Olymp
+Egypt:Luxor;Hurghada;Gíza;Asuánska priehrada
+Japonsko:Kjóto;Hirošima;Ósaka;svätyňa Fušimi Inari
+USA:Yellowstone;Las Vegas;Hollywood;Mount Rushmore;Alcatraz
+Chorvátsko:Dubrovník;Split;Pula;ostrov Hvar;Zadar
+Nemecko:Drážďany;Čierny les;Hamburg;Norimberg
+Turecko:Efez;Antalya;Modrá mešita;Alanya
+@t mesto a prezývka | Akú prezývku má mesto {}? | Ktoré mesto má prezývku {}?
+Rím=Večné mesto;New York=Veľké jablko;Paríž=mesto svetla;Praha=stovežatá;Las Vegas=mesto hriechu;Benátky=kráľovná Jadranu;Chicago=veterné mesto;Los Angeles=mesto anjelov;Levoča=mesto Majstra Pavla;Bratislava=krásavica na Dunaji;Petrohrad=Benátky severu;Dubrovník=perla Jadranu;Budapešť=perla Dunaja;Hollywood=továreň na sny;Jeruzalem=mesto troch náboženstiev;Edinburgh=Atény severu;Prešov=Atény nad Torysou;Trnava=malý Rím;Nitra=matka slovenských miest;Káhira=mesto tisícich minaretov
+@t cestovateľský pojem a význam | Čo znamená {}? | Čo sa v cestovaní volá takto: {}?
+itinerár=plán cesty;vízum=povolenie na vstup do krajiny;all inclusive=strava aj nápoje v cene;polpenzia=raňajky a večera;last minute=zľavnený zájazd tesne pred odletom;check-in=prihlásenie sa na let alebo do hotela;boarding=nástup do lietadla;jet lag=únava z posunu času;tranzit=prestup bez opustenia letiska;couchsurfing=bezplatné prespanie u miestnych;hostel=lacná ubytovňa so spoločnými izbami;kemp=miesto pre stany a karavany;stopovanie=cestovanie na palec;duty free=nákup bez cla a dane;delegát=zástupca cestovky v letovisku;ambasáda=zastúpenie štátu v cudzine;konzulát=vybaví náhradný doklad v zahraničí;safari=pozorovanie divých zvierat;treking=viacdňová pešia túra;glamping=luxusné kempovanie;storno poplatok=platba za zrušenie zájazdu;palubný lístok=doklad na nástup do lietadla;suvenír=pamiatka z cesty;sprievodca=človek, ktorý vysvetľuje pamiatky;audioguide=nahrávka s výkladom;príručná batožina=kufrík, ktorý berieme do kabíny;gondola=benátska loďka;prístavné mesto=mesto s prístupom pre lode;okružná plavba=dovolenka na veľkej lodi
+@t rekord a miesto | Ktoré miesto na svete je {}? | Čo platí o mieste {}?
+najvyšší vrch=Mount Everest;najväčší ostrov=Grónsko;najnižšie položený breh=Mŕtve more;najväčšia horúca púšť=Sahara;najhlbšie jazero=Bajkal;najvyšší vodopád=Angelov vodopád;najmenší štát=Vatikán;najväčší štát=Rusko;najvyššia budova=Burdž Chalífa;najdlhší múr=Veľký čínsky múr;najväčší koralový útes=Veľká bariéra;najsuchšia púšť=Atacama;najväčšie jazero=Kaspické more;najsevernejšie hlavné mesto=Reykjavík;najvyššie položená metropola=La Paz;najľudnatejší štát=India;najdlhší železničný tunel=Gotthardský úpätný tunel;najväčší oceán=Tichý;najchladnejší svetadiel=Antarktída;najznámejšie námestie Pekingu=Tchien-an-men
+@t jedlo na cestách a krajina | V ktorej krajine ochutnáme ako typické jedlo {}? | -
+sushi=Japonsko;paella=Španielsko;gyros=Grécko;fish and chips=Spojené kráľovstvo;croissant=Francúzsko;tacos=Mexiko;pad thai=Thajsko;kimči=Kórea;fondue=Švajčiarsko;pho=Vietnam;poutine=Kanada;perkelt=Maďarsko;pierogi=Poľsko;čevapčiči=Bosna a Hercegovina;haggis=Škótsko;Sachertorte=Rakúsko;tažin=Maroko;feijoada=Brazília;nasi goreng=Indonézia;empanada=Argentína;smørrebrød=Dánsko;mäsové guľky=Švédsko;hummus=Izrael a Libanon;chačapuri=Gruzínsko;boršč=Ukrajina
+@q
+Koľko starovekých divov sveta poznáme?|7|5|10|12
+Ktorý zo siedmich starovekých divov sveta stojí dodnes?|Veľká pyramída v Gíze|Rodoský kolos|Visuté záhrady|Maják na Faru
+Koľko novodobých divov sveta vybrali ľudia v hlasovaní v roku 2007?|7|10|5|12
+Kde stál Rodoský kolos?|v Grécku|v Egypte|v Iraku|v Taliansku
+Kde stáli visuté záhrady Semiramidy?|v Babylone|v Ríme|v Aténach|v Káhire
+Čo potrebuje Slovák na cestu do Rakúska?|občiansky preukaz|vízum|očkovanie proti žltej zimnici|diplomatický pas
+Čo potrebuje Slovák na cestu do Egypta?|cestovný pas|iba vodičský preukaz|kartu poistenca|rodný list
+Ktorou menou zaplatíme v Chorvátsku od roku 2023?|eurom|kunou|dinárom|tolarom
+Aké číslo voláme v tiesni v celej EÚ?|112|911|999|150
+Ktorý prieliv delí Európu a Áziu v Istanbule?|Bospor|Gibraltár|Lamanš|Hormuz

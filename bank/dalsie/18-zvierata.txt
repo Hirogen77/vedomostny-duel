@@ -1,0 +1,55 @@
+# Zvieratá
+@s | Ktoré zviera patrí medzi {}? | Medzi ktoré zvieratá patrí {}? | Ktoré zviera NEPATRÍ medzi {}?
+hlodavce:kapybara;bobor;škrečok;morča;dikobraz;svišť;lumík;činčila
+šelmy mačkovité:gepard;rys;puma;karakal;serval;irbis;jaguár
+šelmy psovité:líška;kojot;šakal;dingo;fenek;vlk
+vačkovce:koala;klokan;vombat;tasmánsky čert;kvoka krátkochvostá
+primáty:gorila;makak;lemur;gibon;orangutan;pavián;tamarín
+kopytníky:žirafa;zebra;antilopa;bizón;tapír;nosorožec
+morské cicavce:delfín;kosatka;vorvaň;lamantín;tuleň;mrož
+@s | Ktorý vták patrí medzi {}? | Medzi ktoré vtáky patrí {}? | Ktorý vták NEPATRÍ medzi {}?
+dravce:orol;sokol;jastrab;kaňa;kondor;sup
+nelietavé vtáky:pštros;emu;tučniak;kivi;nandu;kazuár
+sovy:výr;plamienka;kuvik;myšiarka
+spevavce:slávik;škovránok;sýkorka;drozd;pinka;stehlík
+papagáje:ara;kakadu;andulka;žako;korela
+vodné vtáky:kačica divá;labuť;pelikán;kormorán;potápka
+@t zviera a rekord alebo zvláštnosť | Čím je výnimočné zviera {}? | Ktoré zviera je výnimočné tým, že {}?
+gepard=je najrýchlejší na súši;sokol sťahovavý=je najrýchlejší pri strmhlavom lete;vráskavec obrovský=je najväčší živočích všetkých čias;slon africký=je najťažší suchozemský živočích;žirafa=je najvyššia;kolibrík=vie lietať aj dozadu;chameleón=pohybuje očami nezávisle od seba;chobotnica=má tri srdcia;ježura=je cicavec s pichliačmi, ktorý znáša vajcia;vtákopysk=má kačací zobák a jed na nohe;netopier=orientuje sa ozvenou;úhor elektrický=ochromí korisť prúdom;morský koník=mláďatá nosí samec;albatros=má najväčšie rozpätie krídel;mravec=unesie mnohonásobok svojej hmotnosti;blcha=skočí asi stonásobok svojej dĺžky;leňochod=je najpomalší cicavec;korytnačka obrovská=dožíva sa vyše sto rokov;kazuár=je považovaný za najnebezpečnejšieho vtáka;rybár dlhochvostý=migruje od pólu k pólu;axolotl=dokáže nechať dorásť stratenú končatinu;ťava=ukladá tuk v hrboch;medveď kodiak=patrí k najväčším medveďom sveta;tučniak cisársky=samec zohrieva vajce na nohách
+@t zviera a hlas | Aký hlas vydáva {}? | Ktoré zviera {}?
+osol=híka;kôň=erdží;žaba=kvaká;had=syčí;vlk=vyje;holub=hrká;vrabec=čviriká;sova=húka;ovca=bľačí;koza=mečí;líška=šteká a skučí;lev=reve;slon=trúbi;sliepka=kotkodáka;kohút=kikiríka;hus=gága;prasa=kvičí a krochká;bocian=klepoce zobákom;kukučka=kuká;moriak=hudruje;včela=bzučí;vrana=kráka
+@t zviera a obydlie | Kde býva {}? | Kto býva v obydlí: {}?
+bobor=v hrádzi z konárov;včela=v úli;líška=v nore;mravec=v mravenisku;vták snovač=v zavesenom pletenom hniezde;pavúk=v sieti;netopier=v jaskyni dolu hlavou;veverička=v hniezde na strome;jazvec=v brlohu s viacerými chodbami;krt=v podzemných chodbách s krtincom;termit=v termitisku;orol=na skalnom hniezde;medveď=v zimnom brlohu;ondatra=v kužeľovitej stavbe v rybníku
+@t pojem o zvieratách a význam | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+ornitológ=odborník na vtáky;entomológ=odborník na hmyz;herpetológ=odborník na plazy a obojživelníky;ichtyológ=odborník na ryby;kynológ=odborník na psov;felinológ=odborník na mačky;hipológ=odborník na kone;mimikry=napodobnenie nebezpečného druhu;hibernácia=zimný spánok;migrácia=pravidelné sťahovanie;endemit=druh žijúci len na jednom území;nočný živočích=živočích aktívny po zotmení;herbivor=bylinožravec;karnivor=mäsožravec;omnivor=všežravec;symbióza=prospešné spolužitie dvoch druhov;parazit=žije na úkor hostiteľa;predátor=loví iné zvieratá;kastrácia=zabránenie rozmnožovaniu;rodokmeň psa=záznam o predkoch;canisterapia=liečba pomocou psov;hipoterapia=liečba pomocou koní
+@t psie plemeno a znak | Čo je typické pre psie plemeno {}? | Ktoré psie plemeno spoznáme takto: {}?
+dalmatín=biela srsť s čiernymi škvrnami;jazvečík=dlhé telo a krátke nohy;čivava=najmenšie plemeno;bernardín=záchranár v Alpách;border kólia=mimoriadne múdry ovčiarsky pes;chrt anglický=najrýchlejší pes;šarpej=mnoho kožných záhybov;čau-čau=modrofialový jazyk;pudel=kučeravá strihaná srsť;husky=ťahá sane;novofundlanďan=veľký čierny pes, výborný plavec;mops=sploštená tvár a zatočený chvostík;slovenský čuvač=biely pes strážiaci ovce;labrador=obľúbený vodiaci pes;bígl=poľovný trojfarebný pes, ktorého preslávil Snoopy;basendži=pes, ktorý takmer nešteká
+@t plemeno mačky alebo koňa a znak | Čo je typické pre plemeno {}? | Ktoré plemeno spoznáme takto: {}?
+sfinga=mačka bez srsti;perzská mačka=dlhá srsť a plochá tvár;siamská mačka=modré oči a tmavé uši;mainská mývalia=jedna z najväčších domácich mačiek;škótska klapouchá=preložené uši;manská mačka=nemá chvost;lipican=biely kôň viedenskej jazdeckej školy;hucul=malý horský kôň z Karpát;shetlandský pony=malý huňatý koník;arabský plnokrvník=ušľachtilý vytrvalý púštny kôň;shire=obrovský ťažný kôň s rúnom na nohách;norik=chladnokrvný kôň na prácu v lese
+@t známe zviera a kto alebo čo to bolo | Čím sa preslávilo zviera menom {}? | Ktoré zviera je známe týmto: {}?
+Lajka=prvým psom na obežnej dráhe;Dolly=ako prvá naklonovaná ovca;Hačikó=tým, že roky čakal na pána na stanici;Balto=dopravením lieku na Aljaške;Bukefalos=ako kôň Alexandra Veľkého;Lassie=ako filmová kólia;Ham=ako šimpanz v kozme;Koko=ako gorila, ktorá sa učila posunky;Knut=ako ľadový medveď z berlínskej zoo;Félicette=ako prvá mačka v kozme;Rex=ako policajný pes z Viedne;Barry=ako bernardín, ktorý zachránil desiatky ľudí;Paul=ako chobotnica, ktorá tipovala futbal;Rin Tin Tin=ako ovčiak z nemých filmov
+@s | Čo je typické pre {}? | Pre koho je typické: {}? | Čo NIE JE typické pre {}?
+včely:kráľovná;trúd;med;tanec, ktorým hlásia potravu;robotnice
+mravce:pestovanie vošiek;kolóna za potravou;kyselina mravčia;mravenisko
+pavúky:osem nôh;sieť;snovacie bradavice;krížový vzor na zadočku
+motýle:húsenica;kukla;cuciak;šupinky na krídlach
+žraloky:chrupavčitá kostra;viac radov zubov;plutva trčiaca z vody;výborný čuch na krv
+@q
+Koľko nôh má hmyz?|6|8|4|10
+Koľko nôh má krab spolu s klepetami?|10|8|6|12
+Ako sa volá samica koňa?|kobyla|jalovica|laň|oslica
+Ktorý cicavec vie naozaj lietať?|netopier|poletucha|vačica|lemur
+Koľko žalúdkových častí má krava?|4|2|1|6
+Ktoré zviera má odtlačky prstov podobné ľudským?|koala|mačka|kôň|krokodíl
+Ktorá farba krvi je typická pre chobotnicu?|modrá|červená|zelená|žltá
+Ako sa volá skupina levov?|svorka|kŕdeľ|roj|húf
+Ako sa volá skupina rýb?|húf|svorka|črieda|roj
+Ako sa volá skupina včiel, ktorá opustila úľ?|roj|kŕdeľ|stádo|svorka
+Čo nemajú žraloky?|kosti|zuby|oči|plutvy
+Ktorý živočích má najväčšie oko na svete?|kalmár obrovský|slon|sova|pštros
+Kde žijú ľadové medvede?|v Arktíde|v Antarktíde|v Himalájach|v Patagónii
+Kde žijú tučniaky cisárske?|v Antarktíde|v Arktíde|na Aljaške|v Grónsku
+Čím dýcha delfín?|pľúcami|žiabrami|kožou|vzdušnicami
+Koľko zubov má dospelý pes?|42|32|28|50
+Prečo má zebra pruhy podľa novších výskumov?|odrádzajú bodavý hmyz|aby ju videl lev|hrejú ju v noci|sú z blata
+Čo je mrož známy svojím?|dlhými klami|parohami|hrivou|jedom

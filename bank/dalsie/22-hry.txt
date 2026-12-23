@@ -1,0 +1,44 @@
+# Hry a hračky
+@s | Ktorá hra patrí medzi {}? | Medzi aké hry patrí {}? | Ktorá hra NEPATRÍ medzi {}?
+kartové hry:žolík;kanasta;bridž;sedma;prší;poker;mariáš
+stolové hry s kockou alebo plánom:Človeče, nehnevaj sa;Monopoly;Osadníci z Katanu;Carcassonne;Backgammon;Dostihy a sázky
+hlavolamy:Rubikova kocka;sudoku;tangram;ježek v klietke;puzzle;krížovka
+hry vonku:schovávačka;naháňačka;skákanie cez gumu;vybíjaná;na slepú babu;petang
+videohry:Minecraft;Fortnite;Tetris;Super Mario;The Sims;Among Us
+strategické hry s figúrami:šach;dáma;go;šogi
+slovné hry:Scrabble;obesenec;slovný futbal;Krycie mená
+@t videohra a štúdio alebo firma | Ktorá firma vytvorila videohru {}? | -
+Minecraft=Mojang;Fortnite=Epic Games;Super Mario Bros.=Nintendo;Grand Theft Auto=Rockstar;Zaklínač 3=CD Projekt Red;FIFA=EA Sports;Counter-Strike=Valve;Angry Birds=Rovio;Candy Crush=King;World of Warcraft=Blizzard;Pac-Man=Namco;Assassin’s Creed=Ubisoft;Halo=Bungie;Tomb Raider=Core Design;Sonic=Sega;Mafia=Illusion Softworks;Kingdom Come=Warhorse;League of Legends=Riot Games;Metal Gear=Konami;Resident Evil=Capcom;Elden Ring=FromSoftware
+@t postava a videohra | V ktorej videohre vystupuje {}? | Ktorá postava vystupuje v hre {}?
+Lara Croftová=Tomb Raider;Geralt z Rivie=Zaklínač;Link=The Legend of Zelda;Master Chief=Halo;Kratos=God of War;Steve a Creeper=Minecraft;Pikachu=Pokémon;Luigi=Super Mario;Dr. Eggman=Sonic;Ezio Auditore=Assassin’s Creed;Henry zo Skalice=Kingdom Come;Tommy Angelo=Mafia;Arthur Morgan=Red Dead Redemption 2;Gordon Freeman=Half-Life;Solid Snake=Metal Gear;Ellie a Joel=The Last of Us;Sub-Zero=Mortal Kombat;Rjú=Street Fighter;Tom Nook=Animal Crossing
+@t šachový pojem a význam | Čo znamená v šachu {}? | Ktorý šachový pojem znamená: {}?
+mat=kráľ je napadnutý a nemá únik;pat=hráč na ťahu nemá ťah, partia je remíza;rošáda=súčasný ťah kráľa a veže;gambit=obeta pešiaka v otvorení;branie mimochodom=zvláštne branie pešiakom;premena=pešiak na poslednom rade sa mení na inú figúru;šach=napadnutie kráľa;väzba=figúra nesmie uhnúť, lebo kryje cennejšiu;vidlica=napadnutie dvoch figúr naraz;koncovka=časť partie s málo figúrami;veľmajster=najvyšší šachový titul;ELO=číslo výkonnosti hráča;fianchetto=vývin strelca na dlhú diagonálu;sicílska obrana=otvorenie 1. e4 c5;bleskový šach=partia s niekoľkými minútami na hráča;simultánka=jeden hráč hrá proti mnohým
+@t šachová figúra a pohyb | Ako sa pohybuje v šachu {}? | Ktorá šachová figúra sa pohybuje takto: {}?
+jazdec=v tvare písmena L;strelec=len po diagonálach;veža=po radoch a stĺpcoch;dáma=ľubovoľne všetkými smermi;kráľ=o jedno pole všetkými smermi;pešiak=len dopredu, berie šikmo
+@t hračka a krajina alebo tvorca | S ktorou krajinou alebo tvorcom sa spája {}? | -
+LEGO=Dánsko;Rubikova kocka=Maďarsko, Ernő Rubik;Barbie=USA, Ruth Handlerová;matrioška=Rusko;Tamagoči=Japonsko;Merkur=Česko;Hello Kitty=Japonsko, firma Sanrio;Playmobil=Nemecko;Osadníci z Katanu=Nemecko, Klaus Teuber;tetris=Rusko, Alexej Pažitnov;domino=Čína;petang=Francúzsko;go=stará Čína
+@t hra a cieľ | Čo je cieľom hry {}? | Pri ktorej hre je cieľom toto: {}?
+Monopoly=skupovať pozemky a priviesť súperov ku krachu;Človeče, nehnevaj sa=dostať všetky figúrky do domčeka;Scrabble=skladať slová z písmen;Jenga=vyťahovať hranolčeky, aby veža nespadla;Twister=dotýkať sa farebných kruhov rukami a nohami;pexeso=nájsť dvojice rovnakých obrázkov;lodičky=potopiť súperove lode na štvorčekovom papieri;Cluedo=odhaliť vraha, zbraň a miestnosť;sudoku=doplniť číslice 1 až 9 bez opakovania;Dobble=nájsť spoločný symbol na dvoch kartách;Activity=vysvetliť slovo kreslením, rečou alebo pantomímou;Uno=zbaviť sa všetkých kariet a zvolať názov hry;dáma=zobrať súperovi všetky kamene;bowling=zhodiť všetkých 10 kolkov;biliard=dostať gule do dier tágom;šípky=dostať sa presne na nulu;Mikádo=vyberať paličky bez pohnutia ostatných;tangram=poskladať obrazec zo siedmich dielov;poker=mať najsilnejšiu kombináciu alebo oklamať súperov;Blackjack=priblížiť sa k 21 bodom;bingo=vyplniť riadok žrebovanými číslami;piškvorky=urobiť rad piatich znakov
+@t hra a počet | Aký počet platí pre {}? | -
+polia šachovnice=64;pešiaci jedného hráča v šachu=8;karty v balíčku na bridž=52;karty sedmového balíčka=32;kolky v bowlingu=10;steny hracej kocky=6;súčet protiľahlých stien kocky=7;malé štvorčeky na jednej strane Rubikovej kocky=9;kocky domina v základnej sade=28;figúrky jednej farby v Človeče=4;diely tangramu=7;písmená na začiatku v Scrabble=7;čísla na európskej rulete=37;farby kariet v balíčku=4
+@t pokrová kombinácia a zloženie | Čo tvorí v pokri {}? | Ako sa v pokri volá kombinácia: {}?
+kráľovská postupka=10, J, Q, K, A jednej farby;štvorica=štyri karty rovnakej hodnoty;full house=trojica a dvojica;flush=päť kariet jednej farby;postupka=päť kariet za sebou;trojica=tri karty rovnakej hodnoty;dva páry=dve rôzne dvojice;pár=dve rovnaké hodnoty
+@s | Čo patrí k {}? | Ku ktorej hre alebo značke patrí {}? | Čo NEPATRÍ k {}?
+Pokémonom:Pikachu;Charizard;Bulbasaur;Ash Ketchum;guľa na chytanie
+Minecraftu:kopanie diamantov;Creeper;Ender Dragon;pracovný stôl;Nether
+LEGU:minifigúrka;výstupky na kocke;mesto Billund;Technic;Ninjago
+šachu:rošáda;strelec;Magnus Carlsen;hodiny pre dvoch hráčov;Garri Kasparov
+Super Mariovi:princezná Peach;Bowser;huba na zväčšenie;zelené rúry;inštalatér
+biliardu:tágo;krieda;čierna osmička;zelené plátno
+@y | V ktorom roku {}? | -
+vznikla hra Tetris=1984;vyšla v Japonsku konzola PlayStation=1994;vyšiel Game Boy=1989;prišla na trh Barbie=1959;vynašiel Rubik svoju kocku=1974;vyšla plná verzia Minecraftu=2011;vyšla hra Pac-Man=1980;vyšiel Super Mario Bros.=1985;založili firmu LEGO=1932;vyšla hra Pokémon GO=2016;vyšla hra The Sims=2000;vyšla hra Fortnite=2017;vyšla konzola Nintendo Switch=2017;vyšla hra Mafia=2002
+@q
+Ktorá krajina je kolískou origami a hier Nintendo?|Japonsko|Čína|Kórea|Vietnam
+Ktorá šachová figúra je najcennejšia po kráľovi?|dáma|veža|strelec|jazdec
+Kto ťahá v šachu prvý?|biely|čierny|starší hráč|mladší hráč
+Ktorý šachista sa stal majstrom sveta v roku 2013?|Magnus Carlsen|Garri Kasparov|Bobby Fischer|Anatolij Karpov
+Ktorá postava je maskotom firmy Nintendo?|Mario|Sonic|Crash|Rayman
+Ako sa volá medzinárodná súťaž v počítačových hrách?|e-šport|triatlon|parkur|mariáš
+Čo zvoláme v hre Uno, keď máme poslednú kartu?|Uno|Bingo|Mat|Stop
+Ktoré číslo je v rulete zelené?|0|7|13|36
+Koľko bodov má v Blackjacku kráľ?|10|11|1|13

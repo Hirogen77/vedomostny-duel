@@ -1,6 +1,7 @@
 // Zostaví public/questions.json z faktických tabuliek v priečinku bank/.
 // Formát banky: pozri README. Spustenie: npm run build
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
+import { Sada } from './lib.mjs';
 const root = new URL('..', import.meta.url);
 let seed = 20261223;
 const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
@@ -140,6 +141,18 @@ for (const file of readdirSync(new URL('bank/', root)).filter(f => f.endsWith('.
   pick(30, () => { const x = r(3, 15), a = r(2, 9), b = r(3, 30); M('rovnice', `Aké je x, ak platí ${a}x + ${b} = ${a * x + b}?`, x, [1, 2, 3, 4]); });
   const poly = { trojuholník: 3, štvoruholník: 4, päťuholník: 5, šesťuholník: 6, osemuholník: 8 };
   pairs(cat, 'telesa', 'Koľko stien má {}?', '-', [['kocka', 6], ['štvorsten', 4], ['osemsten', 8], ['dvanásťsten', 12], ['dvadsaťsten', 20], ['ihlan so štvorcovou podstavou', 5], ['trojboký hranol', 5]].map(([a, b]) => ({ a, b: '' + b, s: 0 })));
+}
+
+// Ďalšie kategórie: bank/dalsie/*.txt v rovnakom zápise ako školské otázky, každá musí mať aspoň 1000 otázok.
+// Dvojice, trojice a poradia tvoria v každej kategórii jednu skupinu, aby v hre prevažovali priame otázky.
+for (const f of readdirSync(new URL('bank/dalsie', root)).filter(f => f.endsWith('.txt')).sort()) {
+  const S = new Sada(f), gen = new URL(`dalsie-${f.slice(3, -4)}.mjs`, import.meta.url); S.viac = true;
+  S.read(readFileSync(new URL('bank/dalsie/' + f, root), 'utf8'), f);
+  S.out = S.out.filter(q => !/^0\/y\d+z$/.test(q[1])); // poradie troch udalostí je na minútovku pridlhé
+  if (existsSync(gen)) (await import(gen)).default(S);
+  if (S.cats.length !== 1 || S.out.length < 1000) { console.error(`CHYBA ${f}: kategórií ${S.cats.length}, otázok ${S.out.length}, treba 1 a aspoň 1000`); process.exitCode = 1; }
+  const cat = cats.push(S.cats[0]) - 1;
+  for (const [, g, fact, q, ...a] of S.out) out.push({ cat, g: g.replace(/^0\/(?:t\d+[dn]|s\d+[tno]|y\d+[a-z])$/, 'zlozene'), f: '+' + fact, q, a });
 }
 
 out.forEach((q, i) => (q.i = i));

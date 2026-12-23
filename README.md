@@ -29,7 +29,7 @@ Počítačový súper je v oboch prípadoch nepovinný.
 
 Vyhráva najvyššie konto, pri zhode rozhoduje počet správnych odpovedí. Priebeh kôl vychádza z televízie; výšky vkladov v 2. a 3. kole a štyri možnosti odpovede sú vlastné riešenie. Pravidlá sú na začiatku súboru `public/engine.js` (`RULES`).
 
-Pred hrou sa vyberajú otázky: **Všeobecné** (17 tém), alebo **Základná škola**, kde si zakladateľ zvolí ročník a jeden či viac predmetov. Témami sú potom celky učiva. Žiaci 1. až 4. ročníka majú v 2. a 3. kole na odpoveď 30 sekúnd, ostatní 20.
+Pred hrou sa vyberajú otázky: **Všeobecné** (27 tém, z nich hra zakaždým vyžrebuje desať), alebo **Základná škola**, kde si zakladateľ zvolí ročník a jeden či viac predmetov. Témami sú potom celky učiva. Žiaci 1. až 4. ročníka majú v 2. a 3. kole na odpoveď 30 sekúnd, ostatní 20.
 
 ## Nasadenie na internet
 
@@ -58,6 +58,8 @@ Tým vznikne nový `public/questions.json` a priečinok `public/skola`. Reštart
 | `@set id \| otázka {}` | riadky `Skupina:položka;položka` |
 | `@q id` | riadky `Otázka\|správna\|zlá\|zlá\|zlá` |
 | `@s` | nová podskupina, z ktorej sa berú nesprávne možnosti |
+
+Témy 18 až 27 sú v `bank/dalsie/` v rovnakom zápise ako školské otázky (popis nižšie), každá má viac ako 1000 otázok.
 
 ### Otázky pre základnú školu
 

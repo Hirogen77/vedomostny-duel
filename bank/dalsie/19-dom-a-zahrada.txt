@@ -1,0 +1,48 @@
+# Dom a záhrada
+@s | Čo nájdeme zvyčajne v miestnosti: {}? | V ktorej miestnosti alebo časti domu zvyčajne nájdeme {}? | Čo zvyčajne NENÁJDEME v miestnosti: {}?
+kuchyňa:digestor;varná doska;umývačka riadu;strúhadlo;cedidlo;rúra
+kúpeľňa:vaňa;umývadlo;sprchový kút;zubná kefka;kôš na bielizeň
+obývacia izba:gauč;konferenčný stolík;televízor;kreslo;knižnica
+spálňa:manželská posteľ;nočný stolík;budík;šatník;paplón
+dielňa a garáž:zverák;vŕtačka;zimné pneumatiky;píla;ponk
+pivnica a špajza:zaváraniny;zemiaky v debničke;víno v regáli;police s kompótmi
+@s | Ktoré náradie patrí medzi {}? | Medzi aké náradie patrí {}? | Ktoré náradie NEPATRÍ medzi {}?
+záhradné náradie:motyka;hrable;rýľ;krhla;záhradnícke nožnice;fúrik
+stolárske náradie:hoblík;dláto;pílka chvostovka;stolárska svorka;rašpľa
+murárske náradie:murárska lyžica;hladidlo;olovnica;miešačka;murárske vedro
+maliarske náradie:valček;štetec;maliarska páska;mriežka na farbu
+elektrikárske náradie:skúšačka napätia;odizolovacie kliešte;multimeter;izolačná páska
+@s | Ktorá rastlina patrí medzi {}? | Medzi aké rastliny patrí {}? | Ktorá rastlina NEPATRÍ medzi {}?
+bylinky:bazalka;tymian;oregano;rozmarín;pažítka;majorán;mäta
+koreňovú zeleninu:mrkva;petržlen;zeler;reďkovka;cvikla;paštrnák
+plodovú zeleninu:paradajka;paprika;baklažán;uhorka;cuketa;tekvica
+cibuľoviny s kvetom:tulipán;narcis;hyacint;snežienka;krokus;ľalia
+izbové rastliny:fikus;monstera;orchidea;kaktus;aloa;svokrin jazyk
+okrasné kry:orgován;hortenzia;zlatý dážď;ruža;ibištek
+drobné ovocie:jahoda;malina;ríbezľa;egreš;čučoriedka;černica
+@t nástroj alebo spotrebič a účel | Na čo slúži {}? | Čo slúži na toto: {}?
+rýľ=prevracanie pôdy;hrable=zhŕňanie lístia;motyka=okopávanie;zavlažovacia hadica=polievanie z diaľky;kompostér=premena bioodpadu na hnojivo;vertikutátor=prevzdušnenie trávnika;fóliovník=pestovanie zeleniny v teple;odšťavovač=získanie šťavy z ovocia;žehlička=vyrovnanie pokrčenej látky;odvlhčovač=zníženie vlhkosti vzduchu;zvonček=ohlásenie návštevy;kukátko=pozretie, kto stojí za dverami;zvon na WC=uvoľnenie upchatej toalety;olovnica=určenie zvislého smeru;vodováha=určenie vodorovnej roviny;otvárač na konzervy=otvorenie plechovky;vývrtka=vytiahnutie korku;šejker=miešanie nápojov;minútka=meranie času varenia;mechanický budík=zobudenie v stanovenom čase;sušiak=voľné schnutie bielizne;lapač hmyzu=chytanie múch;termoska=udržanie teploty nápoja;kuchynská váha=odmeranie surovín;mažiar=drvenie korenia;strúhadlo=postrúhanie syra alebo mrkvy
+@t domáci problém a riešenie | Čo pomáha pri probléme: {}? | Pri akom domácom probléme pomáha: {}?
+vodný kameň v kanvici=ocot alebo kyselina citrónová;vŕzgajúce dvere=kvapka oleja na pánty;pleseň v kúpeľni=vetranie a protiplesňový prípravok;zápach v chladničke=miska so sódou bikarbónou;fľak od červeného vína=okamžité zasypanie soľou;žuvačka na látke=zmrazenie a odlomenie;upchatý odtok=vyčistenie sifónu;prepálená poistka=výmena za rovnaký typ;pripálený hrniec=odmočenie so sódou;mole v šatníku=levanduľa a cédrové drevo;zaschnutý štetec=namočenie do riedidla;zarosené okná=krátke intenzívne vetranie;statická elektrina na svetri=aviváž pri praní;kvapkajúci kohútik=nové tesnenie;slimáky v záhrade=zábrana z medenej pásky;vošky na ružiach=lienky alebo mydlový roztok
+@t rastlina a zaujímavosť | Čo platí o rastline {}? | O ktorej rastline platí: {}?
+levanduľa=vonia a odpudzuje mole;aloa=gél z listov upokojuje popáleninu;mucholapka=chytá hmyz;bambus=môže rásť takmer meter za deň;mimóza citlivá=po dotyku sklopí listy;slnečnica=mladé kvety sa otáčajú za slnkom;vianočná hviezda=má červené listene v zime;brečtan=popína sa po múroch;pivonka=kvitne veľkými kvetmi v máji a júni;konvalinka=je voňavá, ale jedovatá;tis=má jedovaté semená a ihličie;narcis=je jedovatý, zvieratá ho nejedia;žihľava=dá sa z nej urobiť hnojivý výluh;ďatelina=viaže dusík do pôdy;cesnak=odpudzuje podľa povier upírov;ginko=strom prežil od čias dinosaurov;sekvoja=patrí k najvyšším stromom sveta;baobab=ukladá vodu v hrubom kmeni;vanilka=je plod orchidey;šafran=korenie sa zbiera ručne z blizien
+@t práca v záhrade a význam | Čo znamená {}? | Ako sa volá činnosť: {}?
+mulčovanie=zakrytie pôdy kôrou alebo trávou;kompostovanie=rozklad bioodpadu na humus;pikírovanie=presádzanie malých sadeničiek;štepenie=spojenie vrúbľa s podpníkom;rez stromov=odstránenie prebytočných konárov;okopávanie=kyprenie pôdy motykou;priesada=mladá rastlina pripravená na výsadbu;jednotenie=vytrhanie prehustených klíčkov;závlaha=pravidelné dodávanie vody;striedanie plodín=pestovanie iných druhov na tom istom mieste každý rok;zelené hnojenie=zaoranie porastu do pôdy;opeľovanie=prenos peľu na bliznu;herbicíd=prípravok proti burine;fungicíd=prípravok proti plesniam;insekticíd=prípravok proti hmyzu;letnička=rastlina žijúca jeden rok;trvalka=rastlina rastúca viac rokov;substrát=zemina na pestovanie
+@t časť domu a účel | Na čo slúži alebo čo je {}? | Ktorá časť domu to je: {}?
+krov=drevená konštrukcia pod strechou;komín=odvádza spaliny;odkvap=zvádza dažďovú vodu zo strechy;základy=prenášajú váhu stavby do zeme;priečka=nenosná stena medzi izbami;terasa=vonkajšia plocha na sedenie;parapet=doska pod oknom;zárubňa=rám, v ktorom visia dvere;fasáda=vonkajší povrch budovy;podkrovie=obytný priestor pod strechou;zábradlie=chráni pred pádom zo schodov;izolácia=znižuje únik tepla;bleskozvod=odvedie blesk do zeme;hydroizolácia=bráni vlhkosti;žalúzie=regulujú slnečné svetlo;suterén=podlažie čiastočne pod zemou
+@s | Aká starostlivosť sa hodí pre {}? | Na akú bielizeň sa hodí: {}? | -
+citlivé materiály:nízka teplota;program vlna;ručné pranie;žehlenie na jednu bodku
+biela bavlna:vyššia teplota;bielidlo;žehlenie na tri bodky;program 90 stupňov
+@q
+Do ktorého kontajnera patrí sklenená fľaša?|do zeleného|do modrého|do žltého|do červeného
+Do ktorého kontajnera patria noviny?|do modrého|do zeleného|do žltého|do hnedého
+Do ktorého kontajnera patrí plastová fľaša?|do žltého|do modrého|do zeleného|do hnedého
+Do ktorého kontajnera patrí bioodpad?|do hnedého|do žltého|do modrého|do zeleného
+Kedy sa sadia cibuľky tulipánov?|na jeseň|v lete|na jar|v januári
+Koho sa boja záhradkári v máji?|ľadových mužov|troch kráľov|dušičiek|svätého Mikuláša
+Ako sa volajú traja ľadoví muži?|Pankrác, Servác, Bonifác|Gašpar, Melichar, Baltazár|Peter, Pavol, Ján|Cyril, Metod, Gorazd
+Kto nasleduje po troch ľadových mužoch v pranostikách?|Žofia|Barbora|Lucia|Katarína
+Ako dlho po dátume „minimálnej trvanlivosti“ možno potravinu zjesť?|aj neskôr, ak je v poriadku|nikdy|presne hodinu|sto rokov
+Aká teplota sa odporúča v spálni?|okolo 18 °C|okolo 26 °C|okolo 10 °C|okolo 30 °C
+Aká teplota je vhodná v chladničke?|okolo 4 °C|okolo 15 °C|okolo −18 °C|okolo 20 °C
+Aká teplota je vhodná v mrazničke?|−18 °C|−2 °C|4 °C|−60 °C

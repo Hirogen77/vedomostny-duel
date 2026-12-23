@@ -1,0 +1,42 @@
+# Doprava a autá
+@t automobilka a krajina pôvodu | Z ktorej krajiny pochádza automobilka {}? | -
+Toyota=Japonsko;Volvo=Švédsko;Fiat=Taliansko;Renault=Francúzsko;Škoda=Česko;Hyundai=Južná Kórea;Ford=USA;Dacia=Rumunsko;Seat=Španielsko;BMW=Nemecko;Jaguar=Spojené kráľovstvo;Lada=Rusko;Tata=India;Ferrari=Taliansko;Honda=Japonsko;Peugeot=Francúzsko;Kia=Južná Kórea;Tesla=USA;Tatra=Česko;Porsche=Nemecko;Bugatti=Francúzsko;Koenigsegg=Švédsko;BYD=Čína;Lamborghini=Taliansko;Mazda=Japonsko;Rolls-Royce=Spojené kráľovstvo;Zastava=Srbsko;Polonez=Poľsko;Trabant=Nemecká demokratická republika
+@t automobilka a znak | Čo má v znaku {}? | Ktorá automobilka má v znaku toto: {}?
+Ferrari=vzpínajúceho sa koňa;Lamborghini=býka;Audi=štyri kruhy;Mercedes-Benz=trojcípu hviezdu;Peugeot=leva;Škoda=okrídlený šíp;Citroën=dva obrátené véčka;Subaru=súhvezdie Plejád;Mitsubishi=tri diamanty;Renault=kosoštvorec;Opel=blesk v kruhu;Volkswagen=písmená V a W;BMW=modro-biele polia;Jaguar=skákajúcu mačkovitú šelmu;Maserati=trojzubec;Alfa Romeo=hada a kríž;Toyota=tri elipsy;Chevrolet=zlatý kríž nazývaný motýlik;Volvo=kruh so šípkou;Porsche=koňa zo Stuttgartu a pruhy
+@t model auta a značka | Ktorá značka vyrába alebo vyrábala model {}? | Ktorý model vyrába alebo vyrábala značka {}?
+Octavia=Škoda;Golf=Volkswagen;Corolla=Toyota;Clio=Renault;Focus=Ford;Civic=Honda;Mustang=Ford;Punto=Fiat;911=Porsche;Astra=Opel;Qashqai=Nissan;Duster=Dacia;Ibiza=Seat;Swift=Suzuki;Cayenne=Porsche;Countach=Lamborghini;Testarossa=Ferrari;Model S=Tesla;Tucson=Hyundai;Sportage=Kia;Berlingo=Citroën;XC90=Volvo;Outback=Subaru;Defender=Land Rover;Corvette=Chevrolet;Panda=Fiat;Chiron=Bugatti;Favorit=Škoda;Tiguan=Volkswagen;Yaris=Toyota
+@s | Čo patrí medzi {}? | Medzi aké dopravné prostriedky patrí {}? | Čo NEPATRÍ medzi {}?
+lode:trajekt;ponorka;katamaran;kajak;jachta;tanker;plachetnica
+lietajúce stroje:vrtuľník;vetroň;teplovzdušný balón;vzducholoď;dron;stíhačka
+koľajové vozidlá:električka;metro;lokomotíva;zubačka;rýchlovlak TGV;drezina
+jednostopové vozidlá:bicykel;motocykel;moped;skúter;chopper
+stavebné vozidlá:bager;buldozér;valec;žeriav;nakladač
+historické vozidlá:dostavník;velocipéd;rikša;koč;bojový voz
+@t časť auta a úloha | Akú úlohu má v aute {}? | Čo má v aute túto úlohu: {}?
+spojka=odpojí motor od prevodovky;katalyzátor=znižuje škodlivé látky vo výfuku;airbag=chráni pri náraze;ABS=bráni zablokovaniu kolies pri brzdení;tlmič=tlmí kmity pruženia;chladič=odvádza teplo z motora;alternátor=vyrába elektrinu počas jazdy;štartér=roztočí motor pri naštartovaní;tachometer=ukazuje rýchlosť;stierače=čistia čelné sklo;volant=mení smer jazdy;sviečka zapaľovania=zapáli zmes v benzínovom motore;turbodúchadlo=zvýši výkon stlačením vzduchu;ESP=stabilizuje auto v šmyku;tempomat=udržiava nastavenú rýchlosť;ručná brzda=zaistí stojace auto;výfuk=odvádza spaliny;palubný počítač=zobrazuje spotrebu a dojazd;rezerva=nahradí defektné koleso;detská sedačka=chráni najmenších cestujúcich;otáčkomer=ukazuje otáčky motora;diferenciál=umožní kolesám rôznu rýchlosť v zákrute
+@s | Ktorá dopravná značka patrí medzi {}? | Medzi aké značky patrí {}? | Ktorá značka NEPATRÍ medzi {}?
+zákazové:zákaz predchádzania;zákaz vjazdu;najvyššia povolená rýchlosť;zákaz odbočenia vľavo
+výstražné:nebezpečná zákruta;zver;padajúce kamene;železničné priecestie;klesanie
+príkazové:kruhový objazd;prikázaný smer jazdy;cestička pre cyklistov
+o prednosti:stoj, daj prednosť v jazde;hlavná cesta;prednosť pred protiidúcimi
+informačné:nemocnica;parkovisko;čerpacia stanica;diaľnica
+@t letecká spoločnosť a krajina | Z ktorej krajiny pochádza letecká spoločnosť {}? | -
+Lufthansa=Nemecko;Ryanair=Írsko;KLM=Holandsko;Qantas=Austrália;Emirates=Spojené arabské emiráty;Finnair=Fínsko;Aeroflot=Rusko;LOT=Poľsko;Wizz Air=Maďarsko;Iberia=Španielsko;TAP=Portugalsko;Qatar Airways=Katar;Delta=USA;Turkish Airlines=Turecko;Swiss=Švajčiarsko;El Al=Izrael;Air Canada=Kanada
+@t letisko a mesto | V ktorom meste alebo pri ktorom meste je letisko {}? | -
+Heathrow=Londýn;Charles de Gaulle=Paríž;Schiphol=Amsterdam;JFK=New York;Schwechat=Viedeň;Fiumicino=Rím;Václava Havla=Praha;Ferenca Liszta=Budapešť;Barajas=Madrid;O’Hare=Chicago;Chopinovo letisko=Varšava;Milana Rastislava Štefánika=Bratislava;Malpensa=Miláno;Gatwick=Londýn;Haneda=Tokio;El Prat=Barcelona
+@t dopravný pojem a význam | Čo znamená {}? | Ktorý pojem znamená: {}?
+kruhový objazd=križovatka s jazdou dookola stredu;aquaplaning=strata kontaktu pneumatiky s cestou na vode;karavan=pojazdné bývanie;diaľničná známka=poplatok za používanie diaľnic;STK=technická kontrola vozidla;emisná kontrola=meranie výfukových plynov;hybrid=auto so spaľovacím aj elektrickým motorom;elektromobil=auto poháňané len batériou;carsharing=krátkodobé zdieľanie áut;odťahová služba=preprava nepojazdných áut;zelená vlna=nadväzujúce zelené na semaforoch;mŕtvy uhol=miesto, ktoré vodič nevidí v zrkadle;brzdná dráha=vzdialenosť od začiatku brzdenia po zastavenie;reakčný čas=čas, kým vodič začne konať;konvoj=skupina vozidiel idúcich spolu;výhybka=mení smer koľajovej jazdy;pantograf=zberač prúdu na streche električky;kotva=drží loď na mieste;kormidlo=mení smer plavby;čierna skrinka=zaznamenáva údaje o lete;turbulencia=nepokojný vzduch pri lete;mólo=miesto na priväzovanie lodí;uzol=jednotka rýchlosti lodí a lietadiel;tachograf=zaznamenáva jazdu kamiónov
+@t priekopník dopravy a čin | Čím sa v doprave preslávil {}? | Kto sa v doprave preslávil týmto: {}?
+Karl Benz=patentom prvého automobilu;Henry Ford=pásovou výrobou modelu T;George Stephenson=parnou lokomotívou Rocket;bratia Montgolfierovci=teplovzdušným balónom;Charles Lindbergh=sólovým preletom Atlantiku;Louis Blériot=preletom kanála La Manche;Ferdinand Porsche=konštrukciou ľudového Chrobáka;Robert Fulton=úspešným parníkom;Ferdinand von Zeppelin=veľkými vzducholoďami;Igor Sikorskij=vrtuľníkmi;Enzo Ferrari=stajňou červených pretekárskych áut;Amelia Earhartová=ako prvá žena sama cez Atlantik;John Dunlop=pneumatikou plnenou vzduchom;Chuck Yeager=prekonaním rýchlosti zvuku;Hans Ledwinka=aerodynamickými Tatrami;Nils Bohlin=trojbodovým bezpečnostným pásom
+@y | V ktorom roku {}? | -
+patentoval Karl Benz automobil=1886;vzlietli bratia Wrightovci=1903;sa potopil Titanic=1912;začal Ford vyrábať model T=1908;otvorili londýnske metro=1863;zhorela vzducholoď Hindenburg=1937;začal lietať Concorde s cestujúcimi=1976;slávnostne otvorili tunel pod kanálom La Manche=1994;preletel Lindbergh Atlantik=1927;otvorili Panamský prieplav=1914;prvý raz vzlietol Boeing 747=1969;otvorili pražské metro=1974;vyrobili prvý Trabant=1957;začali jazdiť vlaky TGV s cestujúcimi=1981
+@q
+Aká je najvyššia povolená rýchlosť na slovenskej diaľnici?|130 km/h|110 km/h|150 km/h|90 km/h
+Aká je najvyššia povolená rýchlosť v obci na Slovensku?|50 km/h|60 km/h|40 km/h|90 km/h
+Aká je najvyššia povolená rýchlosť mimo obce na Slovensku?|90 km/h|70 km/h|100 km/h|110 km/h
+Koľko promile alkoholu smie mať vodič na Slovensku?|0|0,5|0,2|0,8
+Na ktorej strane cesty sa jazdí v Anglicku?|vľavo|vpravo|v strede|podľa dohody
+Ktorá krajina má skratku na aute PL?|Poľsko|Portugalsko|Palestína|Peru
+Ktorá krajina má na aute skratku CH?|Švajčiarsko|Čína|Chorvátsko|Česko
+Ktorá krajina má na aute skratku HR?|Chorvátsko|Maďarsko|Honduras|Grécko
+Koľko kolies má trojkolka?|3|2|4|6

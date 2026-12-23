@@ -32,6 +32,7 @@ label{display:block;margin-bottom:8px;font-weight:600}
 .av{display:block;aspect-ratio:1;flex:none}
 .av img{display:block;width:100%;height:100%;filter:drop-shadow(0 6px 10px #0006)}
 .ob{display:block;width:40px;aspect-ratio:1;flex:none;background:url(img/ikony.webp) 0 0/600% 300%}
+.ob2{background-image:url(img/ikony2.webp);background-size:600% 200%}
 .ic{width:24px;height:24px;flex:none;display:block}
 .mark{width:26px;height:26px;stroke-width:3.5;flex:none}
 

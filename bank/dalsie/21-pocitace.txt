@@ -1,0 +1,45 @@
+# Počítače a internet
+@s | Čo patrí medzi {}? | Kam v počítačovom svete patrí {}? | Čo NEPATRÍ medzi {}?
+sociálne siete:Facebook;Instagram;TikTok;LinkedIn;Snapchat;Mastodon
+webové prehliadače:Chrome;Firefox;Safari;Opera;Edge;Brave
+operačné systémy:Windows;macOS;Linux;Android;iOS;ChromeOS
+programovacie jazyky:Python;JavaScript;Java;C++;Rust;PHP;Swift;Kotlin
+grafické programy:Photoshop;GIMP;Inkscape;Blender;CorelDRAW;Figma
+internetové vyhľadávače:Google;Bing;DuckDuckGo;Seznam;Baidu
+komunikačné aplikácie:WhatsApp;Viber;Telegram;Signal;Discord
+@s | Čo patrí medzi {}? | Medzi aké časti patrí {}? | Čo NEPATRÍ medzi {}?
+vstupné zariadenia:klávesnica;myš;skener;mikrofón;webkamera;touchpad
+výstupné zariadenia:monitor;tlačiareň;reproduktory;projektor;slúchadlá
+vnútorné súčiastky:procesor;základná doska;operačná pamäť;grafická karta;zdroj;ventilátor
+úložiská údajov:SSD disk;USB kľúč;pamäťová karta;DVD;cloud;disketa
+sieťové zariadenia:router;switch;modem;Wi-Fi opakovač
+@t prípona súboru a druh | Čo obsahuje súbor s príponou {}? | -
+.docx=textový dokument;.xlsx=tabuľku;.pptx=prezentáciu;.mp3=zvuk;.mp4=video;.zip=komprimovaný archív;.exe=spustiteľný program pre Windows;.html=webovú stránku;.pdf=dokument na čítanie a tlač;.psd=projekt Photoshopu;.apk=aplikáciu pre Android;.csv=údaje oddelené čiarkami;.ttf=písmo;.gif=animovaný obrázok;.py=program v Pythone;.dwg=technický výkres AutoCADu
+@t skratka a význam | Čo znamená skratka {}? | Ktorá skratka znamená toto: {}?
+CPU=procesor;GPU=grafický procesor;RAM=operačná pamäť;ROM=pamäť len na čítanie;SSD=rýchly disk bez pohyblivých častí;USB=univerzálne sériové rozhranie;URL=adresa stránky;HTML=jazyk na tvorbu stránok;CSS=štýly vzhľadu stránok;VPN=virtuálna súkromná sieť;IP=číselná adresa zariadenia v sieti;DNS=prekladač mien na adresy;AI=umelá inteligencia;SQL=jazyk na prácu s databázou;PDF=prenosný formát dokumentu;BIOS=základný program pri štarte počítača;IoT=internet vecí;OCR=rozpoznávanie textu z obrázka;UX=používateľský zážitok;2FA=dvojstupňové overenie;NFC=bezdotykový prenos na pár centimetrov;GPS=určovanie polohy družicami;WWW=celosvetová sieť stránok;FAQ=často kladené otázky;SMS=krátka textová správa;SEO=optimalizácia pre vyhľadávače;HTTPS=zabezpečený prenos stránok;LAN=miestna sieť;DDoS=útok zahltením servera;CAPTCHA=test, či ste človek
+@t klávesová skratka a účinok | Čo zvyčajne urobí vo Windows skratka {}? | Ktorá skratka vo Windows zvyčajne urobí toto: {}?
+Ctrl + C=skopíruje;Ctrl + V=vloží;Ctrl + X=vystrihne;Ctrl + Z=vráti posledný krok;Ctrl + S=uloží;Ctrl + P=vytlačí;Ctrl + A=označí všetko;Ctrl + F=hľadá v texte;Alt + Tab=prepína okná;Alt + F4=zatvorí okno;Ctrl + B=zapne tučné písmo;Ctrl + Shift + T=obnoví zatvorenú kartu prehliadača;Windows + L=uzamkne počítač;Windows + D=zobrazí plochu;F5=obnoví stránku;Ctrl + Alt + Delete=otvorí bezpečnostnú ponuku;Windows + V=otvorí históriu schránky;Ctrl + T=otvorí novú kartu;Ctrl + K=vloží odkaz
+@t osobnosť a prínos | Čím je známa osobnosť technológií: {}? | Ktorá osobnosť technológií je známa týmto: {}?
+Bill Gates=spoluzaložením Microsoftu;Steve Jobs=spoluzaložením Apple;Mark Zuckerberg=založením Facebooku;Tim Berners-Lee=vynájdením webu;Alan Turing=lúštením Enigmy a teóriou počítačov;Ada Lovelaceová=prvým programom v dejinách;Linus Torvalds=jadrom Linuxu;Larry Page a Sergey Brin=založením Googlu;Jeff Bezos=založením Amazonu;Jimmy Wales=Wikipédiou;Charles Babbage=návrhom mechanického počítača;Grace Hopperová=prekladačom a prvým „bugom“, moľou v počítači;Elon Musk=vedením Tesly a SpaceX;Guido van Rossum=jazykom Python;Dennis Ritchie=jazykom C;Sam Altman=vedením OpenAI;Steve Wozniak=zostrojením počítača Apple I;John von Neumann=schémou počítača s programom v pamäti;Miroslav Trnka=spoluzaložením firmy ESET;Vint Cerf=protokolmi internetu TCP/IP;Douglas Engelbart=vynájdením počítačovej myši;Martin Cooper=prvým mobilným telefónom;Satoši Nakamoto=bitcoinom;Garri Kasparov=prehrou s počítačom Deep Blue
+@t pojem a význam | Čo znamená počítačový pojem {}? | Ktorý počítačový pojem znamená: {}?
+firewall=ochrana siete pred neželanou komunikáciou;phishing=podvodné lákanie hesiel;spam=nevyžiadaná pošta;malvér=škodlivý softvér;ransomvér=vydieranie zašifrovaním údajov;trójsky kôň=škodlivý program tváriaci sa užitočne;cookies=malé súbory, ktoré si ukladá stránka;cache=dočasná rýchla pamäť;cloud=ukladanie údajov na vzdialených serveroch;server=počítač poskytujúci služby iným;algoritmus=presný postup riešenia;open source=program s verejným zdrojovým kódom;bug=chyba v programe;backup=záloha údajov;hacker=človek, ktorý preniká do systémov;streaming=prehrávanie bez sťahovania celého súboru;podcast=zvukový program na internete;hashtag=slovo označené mriežkou;emoji=obrázkový znak nálady;meme=vtipný obrázok šírený na internete;influencer=človek s veľkým vplyvom na sieťach;unboxing=video s rozbaľovaním tovaru;deepfake=umelo vytvorené falošné video;chatbot=program, ktorý s vami píše;strojové učenie=program sa učí z príkladov;blockchain=reťaz zabezpečených záznamov;QR kód=štvorcový kód na skenovanie;pixel=najmenší bod obrazu;rozlíšenie=počet bodov na obrazovke;aktualizácia=novšia verzia programu;doména=meno webovej stránky;ikona=malý obrázok, ktorý spustí program;widget=malý prvok na ploche telefónu;incognito=okno, ktoré neukladá históriu;troll=človek, ktorý na internete zámerne provokuje;metaverzum=spoločný virtuálny svet;edge computing=spracovanie blízko zariadenia
+@t firma a výrobok alebo služba | Čo vytvorila alebo prevádzkuje firma {}? | Ktorá firma vytvorila alebo prevádzkuje: {}?
+Apple=iPhone;Microsoft=Windows;Google=Android;Amazon=Kindle;Meta=Instagram;Samsung=telefóny Galaxy;Sony=PlayStation;OpenAI=ChatGPT;Adobe=Photoshop;Intel=procesory Core;AMD=procesory Ryzen;Nvidia=grafické karty GeForce;ESET=antivírus NOD32;Sygic=navigáciu z Bratislavy;ByteDance=TikTok;Spotify AB=hudobnú službu zo Švédska;Netflix=streamovanie seriálov;IBM=superpočítač Deep Blue;Nokia=telefón 3310;Anthropic=asistenta Claude;Atlassian=Jiru;Logitech=myši a klávesnice zo Švajčiarska
+@y | V ktorom roku {}? | -
+predstavil Steve Jobs prvý iPhone=2007;založili Google=1998;spustili Facebook=2004;založili YouTube=2005;založili Microsoft=1975;založili Apple=1976;vznikla Wikipédia=2001;vyšiel Windows 95=1995;poslali prvú SMS=1992;vznikla prvá webová stránka=1991;porazil Deep Blue Kasparova v zápase=1997;predstavili ChatGPT=2022;spustili Twitter=2006;vyšiel Android 1.0=2008;poslali prvý sieťový e-mail so zavináčom=1971;predstavili iPad=2010
+@q
+Koľko bitov má bajt?|8|10|16|4
+Koľko kilobajtov má megabajt v dvojkovej sústave?|1024|100|8|512
+Ako sa volá znak @?|zavináč|mriežka|vlnovka|hviezdička
+Ako sa volá znak #?|mriežka|zavináč|ampersand|percento
+Ako sa volá znak &?|ampersand|zavináč|vlnovka|stríška
+Ktorá doména patrí Slovensku?|.sk|.sl|.si|.sv
+Ktorá doména patrí Česku?|.cz|.ch|.cs|.ce
+Ktorá doména patrí Nemecku?|.de|.ge|.ne|.nm
+Ktorá doména patrí Rakúsku?|.at|.au|.ra|.os
+Ktorá doména patrí Švajčiarsku?|.ch|.sw|.sv|.cz
+Aké zviera je maskotom Linuxu?|tučniak|líška|gepard|kosatka
+Ktoré dve číslice používa dvojková sústava?|0 a 1|1 a 2|0 a 2|5 a 10
+Ktorá slovenská firma vytvorila antivírus NOD?|ESET|Avast|Kaspersky|McAfee
+Ktoré heslo je najsilnejšie?|k7#Vlak!mesiac92|123456|heslo|peter
+Čo je najlepšie urobiť s podozrivou prílohou e-mailu?|neotvárať ju|otvoriť ju|poslať kamarátom|vytlačiť ju

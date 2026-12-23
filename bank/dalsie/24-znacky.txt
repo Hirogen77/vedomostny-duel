@@ -1,0 +1,38 @@
+# Značky a firmy
+@t značka a krajina pôvodu | Z ktorej krajiny pochádza značka {}? | -
+IKEA=Švédsko;Nokia=Fínsko;Samsung=Južná Kórea;Nestlé=Švajčiarsko;Adidas=Nemecko;Nike=USA;Zara=Španielsko;Sony=Japonsko;Philips=Holandsko;LEGO=Dánsko;Lidl=Nemecko;Tesco=Spojené kráľovstvo;H&M=Švédsko;Gucci=Taliansko;Chanel=Francúzsko;Rolex=Švajčiarsko;Red Bull=Rakúsko;Heineken=Holandsko;Guinness=Írsko;Baťa=Česko;Swarovski=Rakúsko;Bosch=Nemecko;Huawei=Čína;Nintendo=Japonsko;Kofola=Česko;Tchibo=Nemecko;Carrefour=Francúzsko;Pandora=Dánsko;Xiaomi=Čína;Lacoste=Francúzsko;Puma=Nemecko;Benetton=Taliansko;Milka=Švajčiarsko;Ferrero=Taliansko;Lindt=Švajčiarsko;Orion=Česko;L’Oréal=Francúzsko;Ray-Ban=USA;Spar=Holandsko
+@t slovenská firma alebo značka a výrobok | Čím je známa slovenská značka alebo firma {}? | Ktorá slovenská značka alebo firma je známa týmto: {}?
+Sedita=Horalkami;Figaro=čokoládami z Bratislavy;Vinea=hroznovým nápojom;Slovnaft=benzínom a rafinériou;Zlatý Bažant=pivom z Hurbanova;Rajo=mliekom a jogurtmi;ESET=antivírusom;Matador=pneumatikami;Chemosvit=fóliami zo Svitu;Rajec=pramenitou vodou z Rajeckej doliny;Budiš=minerálkou z Turca;Salvator=minerálkou z Lipoviec;Tatravagónka=železničnými vozňami z Popradu;Tauris=údeninami z Rimavskej Soboty;Modranská majolika=ručne maľovanou keramikou;Kremnická mincovňa=mincami;Šariš=pivom z Veľkého Šariša;Palma=olejom a tukmi;IDC Holding=oblátkami z Trnavy a Cífera;St. Nicolaus=liehovinami z Liptova;Hubert=sektom zo Serede;Aeromobil=lietajúcim autom;Rona=sklom z Lednických Rovní;Duslo=hnojivami zo Šale;Baliarne obchodu Poprad=čajmi a kávou;Dedoles=veselými ponožkami;Kia Slovakia=autami zo Žiliny;Slovenská pošta=doručovaním listov
+@t slogan a značka | Ktorej značke patrí slogan {}? | Aký slogan používa alebo používala značka {}?
+Just do it=Nike;Impossible is nothing=Adidas;Think different=Apple;I’m lovin’ it=McDonald’s;Dáva vám krídla=Red Bull;Connecting people=Nokia;Lebo si to zaslúžite=L’Oréal;Have a break=KitKat;Náskok vďaka technike=Audi;Das Auto=Volkswagen;Topí sa v ústach, nie v rukách=M&M’s;Taste the rainbow=Skittles;Open happiness=Coca-Cola;Simply clever=Škoda;The Power of Dreams=Honda;Čistá radosť z jazdy=BMW;Najlepšie alebo nič=Mercedes-Benz;Keď ju miluješ, nie je čo riešiť=Kofola
+@t značka a logo | Čo je v logu značky {}? | Ktorá značka má v logu toto: {}?
+Apple=nahryznuté jablko;Lacoste=krokodíl;Puma=skákajúca puma;Nike=zahnutá fajka;Starbucks=morská panna;Red Bull=dva býky pred slnkom;WWF=panda;Playboy=zajačik s motýlikom;Shell=mušľa;McDonald’s=zlaté oblúky;Adidas=tri pruhy;Milka=fialová krava;KFC=plukovník s bradkou;Pringles=fúzatý pán;Firefox=líška okolo zemegule;Android=zelený robot;Michelin=panáčik z pneumatík;Toblerone=hora s ukrytým medveďom;Versace=hlava Medúzy;Hermès=koč s koňom;Rolex=koruna;Target=červený terč;Burger King=nápis medzi žemľami;Olympijský výbor=päť kruhov;Nestlé=vtáčie hniezdo;Jägermeister=jeleň s krížom;Bacardi=netopier;Timberland=strom;Peugeot=lev;Dove=holubica
+@s | Čo patrí medzi {}? | Medzi aké značky patrí {}? | Čo NEPATRÍ medzi {}?
+módne značky:Zara;Gucci;Prada;H&M;Levi’s;Dior;Versace
+športové značky:Nike;Adidas;Puma;Reebok;Asics;Under Armour
+hodinárske značky:Rolex;Omega;Swatch;Casio;Tissot;Longines
+nápoje:Coca-Cola;Pepsi;Fanta;Kofola;Sprite;Schweppes
+obchodné reťazce:Lidl;Kaufland;Tesco;Billa;Coop Jednota;Spar
+kozmetické značky:Nivea;L’Oréal;Dove;Garnier;Avon;Sephora
+banky a platby:Visa;Mastercard;PayPal;Tatra banka;Slovenská sporiteľňa
+sladkosti:Milka;KitKat;Horalky;Snickers;Toblerone;Haribo
+elektronika:Samsung;Sony;LG;Philips;Panasonic;Xiaomi
+@t zakladateľ alebo podnikateľ a firma | Akú firmu alebo značku založil(a) {}? | Kto založil firmu alebo značku {}?
+Ingvar Kamprad=IKEA;Walt Disney=Disney;Henry Ford=Ford;Jeff Bezos=Amazon;Tomáš Baťa=Baťa;Coco Chanel=Chanel;Adolf Dassler=Adidas;Rudolf Dassler=Puma;Sam Walton=Walmart;Enzo Ferrari=Ferrari;Dietrich Mateschitz=Red Bull;Levi Strauss=Levi’s;Amancio Ortega=Zara;Estée Lauderová=Estée Lauder;Soičiró Honda=Honda;Milton Hershey=Hershey’s;Richard Branson=Virgin;Phil Knight=Nike;Jack Ma=Alibaba;Harland Sanders=KFC;Reed Hastings=Netflix;Werner von Siemens=Siemens;Hans Riegel=Haribo
+@t pojem z obchodu a peňazí a význam | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+akcia=podiel na firme;dividenda=vyplatený podiel zo zisku;burza=miesto obchodovania s cennými papiermi;inflácia=rast cenovej hladiny;recesia=pokles hospodárstva;zľava=zníženie ceny;faktúra=účet za dodaný tovar;hypotéka=úver na bývanie;úrok=cena požičaných peňazí;franšíza=podnikanie pod cudzou značkou za poplatok;ochranná známka=právne chránené označenie;startup=mladá rýchlo rastúca firma;konkurz=riešenie úpadku firmy;monopol=jediný predajca na trhu;outlet=predajňa so zlacnenými kolekciami;e-shop=obchod na internete;reklamácia=uplatnenie chyby tovaru;marketing=propagácia a predaj výrobkov;kryptomena=digitálna mena bez centrálnej banky;clo=poplatok za dovoz tovaru;dopyt=záujem kupujúcich;sponzor=ten, kto platí za propagáciu na podujatí;leasing=prenájom s možnosťou odkúpenia;rabat=zľava pre obchodníka;cashback=vrátenie časti peňazí po nákupe;bankrot=neschopnosť platiť dlhy;Black Friday=novembrový deň veľkých zliav
+@t mena a krajina | V ktorej krajine sa platí menou {}? | Akou menou sa platí v krajine {}?
+jen=Japonsko;libra šterlingov=Spojené kráľovstvo;zlotý=Poľsko;forint=Maďarsko;jüan=Čína;rubeľ=Rusko;rupia=India;won=Južná Kórea;baht=Thajsko;hrivna=Ukrajina;real=Brazília;rand=Južná Afrika;šekel=Izrael;dong=Vietnam;dirham=Spojené arabské emiráty;lek=Albánsko;lari=Gruzínsko;tenge=Kazachstan;sol=Peru;ringgit=Malajzia
+@y | V ktorom roku {}? | -
+založili IKEA=1943;založili Amazon=1994;otvorili prvú reštauráciu McDonald’s=1940;založili Nike=1964;začalo Slovensko platiť eurom=2009;zaviedli eurové bankovky v obehu=2002;krachla newyorská burza na Wall Streete=1929;založili firmu Baťa=1894;vznikol ESET=1992;založili Netflix=1997;vznikol Bitcoin=2009;uviedli na trh Kofolu=1960
+@q
+Čo je na slovenskej strane mincí 1 € a 2 €?|dvojkríž na trojvrší|Kriváň|Bratislavský hrad|lipový list
+Čo je na slovenských minciach 1, 2 a 5 centov?|Kriváň|Bratislavský hrad|dvojkríž|Dunaj
+Čo je na slovenských minciach 10, 20 a 50 centov?|Bratislavský hrad|Kriváň|Spišský hrad|dvojkríž
+Akú najvyššiu hodnotu má bežná eurová minca?|2 €|1 €|5 €|50 centov
+Ktorá eurobankovka je modrá?|20 €|10 €|50 €|100 €
+Ktorá eurobankovka je oranžová?|50 €|20 €|5 €|10 €
+Ktorá eurobankovka je červená?|10 €|20 €|50 €|100 €
+Ktorá eurobankovka je zelená?|100 €|50 €|20 €|10 €
+Kde sídli Národná banka Slovenska?|v Bratislave|v Košiciach|v Kremnici|v Banskej Bystrici
+Kde sa razia slovenské euromince?|v Kremnici|v Bratislave|v Trnave|v Prahe

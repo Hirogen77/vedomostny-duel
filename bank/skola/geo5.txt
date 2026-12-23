@@ -1,0 +1,61 @@
+# Planéta Zem
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+zemská os=myslená priamka cez severný a južný pól;rotácia Zeme=otáčanie okolo vlastnej osi;obeh Zeme=pohyb okolo Slnka;rovník=najdlhšia rovnobežka deliaca Zem na severnú a južnú pologuľu;nultý poludník=poludník prechádzajúci cez Greenwich;poludník=polkružnica spájajúca póly;rovnobežka=kružnica rovnobežná s rovníkom;obratník Raka=rovnobežka 23,5° severnej šírky;obratník Kozorožca=rovnobežka 23,5° južnej šírky;polárny kruh=rovnobežka 66,5° zemepisnej šírky;polárna noc=obdobie, keď slnko dlhšie ako deň nevyjde;polárny deň=obdobie, keď slnko dlhšie ako deň nezapadne;časové pásmo=územie s rovnakým časom;dátumová hranica=čiara, na ktorej sa mení dátum;rovnodennosť=deň a noc sú rovnako dlhé;slnovrat=deň s najdlhším alebo najkratším dňom;glóbus=zmenšený model Zeme;zemepisná šírka=vzdialenosť od rovníka v stupňoch;zemepisná dĺžka=vzdialenosť od nultého poludníka v stupňoch;družica=teleso obiehajúce okolo planéty
+@t planéta a jej poradie od Slnka | Koľkou planétou od Slnka je {}? | Ktorá planéta je od Slnka {}?
+Merkúr=prvá;Venuša=druhá;Zem=tretia;Mars=štvrtá;Jupiter=piata;Saturn=šiesta;Urán=siedma;Neptún=ôsma
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+svetadiely:Európa;Ázia;Afrika;Severná Amerika;Južná Amerika;Austrália;Antarktída
+oceány:Tichý oceán;Atlantický oceán;Indický oceán;Severný ľadový oceán;Južný oceán
+planéty:Mars;Saturn;Venuša;Urán;Neptún
+@q
+Ktorý svetadiel je najväčší?|Ázia|Afrika|Európa|Severná Amerika
+Ktorý svetadiel je najmenší?|Austrália|Európa|Antarktída|Južná Amerika
+Ktorý oceán je najväčší?|Tichý|Atlantický|Indický|Severný ľadový
+Koľko percent povrchu Zeme pokrýva voda?|asi 71 %|asi 50 %|asi 29 %|asi 90 %
+Ktorý tvar má Zem?|približne guľa sploštená na póloch|dokonalá kocka|disk|valec
+Prečo sa striedajú ročné obdobia?|os Zeme je naklonená a Zem obieha okolo Slnka|Mesiac zatieňuje Slnko|Slnko mení veľkosť|Zem sa zastavuje
+Kedy je na severnej pologuli leto?|keď je k Slnku priklonená severná pologuľa|keď je Zem najďalej od Mesiaca|keď je priklonená južná pologuľa|stále
+Aké ročné obdobie je v Austrálii v januári?|leto|zima|jar|jeseň
+Ktorým smerom sa otáča Zem?|zo západu na východ|z východu na západ|zo severu na juh|z juhu na sever
+O koľko stupňov sa Zem otočí za hodinu?|o 15°|o 10°|o 30°|o 1°
+Kto prvý oboplával Zem so svojou výpravou?|Magalhães|Kolumbus|Marco Polo|Cook
+# Mapa, mierka a súradnice
+@t druh mapy alebo značka a jej opis | Čo znázorňuje alebo znamená {}? | Čo má tento význam: {}?
+fyzická mapa=povrch, rieky a výšky pomocou farieb;politická mapa=štáty a ich hranice;turistická mapa=chodníky a zaujímavosti;automapa=cestnú sieť;atlas=súbor máp zviazaný do knihy;vrstevnica=čiara spájajúca miesta s rovnakou nadmorskou výškou;legenda mapy=vysvetlenie mapových značiek;grafická mierka=úsečka na určovanie vzdialeností;hnedá farba=pohoria;zelená farba=nížiny;modrá farba=vodstvo;nadmorská výška=zvislá vzdialenosť miesta od hladiny mora;GPS prístroj=určuje polohu pomocou družíc;smerovník=ukazuje smer a čas chôdze k cieľu
+# Povrch, vody a ovzdušie
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+nížina=rovina do 200 m nad morom;vysočina=vyššie položené zvlnené územie;kaňon=hlboké údolie so strmými stenami;tiesňava=úzka časť doliny so skalnými stenami;sopka=hora, z ktorej vyteká láva;polostrov=pevnina z troch strán obklopená vodou;ostrov=pevnina zo všetkých strán obklopená vodou;záliv=časť mora vybiehajúca do pevniny;prieliv=úzky pás mora medzi dvoma pevninami;prieplav=umelá vodná cesta;delta=vejárovité ústie rieky s ramenami;povodie=územie, z ktorého voda odteká do jednej rieky;meander=zákruta rieky;vodopád=miesto, kde voda padá cez skalný stupeň;počasie=okamžitý stav ovzdušia;podnebie=dlhodobý stav počasia;atmosféra=vzdušný obal Zeme;hydrosféra=vodný obal Zeme;pedosféra=pôdny obal Zeme;príliv=pravidelné stúpanie morskej hladiny;odliv=pravidelný pokles morskej hladiny;tornádo=ničivý vzdušný vír;jaskyňa=podzemný priestor vytvorený vodou;gejzír=prameň vystrekujúci horúcu vodu;pohorie=pás vrchov;more=slaná voda na okraji oceánu;jazero=prirodzená vodná plocha na pevnine
+@s | Ktorá zaujímavosť Zeme patrí medzi {}? | Medzi aké objekty patrí {}? | Čo NEPATRÍ medzi {}?
+sopky:Etna;Vezuv;Fudži;Kilimandžáro;Krakatoa
+vodopády:Niagarské;Viktóriine;Angelov;Iguazú
+jazerá:Bajkal;Viktóriino;Titicaca;Horné;Balaton
+rieky:Níl;Amazonka;Dunaj;Volga;Mississippi
+pohoria:Himaláje;Andy;Alpy;Kordillery;Kaukaz
+púšte:Sahara;Gobi;Atacama;Kalahari
+ostrovy:Grónsko;Madagaskar;Island;Borneo;Cyprus
+# Krajiny a život na Zemi
+@s | Čo je typické pre krajinu: {}? | Ktorej krajine zodpovedá {}? | Čo NIE JE typické pre krajinu: {}?
+tropický dažďový les:bohatá výšková vrstva stromov;orangutan;lianovité rastliny;denné lejaky
+savana:žirafy a levy;vysoká tráva a baobaby;obdobie sucha a dažďa
+púšť:piesočné duny;ťavy a oázy;takmer žiadne zrážky
+lesy mierneho pásma:dub a buk;jeleň;striedanie štyroch ročných období
+tajga:rozsiahle ihličnaté lesy;los a sobol;dlhá chladná zima
+tundra:machy a lišajníky;soby;trvalo zamrznutá pôda
+polárna krajina:ľadovec;ľadový medveď alebo tučniak;teploty hlboko pod nulou
+step:trávnatá krajina mierneho pásma;stáda koní;úrodné černozeme
+@s | Ktorú stavbu alebo pamiatku nájdeme {}? | Kde nájdeme {}? | -
+v Egypte:pyramídy v Gíze;chrám Abu Simbel
+v Číne:Veľký múr;Zakázané mesto
+vo Francúzsku:Eiffelova veža;palác Versailles
+v Taliansku:Koloseum;šikmá veža v Pise
+v USA:Socha slobody;Golden Gate Bridge
+v Indii:Tádž Mahal;chrámy v Khajuráho
+@t cestovateľ a jeho cesta | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Roald Amundsen=prvý dosiahol južný pól;Edmund Hillary=prvý vystúpil na Mount Everest so šerpom Tenzingom;Marco Polo=cestoval do Číny;Krištof Kolumbus=doplával do Ameriky v roku 1492;Fernão de Magalhães=viedol prvú plavbu okolo sveta;Jacques Piccard=ponoril sa do Mariánskej priekopy;David Livingstone=preskúmal vnútro Afriky;Robert Peary=vydal sa na severný pól;Móric Beňovský=slovenský rodák, ktorý sa dostal na Madagaskar;Milan Rastislav Štefánik=cestoval na Tahiti pozorovať hviezdy
+@q
+Ktorá hora je najvyššia na svete?|Mount Everest|K2|Kilimandžáro|Mont Blanc
+Ktoré miesto oceánu je najhlbšie?|Mariánska priekopa|Jávska priekopa|Bermudský trojuholník|Stredoatlantický chrbát
+Ktorá púšť je najväčšia horúca púšť sveta?|Sahara|Gobi|Kalahari|Atacama
+Ktorý prieliv oddeľuje Európu od Afriky?|Gibraltársky|Beringov|Lamanšský|Bospor
+Ktorý plyn tvorí najväčšiu časť ovzdušia?|dusík|kyslík|oxid uhličitý|vodík
+Čo si vziať na geografickú vychádzku?|mapu a kompas|televízor|mikroskop a kladivko|akvárium

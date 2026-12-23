@@ -1,0 +1,33 @@
+# Zdroje uhľovodíkov a organické látky
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+organická látka=zlúčenina uhlíka okrem niekoľkých výnimiek;uhľovodík=zlúčenina uhlíka a vodíka;derivát uhľovodíka=látka, v ktorej je vodík nahradený iným atómom alebo skupinou;ropa=hnedočierna horľavá zmes uhľovodíkov z podzemia;frakčná destilácia=spôsob oddeľovania zložiek ropy;polymerizácia=spájanie malých molekúl do veľkých;makromolekula=veľmi veľká molekula zložená z opakujúcich sa častí;monomér=malá molekula, z ktorej vzniká plast;alkán=uhľovodík s jednoduchými väzbami;alkén=uhľovodík s jednou dvojitou väzbou;alkín=uhľovodík s jednou trojitou väzbou;arén=uhľovodík s benzénovým jadrom;alkoholové kvasenie=premena cukru na etanol a oxid uhličitý;esterifikácia=reakcia alkoholu s karboxylovou kyselinou;enzým=biokatalyzátor bielkovinovej povahy;hormón=látka riadiaca deje v tele;vitamín=látka potrebná v malom množstve, telo si ju väčšinou nevie vytvoriť;tuk=ester glycerolu a mastných kyselín;bielkovina=látka zložená z aminokyselín;sacharid=látka z uhlíka, vodíka a kyslíka, zdroj energie;detergent=syntetická čistiaca látka;recyklácia=opätovné spracovanie odpadu na surovinu
+@t látka a jej využitie | Na čo sa používa {}? | Ktorá látka má toto využitie: {}?
+metán=hlavná zložka zemného plynu na kúrenie;propán s butánom=náplň plynových bômb na varenie;acetylén=zváranie a rezanie kovov;etylén=výroba polyetylénu a dozrievanie ovocia;etanol=dezinfekcia a výroba liehovín;glycerol=výroba krémov a kozmetiky;kyselina octová=konzervovanie zeleniny;acetón=odlakovač na nechty;naftalén=kedysi prostriedok proti moliam;toluén=rozpúšťadlo farieb;asfalt=povrch ciest;nafta=palivo dieselových motorov;kerozín=palivo lietadiel;benzín=palivo zážihových motorov;parafín=výroba sviečok;freóny=kedysi náplň chladničiek, škodia ozónu;chloroform=kedysi narkotikum pri operáciách;etylénglykol=nemrznúca zmes do chladičov
+@t plast a jeho použitie | Čo sa vyrába z materiálu {}? | Z ktorého plastu sa vyrába toto: {}?
+polyetylén=vrecká a tašky;polyvinylchlorid (PVC)=podlahy a okenné rámy;polystyrén=izolačné dosky a obaly na vajcia;PET=fľaše na nápoje;teflón=povrch panvíc;polyuretán=penové matrace;nylon=pančuchy a silon;plexisklo=náhrada okenného skla
+# Prírodné látky
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+jednoduché sacharidy:glukóza;fruktóza;hroznový cukor
+zložité sacharidy:škrob;celulóza;glykogén
+tuky:olivový olej;bravčová masť;slnečnicový olej
+bielkoviny:keratín;hemoglobín;kolagén;vaječný bielok
+karboxylové kyseliny:kyselina mravčia;kyselina octová;kyselina citrónová;kyselina mliečna
+halogénderiváty:trichlórmetán;freón;chlóretén
+@t látka a jej výskyt | Kde sa vyskytuje {}? | Ktorá látka sa vyskytuje tu: {}?
+glukóza=v hrozne a mede;fruktóza=v ovocí;sacharóza=v cukrovej repe a trstine;laktóza=v mlieku;škrob=v zemiakoch a obilí;celulóza=v dreve a bavlne;glykogén=v pečeni živočíchov;kyselina mravčia=v žihľave a mravcoch;kyselina citrónová=v citrusových plodoch;kyselina mliečna=v kyslom mlieku a unavených svaloch;kyselina šťaveľová=v rebarbore a šťaveli;kofeín=v káve a čaji;nikotín=v tabaku;chlorofyl=v zelených listoch;hemoglobín=v červených krvinkách;keratín=vo vlasoch a nechtoch
+@t vitamín a následok jeho nedostatku | Čo spôsobuje nedostatok vitamínu {}? | Nedostatok ktorého vitamínu spôsobuje {}?
+A=šeroslepotu;B1=chorobu beri-beri;C=skorbut;D=krivicu;K=poruchy zrážania krvi;B12=chudokrvnosť
+@t vitamín a jeho dobrý zdroj | V čom je veľa vitamínu {}? | -
+A=v mrkve;C=v šípkach a paprike;D=v rybom tuku;E=v rastlinných olejoch;K=v listovej zelenine
+@q
+Kde sa na Slovensku spracúva ropa?|v rafinérii v Bratislave|v Žiari nad Hronom|v Tatrách|v Kremnici
+Čo vzniká pri dokonalom horení uhľovodíkov?|oxid uhličitý a voda|oxid uhoľnatý a sadze|vodík a kyslík|dusík a voda
+Ktorý jedovatý plyn vzniká pri nedokonalom horení?|oxid uhoľnatý|oxid uhličitý|vodná para|dusík
+Ktorý alkohol je prudko jedovatý a spôsobuje slepotu?|metanol|etanol|glycerol|propanol
+Akým roztokom dokážeme škrob?|jódovým|cukrovým|slaným|mydlovým
+Akú farbu má škrob s jódom?|modrofialovú|červenú|zelenú|žltú
+Ako sa volá proces, ktorým rastliny vytvárajú glukózu?|fotosyntéza|dýchanie|destilácia|kvasenie
+Koľko väzieb tvorí atóm uhlíka v organických zlúčeninách?|štyri|dve|tri|jednu
+Ako pôsobí etanol na nervovú sústavu?|tlmivo|povzbudzuje rast|nemá vplyv|lieči ju
+Čo vzniká zahriatím tuku s hydroxidom sodným?|mydlo|cukor|škrob|benzín
+Ktoré plasty sa hádžu do žltého kontajnera?|PET fľaše|sklené fľaše|noviny|konzervy so zvyškami jedla

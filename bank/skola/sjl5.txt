@@ -1,0 +1,56 @@
+# Vzory podstatných mien
+@s | Ktoré podstatné meno sa skloňuje podľa vzoru {}? | Podľa akého vzoru sa skloňuje podstatné meno „{}“? | Ktoré podstatné meno sa NESKLOŇUJE podľa vzoru {}?
+chlap:sused;brat;pes;žiak;lekár;vojak;tréner;majster
+hrdina:kolega;futbalista;turista;hokejista;starosta;sudca;gitarista;huslista
+dub:strom;hrad;most;obraz;les;zošit;stôl;zákon
+stroj:kľúč;koláč;nôž;kraj;počítač;plášť;tŕň
+žena:škola;kniha;ryba;hora;voda;mapa;skala
+ulica:ruža;stanica;večera;baňa;duša;práca;fľaša;lavica
+dlaň:pieseň;posteľ;báseň;tvár;jeseň;pamäť;zbraň;obuv
+kosť:radosť;noc;soľ;vec;myš;hus;starosť;pomoc
+mesto:okno;pero;jablko;kolo;slovo;zrkadlo;mydlo;číslo
+srdce:pole;more;vajce;líce;pľúca
+vysvedčenie:cvičenie;námestie;lístie;prekvapenie;umenie;počasie;povolenie;zdravie
+dievča:mláďa;mačiatko;kura;zviera;holúbä;vnúča;jahňa
+# Prídavné mená
+@s | Ktoré prídavné meno je {}? | Aké je prídavné meno „{}“? | Ktoré prídavné meno NIE JE {}?
+akostné:pekný;múdry;vysoký;studený;veselý;silný;sladký
+vzťahové:drevený;školský;včerajší;kamenný;mestský;papierový;letný
+privlastňovacie:otcov;mamin;susedov;sestrin;bratov;babkin
+@s | Ktoré prídavné meno sa skloňuje podľa vzoru {}? | - | Ktoré prídavné meno sa NESKLOŇUJE podľa vzoru {}?
+pekný:mladý;tvrdý;zelený;malý;ostrý;hlboký
+cudzí:domáci;rýdzi;svieži;horúci;spiaci;vyšší
+# Hlásky a výslovnosť
+@s | Ktorá spoluhláska je {}? | - | Ktorá spoluhláska NIE JE {}?
+znelá párová:b;d;ď;dz;dž;z;ž;h
+neznelá párová:p;t;ť;c;č;s;š;ch
+znelá nepárová (zvučná):m;n;ň;l;ľ;r;j
+@t dvojica znelej a neznelej spoluhlásky | Ktorá neznelá spoluhláska tvorí pár so znelou {}? | Ktorá znelá spoluhláska tvorí pár s neznelou {}?
+b=p;d=t;ď=ť;dz=c;dž=č;z=s;ž=š;h=ch
+@q
+Kde je v spisovnej slovenčine hlavný slovný prízvuk?|na prvej slabike|na druhej slabike|na poslednej slabike|na predposlednej slabike
+Ako sa volá krátke prerušenie reči?|prestávka|prízvuk|melódia|tempo
+Ako sa volá zosilnenie hlasu na najdôležitejšom slove vety?|dôraz|prestávka|pauza|tempo
+Aké slovné druhy sú podstatné mená?|ohybné|neohybné|neplnovýznamové|citové
+Ktorý vzor majú neživotné podstatné mená mužského rodu zakončené na tvrdú spoluhlásku?|dub|stroj|chlap|hrdina
+Ktorý vzor majú životné podstatné mená zakončené na -a?|hrdina|chlap|žena|dub
+# Slovná zásoba
+@t slovo a jeho synonymum | Ktoré slovo je synonymom slova „{}“? | -
+odvážny=smelý;chybný=nesprávny;nádherný=prekrásny;lakomý=skúpy;rýchly=chytrý;lenivý=záhaľčivý;hostina=slávnosť;zárobok=plat;oblok=okno;poschodie=podlažie;chorľavý=neduživý;blízko=neďaleko;neskoro=oneskorene;spoznať=rozoznať
+@t nárečové alebo hovorové slovo a spisovné slovo | Ako sa spisovne povie „{}“? | -
+krumple=zemiaky;fertucha=zástera;kredenc=skriňa na riad;hokerlík=stolček bez operadla;štrikovať=pliesť;majzel=dláto;kýbeľ=vedro;štokrle=stolička bez operadla;fusky=ponožky;gate=nohavice;foter=otec;špajz=komora
+@q
+Koľko významov má jednovýznamové slovo?|jeden|dva|tri|žiadny
+Ktoré slovo je viacvýznamové?|oko|teplomer|pondelok|dvanásť
+Čo spája všetky významy slova koruna?|jedno slovo má viac súvisiacich významov|slová sa inak píšu|slová majú opačný význam|slovo nemá význam
+Ako sa volá jazyk, ktorým hovoria ľudia iba v určitom kraji?|nárečie|spisovný jazyk|cudzí jazyk|slang
+Ako sa volá rozhovor s cieľom získať informácie na zverejnenie?|interview|opis|oznam|vizitka
+# Literatúra
+@t literárny pojem a jeho opis | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+ľudová slovesnosť=ústne šírené rozprávky, piesne a povesti;prirovnanie=porovnanie dvoch javov pomocou slova ako;verš=jeden riadok básne;strofa=skupina veršov;rým=zvuková zhoda na konci veršov;hlavná postava=postava, okolo ktorej sa točí dej;autorská rozprávka=rozprávka, ktorú napísal konkrétny spisovateľ;ľudová rozprávka=rozprávka od neznámeho autora, šírená ústne;téma=to, o čom dielo hovorí;hlavná myšlienka=ponaučenie alebo posolstvo diela;dej=sled udalostí v príbehu;próza=text písaný v odsekoch;poézia=text písaný vo veršoch
+@t rozprávka a jej autor alebo zberateľ | Kto napísal rozprávku {}? | -
+Cisárove nové šaty=Hans Christian Andersen;Kocúr v čižmách=Charles Perrault;Soľ nad zlato=Pavol Dobšinský;Smelý Zajko=Jozef Cíger Hronský;Krása Nesmierna=Ľubomír Feldek;Pinocchio=Carlo Collodi;Malý princ=Antoine de Saint-Exupéry;Macko Uško=Marianna Grznárová;Pippi Dlhá Pančucha=Astrid Lindgrenová;Snehulienka=bratia Grimmovci
+@q
+„Silný ako medveď“ je príklad|prirovnania|personifikácie|rýmu|refrénu
+Ktoré prirovnanie je správne ustálené?|usilovný ako včela|tichý ako motorka|rýchly ako slimák|sladký ako citrón
+Ktoré tri čísla sa v ľudových rozprávkach vyskytujú najčastejšie?|3, 7 a 12|2, 4 a 8|5, 10 a 15|6, 9 a 11

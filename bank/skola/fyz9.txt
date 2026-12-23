@@ -1,0 +1,18 @@
+# Magnetizmus a elektrina
+@t pojem a jeho opis | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+elektrický prúd=usporiadaný pohyb častíc s nábojom;elektromagnet=cievka s jadrom, ktorá pri prúde priťahuje železo;elektrický vodič=látka, ktorou prúd ľahko prechádza;elektrický izolant=látka, ktorou prúd takmer neprechádza;elektrón=častica so záporným nábojom;protón=častica s kladným nábojom;neutrón=častica bez náboja;elektroskop=prístroj na zisťovanie elektrického náboja;reostat=súčiastka s premenlivým odporom;skrat=priame spojenie pólov zdroja bez spotrebiča;poistka=ochrana obvodu pred priveľkým prúdom;blesk=elektrický výboj medzi mrakom a zemou;kompas=prístroj s magnetkou ukazujúcou sever;magnetické pole=priestor okolo magnetu, kde pôsobí jeho sila;elektrolyt=kvapalina, ktorá vedie elektrický prúd
+@t veličina a jej jednotka | Aká je jednotka veličiny {}? | Ktorú veličinu meriame v jednotke {}?
+elektrický prúd=ampér;elektrické napätie=volt;elektrický odpor=ohm;elektrický príkon=watt;elektrická práca=joule
+@t prístroj a meraná veličina | Čo meria {}? | -
+ampérmeter=elektrický prúd;voltmeter=elektrické napätie;ohmmeter=elektrický odpor;elektromer=spotrebovanú elektrickú energiu;wattmeter=elektrický príkon
+@s | Čo je {}? | Čo je {}? | Čo NIE JE {}?
+elektrický vodič:meď;hliník;tuha;striebro;železo
+elektrický izolant:sklo;guma;porcelán;suché drevo;plast
+@q
+Ako sa správajú súhlasné póly dvoch magnetov?|odpudzujú sa|priťahujú sa|nepôsobia na seba|splynú
+Ako sa správajú telesá s opačným nábojom?|priťahujú sa|odpudzujú sa|nepôsobia na seba|vybijú poistku
+Ako zapájame ampérmeter?|za sebou so spotrebičom|vedľa spotrebiča|mimo obvodu|namiesto zdroja
+Ako zapájame voltmeter?|vedľa spotrebiča|za sebou so spotrebičom|namiesto spínača|mimo obvodu
+Kto zdokonalil žiarovku a uviedol ju do praxe?|Thomas Alva Edison|Isaac Newton|Alessandro Volta|Michael Faraday
+Podľa koho je pomenovaná jednotka napätia?|Alessandro Volta|André Ampère|Georg Ohm|James Watt
+Čo urobíme ako prvé pri úraze elektrickým prúdom?|vypneme prúd|chytíme postihnutého rukou|polejeme ho vodou|počkáme

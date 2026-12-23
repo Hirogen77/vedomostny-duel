@@ -1,0 +1,24 @@
+# Zloženie látok
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+atóm=najmenšia častica prvku zložená z jadra a obalu;jadro atómu=časť atómu s protónmi a neutrónmi;elektrónový obal=časť atómu s elektrónmi;molekula=častica zložená z dvoch alebo viacerých zlúčených atómov;katión=kladne nabitý ión;anión=záporne nabitý ión;chemický prvok=látka z atómov s rovnakým protónovým číslom;chemická zlúčenina=látka zložená z atómov rôznych prvkov;kovalentná väzba=väzba vytvorená spoločným elektrónovým párom;iónová väzba=väzba medzi kladným a záporným iónom;valenčné elektróny=elektróny v poslednej vrstve;protónové číslo=počet protónov v jadre;nukleónové číslo=súčet protónov a neutrónov;perióda=vodorovný rad periodickej tabuľky;skupina=zvislý stĺpec periodickej tabuľky;oxidácia=dej, pri ktorom látka odovzdáva elektróny;redukcia=dej, pri ktorom látka prijíma elektróny;neutralizácia=reakcia kyseliny s hydroxidom za vzniku soli a vody;elektrolýza=rozklad látky elektrickým prúdom;pH=číslo vyjadrujúce kyslosť roztoku;indikátor=látka, ktorá farbou ukáže kyslosť roztoku
+# Významné prvky a zlúčeniny
+@t skupina prvkov a jej zástupca | Ktorý prvok patrí medzi {}? | Ako sa volá skupina, do ktorej patrí {}?
+alkalické kovy=sodík;kovy alkalických zemín=vápnik;halogény=chlór;vzácne plyny=neón;drahé kovy=zlato
+@t látka a jej využitie alebo výskyt | Na čo sa používa alebo kde sa vyskytuje {}? | Ktorá látka má toto využitie alebo výskyt: {}?
+hydroxid sodný=výroba mydla;oxid vápenatý=pálené vápno v stavebníctve;kyselina chlorovodíková=nachádza sa v žalúdočnej šťave;kyselina sírová=náplň autobatérií;kyselina dusičná=výroba hnojív a výbušnín;chlór=dezinfekcia vody v bazénoch;amoniak=chladivo na zimných štadiónoch;oxid uhličitý=bublinky v sódovej vode;hydrogenuhličitan sodný=kypriaci prášok do pečiva;uhličitan vápenatý=vápenec a škrupiny vajec;síran meďnatý=postrek viniča;hliník=výroba fólie a lietadiel;jód=dezinfekcia rán;hélium=plnenie balónov;kremík=výroba čipov;fosfor=výroba zápaliek;ozón=vrstva chrániaca pred UV žiarením;zinok=ochranný povlak na plechu;olovo=ochrana pred röntgenovým žiarením;meď=výroba elektrických vodičov;argón=náplň žiaroviek a zváranie;kyslík=dýchacie prístroje a horenie;dusík=balenie potravín v ochrannej atmosfére
+@s | Čo je {}? | Aké je: {}? | Čo NIE JE {}?
+kyslé:ocot;citrónová šťava;žalúdočná šťava;kola
+zásadité:mydlová voda;roztok hydroxidu sodného;čistič odpadov;vápenná voda
+neutrálne:čistá voda;roztok cukru;roztok kuchynskej soli
+@q
+Akú hodnotu pH má neutrálny roztok?|7|0|14|3
+Akú hodnotu pH majú kyslé roztoky?|menšiu ako 7|väčšiu ako 7|presne 7|nemajú pH
+Akú farbu má lakmus v kyslom roztoku?|červenú|modrú|zelenú|žltú
+Akú farbu má fenolftaleín v zásaditom roztoku?|fialovú (malinovú)|žltú|zelenú|je bezfarebný
+Kto zostavil periodickú tabuľku prvkov?|Dmitrij Mendelejev|Marie Curie|Alfred Nobel|John Dalton
+Ktorý kov je pri izbovej teplote kvapalný?|ortuť|sodík|cín|olovo
+Ktorý nekov je pri izbovej teplote kvapalný?|bróm|jód|síra|chlór
+Ktorý prvok je vo vesmíre najrozšírenejší?|vodík|kyslík|uhlík|železo
+Ktorý plyn vzniká pri reakcii kovu s kyselinou chlorovodíkovou?|vodík|kyslík|dusík|chlór
+Ktoré dve podoby uhlíka sa líšia tvrdosťou?|diamant a grafit|soľ a cukor|ozón a kyslík|bronz a mosadz
+Čo vzniká reakciou oxidu vápenatého s vodou?|hydroxid vápenatý|kyselina uhličitá|chlorid vápenatý|vodík

@@ -1,0 +1,18 @@
+# Príroda Afriky
+@s | Čo v Afrike patrí medzi {}? | Kam v Afrike patrí {}? | Čo NEPATRÍ medzi africké {}?
+rieky:Níl;Kongo;Niger;Zambezi;Oranje
+jazerá:Viktóriino jazero;Tanganika;Malawi;Čadské jazero
+púšte:Sahara;Namib;Kalahari;Líbyjská púšť
+pohoria a vrchy:Atlas;Kilimandžáro;Dračie vrchy;Etiópska vysočina
+mestá:Káhira;Johannesburg;Kinshasa;Lagos;Kapské Mesto
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+oáza=miesto v púšti s vodou a rastlinami;safari=pozorovanie voľne žijúcich zvierat;beduíni=kočovní pastieri púšte;Pygmejovia=nízky národ dažďových lesov;Masajovia=pastiersky národ východnej Afriky;sahel=suchý pás na juh od Sahary;monokultúra=pestovanie jedinej plodiny;kolonializmus=ovládanie území európskymi štátmi;Východoafrická priekopová prepadlina=rozsiahly zlom s jazerami;baobab=strom saván s hrubým kmeňom;datľovník=palma v oázach;hladomor=dlhodobý nedostatok potravy
+# Príroda a život Ázie
+@s | Čo v Ázii patrí medzi {}? | Kam v Ázii patrí {}? | Čo NEPATRÍ medzi ázijské {}?
+rieky:Chang-ťiang;Ganga;Jenisej;Indus;Mekong
+pohoria a vrchy:Himaláje;Mount Everest;Pamír;Kaukaz;Fudži
+jazerá:Bajkal;Aralské jazero;Kaspické more;Mŕtve more
+polostrovy:Predná India;Arabský polostrov;Malá Ázia;Kórejský polostrov
+mestá:Tokio;Peking;Šanghaj;Bombaj;Istanbul
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+monzún=vietor, ktorý prináša obdobie dažďov;ryžové terasy=stupňovité polia na svahoch;hinduizmus=najrozšírenejšie náboženstvo Indie;budhizmus=náboženstvo vychádzajúce z učenia Budhu;Mekka=posvätné mesto islamu;Jeruzalem=posvätné mesto troch náboženstiev;tajfún=ničivá tropická búrka pri pobreží Ázie;bambus=potrava pandy veľkej;kasta=uzavretá spoločenská skupina v Indii;hodváb=látka z vláken húsenice;jurta=stan mongolských kočovníkov

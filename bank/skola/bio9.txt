@@ -1,0 +1,63 @@
+# Stavba Zeme, minerály a horniny
+@t časť Zeme a jej opis | Čo platí o časti: {}? | Ktorá časť Zeme zodpovedá opisu: {}?
+zemská kôra=je najvrchnejšia pevná vrstva;zemský plášť=leží medzi kôrou a jadrom;zemské jadro=je zo železa a niklu, najhorúcejšia časť;pevninská kôra=je hrubšia, s vrstvou žuly;oceánska kôra=je tenšia, z čadiča;litosféra=je rozlámaná na pohyblivé dosky
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+minerály:kremeň;živec;sľuda;kalcit;halit;grafit
+vyvreté horniny:žula;čadič;andezit;ryolit
+usadené horniny:pieskovec;vápenec;ílovec;zlepenec;spraš
+premenené horniny:mramor;rula;svor;fylit
+rudy:hematit;magnetit;galenit;chalkopyrit;bauxit
+organogénne horniny a palivá:čierne uhlie;hnedé uhlie;rašelina;ropa
+@t minerál a jeho vlastnosť alebo použitie | Čo platí o mineráli {}? | O ktorom mineráli platí: {}?
+diamant=je najtvrdší minerál;mastenec=je najmäkší minerál;kremeň=vyrába sa z neho sklo;halit=je kuchynská soľ;grafit=píše sa ním, je v ceruzkách;pyrit=volá sa mačacie zlato;galenit=je ruda olova;magnetit=je magnetická ruda železa;kalcit=šumí s kyselinou, tvorí vápenec;sadrovec=vyrába sa z neho sadra;malachit=je zelený minerál medi;opál=slovenský drahokam z Dubníka;zlato=je kujný ušľachtilý kov nájdený rýdzi;síra=je žltá a horľavá;antimonit=je ruda antimónu;sľuda=štiepi sa na tenké lístky;kaolinit=vyrába sa z neho porcelán;ortuť=je jediný kvapalný kov;fluorit=svetielkuje a má tvrdosť 4;korund=má tvrdosť 9, rubín a zafír
+@t hornina a jej využitie alebo vznik | Čo platí o hornine {}? | O ktorej hornine platí: {}?
+žula=vznikla pomalým tuhnutím magmy v hĺbke;čadič=vznikol rýchlym tuhnutím lávy, tvorí stĺpy;vápenec=vznikol zo schránok morských živočíchov;pieskovec=vznikol spevnením piesku;mramor=vznikol premenou vápenca;andezit=používa sa na štrk a tvorí Vihorlat a Poľanu;travertín=vzniká vyzrážaním z minerálnych prameňov;bridlica=dá sa štiepiť na strešnú krytinu;spraš=naviaty prach, úrodný základ pôd;čierne uhlie=vzniklo z prvohorných plavúňov a prasličiek
+@q
+Ako sa volá stupnica tvrdosti minerálov?|Mohsova|Richterova|Celsiova|Beaufortova
+Koľko stupňov má Mohsova stupnica?|10|5|12|20
+Z ktorých troch minerálov sa skladá žula?|kremeň, živec a sľuda|kalcit, halit a grafit|pyrit, zlato a síra|sadra, mastenec a opál
+Ako vzniká minerál z roztoku?|kryštalizáciou|horením|kvasením|fotosyntézou
+# Geologické procesy
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+magma=roztavená hornina pod povrchom;láva=roztavená hornina na povrchu;sopka=miesto, kde magma vystupuje na povrch;kráter=lievikovitý otvor sopky;gejzír=prameň, ktorý vystrekuje horúcu vodu;zemetrasenie=otrasy zemskej kôry;epicentrum=miesto na povrchu priamo nad ohniskom zemetrasenia;hypocentrum=ohnisko zemetrasenia v hĺbke;vrásnenie=ohýbanie vrstiev tlakom;zlom=puklina, pozdĺž ktorej sa posunuli bloky;zvetrávanie=rozrušovanie hornín na povrchu;sedimentácia=usadzovanie úlomkov;ľadovec=masa ľadu pohybujúca sa dolu svahom;kras=krajina z vápenca s jaskyňami;kvapeľ=útvar z uhličitanu vápenatého v jaskyni;stalaktit=kvapeľ visiaci zo stropu;stalagmit=kvapeľ rastúci z dna;stalagnát=kvapeľ spojený od stropu po dno;ponor=miesto, kde potok mizne v podzemí;cunami=ničivá morská vlna po podmorskom zemetrasení
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+vnútorné geologické procesy:sopečná činnosť;vznik pohorí;pohyb litosférických dosiek;premena hornín
+vonkajšie geologické procesy:činnosť vetra;činnosť riek;činnosť ľadovca;pôsobenie mrazu
+chemické zvetrávanie:rozpúšťanie vápenca;hrdzavenie rudy;pôsobenie kyslých dažďov
+mechanické zvetrávanie:trhanie skál mrazom;tlak koreňov;striedanie tepla a zimy
+@s | Ktorá jaskyňa je {}? | Akého typu je {}? | -
+ľadová:Dobšinská;Demänovská ľadová;Silická ľadnica
+aragonitová:Ochtinská
+kvapľová:Domica;Gombasecká;Belianska;Harmanecká
+@q
+Ako sa volá stupnica sily zemetrasenia?|Richterova|Mohsova|Beaufortova|Kelvinova
+Kde vznikajú údolia v tvare U?|po ľadovcoch|po riekach|po sopkách|po vetre
+Aké údolie vytvára horská rieka?|v tvare písmena V|v tvare písmena U|kruhové|rovné
+Ktoré mesto zničil Vezuv v roku 79?|Pompeje|Atény|Kartágo|Trója
+# Dejiny Zeme
+@s | Čo patrí do obdobia, ktorým sú {}? | V ktorej ére žili alebo vznikli: {}? | Čo NEPATRÍ do éry {}?
+prahory a starohory:prvé baktérie;sinice;vznik prvej atmosféry s kyslíkom
+prvohory:trilobity;prvé ryby;obrovské plavúne a prasličky;prvé obojživelníky;vznik čierneho uhlia
+druhohory:dinosaury;amonity;praveký vták Archaeopteryx;prvé cicavce;vápence našich pohorí
+treťohory:vyvrásnenie Karpát;rozvoj cicavcov;vznik hnedého uhlia;sopky v Štiavnických vrchoch
+štvrtohory:mamut;človek rozumný;ľadové doby;jaskynný medveď;vznik tatranských plies
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+skamenelina=zachovaný zvyšok alebo odtlačok dávneho organizmu;vedúca skamenelina=skamenelina určujúca vek vrstvy;pomerný vek hornín=určenie, ktorá vrstva je staršia;skutočný vek hornín=vek v rokoch zistený rádioaktívnym rozpadom;paleontológia=veda o vyhynutých organizmoch;geológia=veda o stavbe a vývoji Zeme;mineralógia=veda o mineráloch;trilobit=vyhynutý prvohorný článkonožec;amonit=vyhynutý druhohorný hlavonožec;evolúcia=postupný vývoj organizmov;Pangea=pradávny spoločný kontinent;geologická éra=dlhé obdobie vývoja Zeme
+@q
+Ako dlho približne existuje Zem?|4,6 miliardy rokov|46 miliónov rokov|2020 rokov|460 tisíc rokov
+Čo pravdepodobne spôsobilo vyhynutie dinosaurov?|dopad asteroidu|človek|nedostatok kyslíka vo vode|ľadovce v Afrike
+Ktorá éra trvá dodnes?|štvrtohory|treťohory|druhohory|prvohory
+Kto sformuloval evolučnú teóriu prirodzeného výberu?|Charles Darwin|Gregor Mendel|Isaac Newton|Louis Pasteur
+Ako sa volá skamenená živica stromov?|jantár|opál|koral|perla
+Odtlačok akého človeka našli v Gánovciach?|neandertálca|kromaňonca|opočloveka|Homo erectus
+# Ekológia
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+populácia=skupina jedincov jedného druhu na jednom území;biotop=miesto života organizmu;ekosystém=spoločenstvo spolu s neživým prostredím;biosféra=priestor na Zemi, kde existuje život;abiotické faktory=neživé podmienky, napríklad svetlo a teplota;biotické faktory=vplyvy iných organizmov;producent=zelená rastlina, ktorá tvorí organické látky;konzument=organizmus, ktorý prijíma hotové organické látky;reducent=organizmus, ktorý rozkladá odumreté zvyšky;potravová sieť=prepojené potravové reťazce;potravová pyramída=znázornenie úbytku energie medzi úrovňami;natalita=počet narodených jedincov;mortalita=počet uhynutých jedincov;hustota populácie=počet jedincov na jednotku plochy;konkurencia=súperenie o potravu alebo priestor;predácia=vzťah koristi a dravca;symbióza=vzájomne prospešné spolužitie;parazitizmus=vzťah, v ktorom jeden organizmus škodí druhému;biologická rovnováha=ustálený stav medzi populáciami;druhová rozmanitosť=počet rôznych druhov v spoločenstve;endemit=druh žijúci len na malom území
+@s | Čo je v ekosystéme {}? | Čo je v ekosystéme {}? | Čo NIE JE {}?
+producent:púpava lekárska;dub letný;riasa;pšenica
+konzument prvého rádu:srna;húsenica;zajac;hraboš
+konzument vyššieho rádu:líška;sokol;rys;vlk
+reducent:pečiarka;pôdna baktéria;hrobárik
+@s | Ktorý ekosystém je {}? | Aký ekosystém je {}? | Ktorý NIE JE {}?
+prírodný:prales;pleso;rašelinisko;jaskyňa
+umelý:rybník;pole;záhrada;park;akvárium

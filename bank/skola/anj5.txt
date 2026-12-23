@@ -1,0 +1,31 @@
+# Každodenný život
+@v
+wake up=zobudiť sa;have a shower=sprchovať sa;get dressed=obliecť sa;brush teeth=čistiť si zuby;do homework=písať domácu úlohu;tidy up=upratovať;go to bed=ísť spať;have breakfast=raňajkovať;come home=prísť domov;wash the dishes=umývať riad;feed=kŕmiť;walk the dog=venčiť psa;always=vždy;usually=zvyčajne;often=často;sometimes=niekedy;never=nikdy;early=skoro;late=neskoro
+# Škola a predmety
+@v
+Maths=matematika;Science=prírodné vedy;History=dejepis;Geography=geografia;Art=výtvarná výchova;Music=hudobná výchova;PE=telesná výchova;English=angličtina;Biology=biológia;timetable=rozvrh hodín;break=prestávka;lesson=vyučovacia hodina;homework=domáca úloha;pupil=žiak;headteacher=riaditeľ školy;dictionary=slovník;exercise=cvičenie;test=skúška;mark=známka;gym=telocvičňa;canteen=jedáleň;corridor=chodba;question=otázka;answer=odpoveď;mistake=chyba
+# Krajiny a národnosti
+@v
+Slovakia=Slovensko;Great Britain=Veľká Británia;Germany=Nemecko;Austria=Rakúsko;Hungary=Maďarsko;Poland=Poľsko;France=Francúzsko;Spain=Španielsko;Italy=Taliansko;Greece=Grécko;Russia=Rusko;Ireland=Írsko;Scotland=Škótsko;England=Anglicko;China=Čína;Japan=Japonsko;Turkey=Turecko;the Czech Republic=Česko;Switzerland=Švajčiarsko;Sweden=Švédsko;flag=vlajka;country=krajina;language=jazyk;capital=hlavné mesto;king=kráľ;queen=kráľovná
+# Voľný čas a šport
+@v
+hobby=záľuba;collect stamps=zbierať známky;take photos=fotografovať;play chess=hrať šach;football=futbal;ice hockey=ľadový hokej;basketball=basketbal;volleyball=volejbal;table tennis=stolný tenis;horse riding=jazda na koni;skiing=lyžovanie;cycling=cyklistika;athletics=atletika;team=družstvo;match=zápas;winner=víťaz;race=preteky;goal=gól;fan=fanúšik;coach=tréner;guitar=gitara;piano=klavír;drum=bubon;violin=husle;flute=flauta;recorder=zobcová flauta
+# Bývanie a nákupy
+@v
+flat=byt;cottage=chalupa;block of flats=bytovka;upstairs=hore na poschodí;downstairs=dole na prízemí;cooker=sporák;sink=umývadlo;washing machine=práčka;curtain=záves;cupboard=skrinka;pillow=vankúš;blanket=deka;towel=uterák;fireplace=kozub;balcony=balkón;neighbour=sused
+@v
+money=peniaze;price=cena;cheap=lacný;expensive=drahý;buy=kúpiť;sell=predať;pay=platiť;customer=zákazník;shop assistant=predavač;bakery=pekáreň;chemist’s=lekáreň;bookshop=kníhkupectvo;supermarket=supermarket;basket=košík;bag=taška;size=veľkosť;coat=kabát;boots=čižmy;belt=opasok;umbrella=dáždnik;watch=hodinky;glasses=okuliare;ring=prsteň
+@v
+beautiful=krásny;ugly=škaredý;clever=múdry;kind=láskavý;brave=statočný;lazy=lenivý;friendly=priateľský;funny=zábavný;boring=nudný;interesting=zaujímavý;dangerous=nebezpečný;safe=bezpečný;easy=ľahký;difficult=ťažký (náročný);heavy=ťažký (váhou);quiet=tichý;noisy=hlučný;strong=silný;weak=slabý;rich=bohatý;poor=chudobný
+@q
+Ktorá otázka je správna?|Do you like fish?|Are you like fish?|Does you like fish?|You do like fish?
+Ktorá otázka je správna?|Does she play tennis?|Do she play tennis?|Does she plays tennis?|Is she play tennis?
+Ktorá veta je správna?|He doesn’t like milk.|He don’t like milk.|He doesn’t likes milk.|He not like milk.
+Čo znamená „Whose book is this?“|Čia je táto kniha?|Kde je kniha?|Kto číta knihu?|Ktorá je to kniha?
+Doplňte: This is Tom’s bike. It is ___ bike.|his|her|its|their
+Doplňte: Eva has a cat. ___ cat is black.|Her|His|Their|Our
+Doplňte: We have a car. ___ car is old.|Our|Their|My|His
+Doplňte: Look at ___ apples over there!|those|this|that|these
+Doplňte: I get up ___ seven o’clock.|at|on|in|to
+Doplňte: We have Music ___ Monday.|on|at|in|to
+Doplňte: My birthday is ___ May.|in|on|at|to

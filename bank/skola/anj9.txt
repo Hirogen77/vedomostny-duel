@@ -1,0 +1,31 @@
+# Vzdelanie a budúcnosť
+@v
+education=vzdelanie;primary school=základná škola;secondary school=stredná škola;university=univerzita;degree=vysokoškolský titul;knowledge=vedomosti;skill=zručnosť;ability=schopnosť;exam=skúška;pass an exam=zvládnuť skúšku;fail=neuspieť;improve=zlepšiť;revise=opakovať si učivo;opportunity=príležitosť;career=kariéra;apply for a job=uchádzať sa o prácu;interview=pohovor;application form=formulár žiadosti;experience=skúsenosť;employer=zamestnávateľ;employee=zamestnanec;unemployed=nezamestnaný;retire=ísť do dôchodku;promotion=povýšenie;contract=zmluva;qualification=kvalifikácia;future=budúcnosť;goal in life=životný cieľ
+# Zdravý životný štýl
+@v
+diet=strava;fit=v kondícii;fat=tuk;vegetable=zelenina;fruit=ovocie;vitamin=vitamín;overweight=s nadváhou;lose weight=schudnúť;gain weight=pribrať;stress=stres;relax=oddychovať;give up smoking=prestať fajčiť;disease=choroba;infection=infekcia;injury=zranenie;treatment=liečba;surgery=operácia;prescription=lekársky predpis;allergy=alergia;vaccination=očkovanie;wound=rana;pain=bolesť;recover=zotaviť sa;breathe=dýchať;sneeze=kýchať;swallow=prehltnúť;bandage=obväz;balanced=vyvážený
+# Anglicky hovoriace krajiny
+@v
+Wales=Wales;Northern Ireland=Severné Írsko;the United States=Spojené štáty;Canada=Kanada;Australia=Austrália;New Zealand=Nový Zéland;the Thames=Temža;the Tower of London=londýnsky Tower;the Statue of Liberty=Socha slobody;the English Channel=Lamanšský prieliv;the Pacific Ocean=Tichý oceán;the Atlantic Ocean=Atlantický oceán;Independence Day=Deň nezávislosti;Thanksgiving=Deň vďakyvzdania;Halloween=predvečer Všetkých svätých;Boxing Day=druhý sviatok vianočný
+@q
+Čo je hlavné mesto Austrálie?|Canberra|Sydney|Melbourne|Perth
+Čo je hlavné mesto Kanady?|Ottawa|Toronto|Montreal|Vancouver
+Čo je hlavné mesto Škótska?|Edinburgh|Glasgow|Cardiff|Belfast
+Čo je hlavné mesto Walesu?|Cardiff|Belfast|Dublin|Swansea
+Kedy sa v USA oslavuje Deň nezávislosti?|4. júla|1. mája|25. decembra|31. októbra
+Ako sa volá zvonica britského parlamentu známa menom svojho zvona?|Big Ben|London Eye|Tower Bridge|The Shard
+# Slovesá a spojenia
+@v
+achieve=dosiahnuť;admire=obdivovať;advise=radiť;agree=súhlasiť;disagree=nesúhlasiť;allow=dovoliť;apologize=ospravedlniť sa;avoid=vyhýbať sa;behave=správať sa;believe=veriť;borrow=požičať si;lend=požičať niekomu;compare=porovnať;consider=zvažovať;describe=opísať;develop=rozvíjať;encourage=povzbudiť;escape=uniknúť;expect=očakávať;explain=vysvetliť;hope=dúfať;imagine=predstaviť si;include=zahŕňať;influence=ovplyvniť;introduce=predstaviť;manage=zvládnuť;prefer=uprednostňovať;prevent=zabrániť;promise=sľúbiť;prove=dokázať;realize=uvedomiť si;receive=prijať;recommend=odporučiť;refuse=odmietnuť;remember=pamätať si;remind=pripomenúť;replace=nahradiť;solve=vyriešiť;succeed=uspieť;suggest=navrhnúť;support=podporovať;warn=varovať;look after=starať sa o;look for=hľadať;look forward to=tešiť sa na;give up=vzdať sa;find out=zistiť;turn down=odmietnuť, stíšiť;put off=odložiť na neskôr;run out of=minúť sa (o zásobách)
+# Rozprávanie a postoje
+@v
+opinion=názor;advantage=výhoda;disadvantage=nevýhoda;although=hoci;however=avšak;therefore=preto;because=pretože;instead=namiesto toho;necessary=potrebný;possible=možný;impossible=nemožný;useful=užitočný;useless=neužitočný;important=dôležitý;successful=úspešný;ordinary=obyčajný;strange=zvláštny;modern=moderný;ancient=staroveký;huge=obrovský;tiny=drobný;common=bežný;rare=zriedkavý;similar=podobný;different=odlišný;responsible=zodpovedný;independent=nezávislý;creative=tvorivý;fair=spravodlivý;cruel=krutý
+@q
+Doplňte: He said that he ___ tired.|was|is|be|has
+Doplňte: If I had studied, I ___ the exam.|would have passed|will pass|passed|would passed
+Doplňte: I enjoy ___ books.|reading|to read|read|reads
+Doplňte: I want ___ a doctor.|to be|being|be|been
+Doplňte: The letter ___ yesterday. (bol poslaný)|was sent|sent|is sent|has sent
+Doplňte: You ___ do it, it’s not necessary. (nemusíš)|don’t have to|mustn’t|can’t|shouldn’t have
+Doplňte: By the time we arrived, the film ___ .|had started|has started|starts|start
+Doplňte: She asked me where I ___ .|lived|live|do live|am live

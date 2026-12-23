@@ -29,6 +29,8 @@ Počítačový súper je v oboch prípadoch nepovinný.
 
 Vyhráva najvyššie konto, pri zhode rozhoduje počet správnych odpovedí. Priebeh kôl vychádza z televízie; výšky vkladov v 2. a 3. kole a štyri možnosti odpovede sú vlastné riešenie. Pravidlá sú na začiatku súboru `public/engine.js` (`RULES`).
 
+Pred hrou sa vyberajú otázky: **Všeobecné** (17 tém), alebo **Základná škola**, kde si zakladateľ zvolí ročník a jeden či viac predmetov. Témami sú potom celky učiva. Žiaci 1. až 4. ročníka majú v 2. a 3. kole na odpoveď 30 sekúnd, ostatní 20.
+
 ## Nasadenie na internet
 
 Hra potrebuje bežiaci server Node s podporou WebSocket, obyčajný webhosting pre statické stránky nestačí.
@@ -46,7 +48,7 @@ Zdrojové tabuľky sú v `bank/`. Po úprave spustite:
 npm run build
 ```
 
-Tým vznikne nový `public/questions.json`. Reštartujte server, aby ho načítal.
+Tým vznikne nový `public/questions.json` a priečinok `public/skola`. Reštartujte server, aby ho načítal.
 
 | Zápis | Význam |
 |---|---|
@@ -56,6 +58,14 @@ Tým vznikne nový `public/questions.json`. Reštartujte server, aby ho načíta
 | `@set id \| otázka {}` | riadky `Skupina:položka;položka` |
 | `@q id` | riadky `Otázka\|správna\|zlá\|zlá\|zlá` |
 | `@s` | nová podskupina, z ktorej sa berú nesprávne možnosti |
+
+### Otázky pre základnú školu
+
+- Zoznam predmetov a ročníkov je v `public/skola.js`: 13 predmetov, 63 dvojíc ročník a predmet, každá má viac ako 1000 otázok, spolu vyše 76 000.
+- Témy sa riadia inovovaným štátnym vzdelávacím programom a rámcovým učebným plánom s delením po ročníkoch ([ŠPÚ](https://www.statpedu.sk)). Vzdelávací program platný od 1. 9. 2026 delí učivo na cykly, nie na ročníky.
+- Výchovy (etická, náboženská, hudobná, výtvarná, telesná), technika a pracovné vyučovanie zatiaľ nie sú zahrnuté.
+- Tabuľky faktov sú v `bank/skola/{predmet}{ročník}.txt`, úlohy s výpočtami a gramatikou tvoria `tools/skola-*.mjs`. `npm run build` skončí chybou, ak má niektorý predmet 1000 otázok alebo menej.
+- V týchto súboroch znamená `# Názov` tematický celok, `@t označenie | otázka {} | opačná {}` dvojice, `@s | patrí {} | kam {} | nepatrí {}` skupiny, `@y` letopočty, `@v` slovíčka a `@q` samostatné otázky.
 
 Väčšina otázok vzniká zo šablón nad tabuľkami faktov. Fakty neboli jednotlivo overené oproti zdroju, chybu opravíte v príslušnej tabuľke.
 

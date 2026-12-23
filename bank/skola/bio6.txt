@@ -1,0 +1,57 @@
+# Život s človekom
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+koreňová zelenina:mrkva obyčajná;petržlen záhradný;zeler voňavý;reďkev siata;cvikla
+cibuľová zelenina:cibuľa kuchynská;cesnak cibuľový;pór
+hlúbová zelenina:kapusta hlávková;karfiol;kel;kaleráb;brokolica
+plodová zelenina:rajčiak jedlý;paprika ročná;uhorka siata;tekvica obyčajná;melón cukrový
+strukoviny:hrach siaty;fazuľa obyčajná;šošovica jedlá;sója
+listová zelenina:šalát siaty;špenát siaty;čakanka
+ovocné dreviny s malvicami:jabloň domáca;hruška obyčajná;dula
+ovocné dreviny s kôstkovicami:čerešňa vtáčia;slivka domáca;broskyňa obyčajná;marhuľa obyčajná
+drobné ovocie:ríbezľa červená;egreš obyčajný;jahoda ananásová;malina
+@s | Ktorý živočích patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Ktorý živočích NEPATRÍ do skupiny „{}“?
+hydina:kura domáca;kačica domáca;hus domáca;morka domáca
+hospodárske cicavce:tur domáci;sviňa domáca;ovca domáca;koza domáca;kôň domáci
+domáci miláčikovia:morské prasiatko;škrečok zlatý;papagájec vlnkovaný;kanárik
+vonkajšie parazity človeka:kliešť obyčajný;voš hlavová;blcha ľudská;ploštica posteľná
+vnútorné parazity:pásomnica dlhá;mrľa ľudská;hlísta detská
+škodcovia v domácnosti:moľa šatová;rus domový;mucha domáca;myš domová;potkan
+vtáky v okolí ľudských sídel:vrabec domový;lastovička domová;belorítka;drozd čierny;hrdlička záhradná
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+odroda=skupina šľachtených rastlín s rovnakými vlastnosťami;plemeno=skupina šľachtených živočíchov s rovnakými vlastnosťami;šľachtenie=cieľavedomé zlepšovanie vlastností rastlín a živočíchov;zdomácnenie=prispôsobenie divých zvierat životu s človekom;parazit=organizmus žijúci na úkor iného;hostiteľ=organizmus, na ktorom žije parazit;dezinfekcia=ničenie choroboplodných mikroorganizmov;dezinsekcia=ničenie škodlivého hmyzu;deratizácia=ničenie hlodavcov;biologická ochrana=ničenie škodcov pomocou ich prirodzených nepriateľov;prevencia=predchádzanie chorobám;medonosná rastlina=rastlina s nektárom pre včely
+@t živočích a jeho predok alebo úžitok | Čo platí o živočíchovi: {}? | O ktorom živočíchovi platí: {}?
+pes domáci=jeho predkom je vlk;sviňa domáca=jej predkom je diviak;tur domáci=jeho predkom bol pratur;kura domáca=pochádza z ázijských džunglí a znáša vajcia;včela medonosná=žije v úli s kráľovnou, robotnicami a trúdmi;mačka domáca=loví myši a má zaťahovacie pazúry;morka domáca=pochádza zo Severnej Ameriky;králik domáci=chová sa na mäso a kožušinu;holub hrdzavý=bol poštárom a hniezdi na budovách;netopier obyčajný=loví hmyz v noci pomocou ozveny;potkan obyčajný=prenáša nebezpečné choroby;kliešť obyčajný=prenáša lymskú boreliózu;moľa šatová=jej larvy žerú vlnu;dážďovník obyčajný=výborne lieta a spí aj vo vzduchu
+# Bunka a jednoduché organizmy
+@t časť bunky a jej úloha | Čo je úlohou časti „{}“? | Ktorá časť bunky má túto úlohu: {}?
+jadro=riadi činnosť bunky;cytoplazma=vypĺňa vnútro bunky;cytoplazmatická membrána=oddeľuje bunku a riadi príjem látok;bunková stena=spevňuje rastlinnú bunku;chloroplast=prebieha v ňom fotosyntéza;mitochondria=uvoľňuje energiu dýchaním;vakuola=obsahuje bunkovú šťavu a zásoby
+@s | Ktorý organizmus je {}? | Aký organizmus je {}? | Ktorý NIE JE {}?
+jednobunkový:črievička;meňavka;červenoočko;kvasinka;baktéria
+mnohobunkový:nezmar;dážďovka;smrek;človek;žaba
+@s | Ktorú chorobu spôsobujú {}? | Čo spôsobuje chorobu: {}? | Ktorú NESPÔSOBUJÚ {}?
+vírusy:chrípka;nádcha;osýpky;ovčie kiahne;besnota
+baktérie:angína;tuberkulóza;salmonelóza;tetanus;borelióza
+parazitické huby:mykóza nôh;múčnatka viniča;hrdza na obilí
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+bunka=základná stavebná jednotka organizmov;pletivo=skupina rovnakých buniek rastlín;tkanivo=skupina rovnakých buniek živočíchov;orgán=časť tela s určitou úlohou;orgánová sústava=skupina spolupracujúcich orgánov;vírus=nebunková častica, ktorá sa množí len v živej bunke;baktéria=jednobunkový organizmus bez pravého jadra;antibiotikum=liek ničiaci baktérie;očkovacia látka=látka, ktorá vyvolá obranyschopnosť;hýfa=vlákno, z ktorého sa skladá podhubie
+# Stavba rastlín
+@t časť rastliny a jej úloha | Čo je úlohou časti „{}“? | Ktorá časť rastliny má túto úlohu: {}?
+koreň=upevňuje rastlinu a prijíma vodu s minerálmi;stonka=nesie listy a rozvádza látky;list=prebieha v ňom fotosyntéza a vyparovanie;prieduchy=umožňujú výmenu plynov v liste;koreňové vlásky=nasávajú vodu z pôdy;kalich=chráni kvet v púčiku;koruna kvetu=láka opeľovačov farbou;tyčinka=samčia časť kvetu s peľom;piestik=samičia časť kvetu so semenníkom;plod=vzniká zo semenníka a chráni semená;semeno=obsahuje zárodok novej rastliny;cievne zväzky=vedú vodu a živiny;výtrusnica=vytvára výtrusy machov a papradí
+@s | Ktorý plod je {}? | Aký druh plodu je {}? | Ktorý plod NIE JE {}?
+dužinatý:čerešňa;jablko;rajčina;hrozno;egreš
+suchý:mak – tobolka;hrach – struk;lieskový orech;slnečnica – nažka;pšenica – zrno
+# Stavba bezstavovcov
+@t živočích a skupina | Do ktorej skupiny patrí {}? | -
+nezmar hnedý=pŕhlivce;pásomnica dlhá=ploskavce;dážďovka zemná=obrúčkavce;slimák záhradný=mäkkýše;križiak obyčajný=pavúkovce;rak riečny=kôrovce;včela medonosná=hmyz;hlísta detská=hlístovce
+@t znak a živočích | Ktorý živočích má tento znak: {}? | -
+telo z hlavy, hrude a bruška a tri páry nôh=chrúst obyčajný;hlavohruď, bruško a štyri páry nôh=križiak pásavý;telo z článkov s opaskom=dážďovka;pŕhlivé ramená okolo otvoru=nezmar;vápenatá ulita=slimák;dve lastúry=škľabka rybničná;klepetá a hlavohruď s pancierom=rak
+@q
+Ktorý vývin hmyzu má štádium kukly?|úplná premena|neúplná premena|priamy vývin|bez premeny
+Čím dýcha hmyz?|vzdušnicami|žiabrami|pľúcami|kožou
+Ako dýcha dážďovka?|celým povrchom tela|pľúcami|žiabrami|vzdušnicami
+Koľko článkov nôh má pavúk?|štyri páry|tri páry|päť párov|dva páry
+Čo má rastlinná bunka a živočíšna nie?|chloroplasty a bunkovú stenu|jadro|cytoplazmu|mitochondrie
+# Včela, mravec a iné spoločenstvá
+@t člen včelieho úľa alebo vec v úli a jeho úloha | Čo platí v úli o pojme {}? | Čo má v úli túto úlohu: {}?
+kráľovná (matka)=kladie vajíčka;robotnica=zbiera nektár a stará sa o úľ;trúd=oplodňuje kráľovnú;plást=ukladajú sa doň zásoby medu a larvy;žihadlo=slúži na obranu;materská kašička=výživa pre budúcu kráľovnú
+@t choroba alebo nebezpečenstvo a jeho pôvodca | Čo spôsobuje alebo prenáša: {}? | -
+lymská borelióza=kliešť s baktériami;hniloba zubov=baktérie v zubnom povlaku;zavšivavenie=voš hlavová;svrbenie v konečníku=mrľa ľudská;pokazenie potravín=plesne a baktérie

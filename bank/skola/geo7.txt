@@ -1,0 +1,32 @@
+# Príroda Európy
+@s | Čo v Európe patrí medzi {}? | Kam v Európe patrí {}? | Čo NEPATRÍ medzi európske {}?
+polostrovy:Škandinávsky;Pyrenejský;Apeninský;Balkánsky;Jutský
+ostrovy:Island;Sicília;Korzika;Sardínia;Kréta;Írsko
+moria:Čierne more;Baltské more;Severné more;Jadranské more;Stredozemné more
+pohoria:Alpy;Karpaty;Pyreneje;Apeniny;Ural;Škandinávske vrchy
+rieky:Dunaj;Volga;Rýn;Visla;Seina;Temža
+jazerá:Ladožské;Balaton;Ženevské;Bodamské;Vänern
+nížiny:Východoeurópska nížina;Panónska panva;Severonemecká nížina
+prielivy:Gibraltársky;Lamanšský;Bospor;Dardanely
+@t európske miesto a jeho prvenstvo alebo zvláštnosť | Čo platí o mieste {}? | O ktorom mieste Európy platí: {}?
+Mont Blanc=je najvyšší vrch Álp;Volga=je najdlhšia európska rieka;Etna=je najvyššia činná sopka;Ladožské jazero=je najväčšie jazero Európy;Vatikán=je najmenší štát;Rusko=má najväčšiu rozlohu;Elbrus=je najvyšší vrch Kaukazu;Dunaj=preteká desiatimi štátmi;Nordkapp=je mys na severe Nórska;Ural=tvorí hranicu s Áziou;Bodamské jazero=leží medzi Nemeckom, Rakúskom a Švajčiarskom;Island=má gejzíry a ľadovce;Lamanšský prieliv=vedie pod ním tunel;Balaton=je najväčšie jazero strednej Európy;Postojna=je najznámejšia slovinská jaskyňa
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+fjord=úzky morský záliv vytvorený ľadovcom;rozvodie=hranica medzi povodiami;Golfský prúd=teplý morský prúd ohrievajúci západnú Európu;polárna žiara=svetelný jav na severnej oblohe;tundra=krajina s machmi a lišajníkmi;prímorské podnebie=vlhké podnebie s miernou zimou;stredomorské podnebie=suché leto a daždivá zima;kontinentálne podnebie=horúce leto a studená zima;polder=územie získané odvodnením mora;kras=vápencová krajina s jaskyňami;gejzír=horúci prameň, napríklad na Islande;aglomerácia=mesto spojené s okolitými sídlami
+# Život v Európe
+@s | Ktorá krajina patrí medzi {}? | Kam zaradíme: {}? | Ktorá krajina NEPATRÍ medzi {}?
+severské štáty:Švédsko;Nórsko;Fínsko;Dánsko;Island
+štáty západnej Európy:Francúzsko;Belgicko;Holandsko;Írsko
+štáty južnej Európy:Taliansko;Španielsko;Portugalsko;Grécko;Malta
+štáty strednej Európy:Slovensko;Poľsko;Rakúsko;Maďarsko;Česko
+pobaltské štáty:Litva;Lotyšsko;Estónsko
+štáty východnej Európy:Ukrajina;Bielorusko;Rusko;Moldavsko
+@s | Ktorý jazyk patrí medzi {}? | Medzi ktoré jazyky patrí {}? | Ktorý NEPATRÍ medzi {}?
+slovanské jazyky:slovenčina;poľština;ruština;chorvátčina
+germánske jazyky:nemčina;angličtina;švédčina;holandčina
+románske jazyky:francúzština;taliančina;španielčina;rumunčina
+@t štát a jeho charakteristika | Čím je známy štát {}? | Ktorý štát je známy týmto: {}?
+Taliansko=pizzou, Rímom a tvarom čižmy;Francúzsko=vínom, syrmi a Eiffelovou vežou;Holandsko=tulipánmi a veternými mlynmi;Švajčiarsko=bankami, hodinkami a neutralitou;Grécko=olympijskými hrami a Akropolou;Španielsko=flamencom a býčími zápasmi;Nórsko=fjordami a ťažbou ropy;Fínsko=tisíckami jazier a saunou;Rakúsko=Viedňou a alpským lyžovaním;Veľká Británia=kráľovskou rodinou a Big Benom;Nemecko=automobilmi a Brandenburskou bránou;Portugalsko=korkom a najzápadnejším bodom pevniny;Dánsko=stavebnicou LEGO a sochou Malej morskej víly;Belgicko=čokoládou a sídlom inštitúcií EÚ;Chorvátsko=Dubrovníkom a Plitvickými jazerami;Maďarsko=pustou a gulášom;Poľsko=soľnou baňou Wieliczka a uhlím;Česko=Karlovým mostom a pivom;Švédsko=nábytkom IKEA a Nobelovými cenami;Island=gejzírmi a sopkami;Írsko=trojlístkom a zelenými pastvinami;Bulharsko=ružovým olejom;Rumunsko=Drakulovým hradom Bran;Ukrajina=úrodnou černozemou
+@t štát a jeho mena | Akou menou sa platí v štáte {}? | V ktorom štáte sa platí menou {}?
+Česko=česká koruna;Poľsko=zlotý;Maďarsko=forint;Švajčiarsko=švajčiarsky frank;Spojené kráľovstvo=britská libra;Švédsko=švédska koruna;Dánsko=dánska koruna;Rumunsko=rumunský lei;Slovensko=euro;Ukrajina=hrivna;Srbsko=srbský dinár;Island=islandská koruna
+@t mesto a rieka | Ktorá rieka preteká mestom {}? | -
+Paríž=Seina;Londýn=Temža;Viedeň=Dunaj;Praha=Vltava;Rím=Tiber;Varšava=Visla;Berlín=Spréva;Kolín nad Rýnom=Rýn;Kyjev=Dneper;Hamburg=Labe

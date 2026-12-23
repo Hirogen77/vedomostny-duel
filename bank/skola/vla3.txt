@@ -1,0 +1,85 @@
+# Orientácia v krajine
+@t svetová strana a pomôcka | Čo platí pre svetovú stranu {}? | O ktorej svetovej strane platí: {}?
+východ=tam vychádza slnko;západ=tam zapadá slnko;juh=tam je slnko na poludnie;sever=tam na poludnie smeruje náš tieň
+@q
+Ktorá svetová strana je na mape hore?|sever|juh|východ|západ
+Ktorá svetová strana je na mape dole?|juh|sever|východ|západ
+Ktorá svetová strana je na mape vpravo?|východ|západ|sever|juh
+Ktorá svetová strana je na mape vľavo?|západ|východ|sever|juh
+Stojíš tvárou na sever. Čo máš po pravej ruke?|východ|západ|juh|sever
+Stojíš tvárou na sever. Čo máš po ľavej ruke?|západ|východ|juh|sever
+Stojíš tvárou na sever. Čo máš za chrbtom?|juh|východ|západ|sever
+Stojíš tvárou na východ. Čo máš po pravej ruke?|juh|sever|západ|východ
+Stojíš tvárou na východ. Čo máš po ľavej ruke?|sever|juh|západ|východ
+Stojíš tvárou na juh. Čo máš po pravej ruke?|západ|východ|sever|juh
+Stojíš tvárou na juh. Čo máš po ľavej ruke?|východ|západ|sever|juh
+Stojíš tvárou na západ. Čo máš po pravej ruke?|sever|juh|východ|západ
+Stojíš tvárou na západ. Čo máš po ľavej ruke?|juh|sever|východ|západ
+Aký svetový smer leží medzi severom a východom?|severovýchod|severozápad|juhovýchod|juhozápad
+Aký svetový smer leží medzi juhom a západom?|juhozápad|juhovýchod|severozápad|severovýchod
+Aký svetový smer leží medzi juhom a východom?|juhovýchod|juhozápad|severovýchod|severozápad
+Aký svetový smer leží medzi severom a západom?|severozápad|severovýchod|juhozápad|juhovýchod
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+mapa=zmenšený obraz krajiny pri pohľade zhora;plán=podrobný nákres malého územia, napríklad školy;legenda=vysvetlivky značiek na mape;kompas=prístroj na určovanie svetových strán;turistická značka=farebný znak, ktorý ukazuje cestu v prírode;obzor=čiara, kde sa zdanlivo stretá obloha so zemou;náučný chodník=trasa s tabuľami o prírode a histórii;stanovište=miesto, na ktorom stojíme a pozorujeme;slnečné hodiny=pomôcka, ktorá určuje čas podľa tieňa
+@s | Čo má na mape farbu {}? | Ktorú farbu majú na mape {}? | -
+modrú:rieky;jazerá;moria
+zelenú:nížiny;roviny pri riekach;kotliny v nízkej polohe
+hnedú:pohoria;vysoké vrchy;hrebene hôr
+# Krajina a jej povrch
+@t tvar povrchu alebo voda a jej opis | Čo je {}? | Ako sa volá {}?
+rovina=úplne ploché územie;pahorkatina=krajina s nízkymi kopcami;vrch=vyvýšené miesto v krajine;dolina=znížené miesto medzi vrchmi;pohorie=skupina vrchov;kotlina=znížené územie obklopené pohoriami;úpätie=spodná časť vrchu;svah=šikmá časť vrchu;vrchol=najvyššie miesto vrchu;prameň=miesto, kde voda vyteká zo zeme;potok=malý vodný tok;rieka=veľký vodný tok;ústie=miesto, kde sa rieka vlieva do inej rieky alebo mora;prítok=menšia rieka, ktorá sa vlieva do väčšej;rybník=umelá vodná plocha na chov rýb;priehrada=stavba, ktorá zadržiava vodu v rieke;jazero=prírodná vodná plocha na súši;koryto=priehlbina, ktorou tečie rieka;breh=okraj rieky alebo jazera
+@s | Čo v krajine {}? | Ako vzniklo: {}? | -
+vytvorila príroda:les;potok;skala;lúka;jaskyňa
+vytvoril človek:cesta;most;pole;rybník;železnica;dom
+# Moja obec
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+obec=miesto, kde ľudia spolu bývajú a majú starostu;mesto=veľká obec s mnohými obyvateľmi a primátorom;dedina=menšia obec, často s poľami a záhradami;starosta=volený predstaviteľ dediny;primátor=volený predstaviteľ mesta;obecný úrad=miesto, kde sa vybavujú veci obce;mestský úrad=miesto, kde sa vybavujú veci mesta;kronika=kniha, do ktorej sa zapisujú udalosti obce;kronikár=človek, ktorý zapisuje udalosti obce;erb=znak obce alebo mesta;rodná obec=miesto, kde sme sa narodili;sused=človek, ktorý býva vedľa nás;pamätihodnosť=vzácna stavba alebo miesto z minulosti;pamätník=dielo pripomínajúce udalosť alebo osobu;námestie=hlavné priestranstvo v strede mesta;sídlisko=časť mesta s bytovými domami
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+historické pamiatky:hrad;zámok;kostol;kaštieľ;mestské hradby
+obchody a služby:pekáreň;pošta;kaderníctvo;banka;lekáreň
+miesta kultúry:divadlo;múzeum;knižnica;galéria;kino
+miesta športu:štadión;plaváreň;telocvičňa;ihrisko
+@t stavba a jej účel | Na čo slúžil alebo slúži {}? | Ktorá stavba slúžila alebo slúži na toto: {}?
+hrad=obranu a bývanie šľachty na kopci;zámok=pohodlné bývanie šľachty;kaštieľ=bývanie zemana na vidieku;radnica=zasadanie vedenia mesta;mlyn=mletie obilia na múku;vodáreň=zásobovanie vodou;skanzen=ukážku starých ľudových domov;zvonica=oznamovanie času a nebezpečenstva zvonom;studňa=čerpanie vody;hvezdáreň=pozorovanie oblohy
+# Rok v krajine
+@s | Čo robia ľudia na poli a v záhrade {}? | Kedy robíme: {}? | -
+na jar:sejú jačmeň;sadia zemiaky;prekopávajú záhony
+v lete:žnú obilie;zavárajú ovocie;kosia a sušia seno
+na jeseň:vykopávajú zemiaky;oberajú hrozno;zbierajú jablká
+v zime:opravujú stroje;prikrmujú vtáky;odhŕňajú sneh
+@s | Ktorý zvyk patrí {}? | Kedy sa dodržiava: {}? | -
+k Vianociam:zdobenie stromčeka;spievanie kolied;pečenie oblátok
+k Veľkej noci:maľovanie kraslíc;šibačka a oblievačka;pletenie korbáčov
+k jari:vynášanie Moreny;stavanie májov;vítanie lastovičiek
+k jeseni:oslava dožiniek;púšťanie šarkanov;spomienka na zosnulých
+k fašiangom:sprievody masiek;pečenie šišiek;pochovávanie basy
+@t deň a jeho význam | Čo sa deje, keď je {}? | Kedy nastáva toto: {}?
+21. marec=začína sa jar, deň a noc sú rovnako dlhé;21. jún=najdlhší deň v roku, začína sa leto;23. september=začína sa jeseň, deň a noc sú rovnako dlhé;21. december=najkratší deň v roku, začína sa zima
+@t zviera a čo robí v zime | Čo robí v zime {}? | -
+medveď=spí nepravým zimným spánkom;jež=spí v hniezde z lístia;bocian=je v teplých krajinách;srna=chodí ku kŕmidlu;žaba=ukrýva sa v bahne;svišť=spí v nore
+# Bezpečnosť a povesti
+@t dopravná značka a jej význam | Čo znamená značka {}? | Ktorá značka znamená: {}?
+Priechod pre chodcov=tu môžeme prejsť cez cestu;Zákaz vstupu pre chodcov=chodci sem nesmú;Cestička pre cyklistov=tadiaľto jazdia bicykle;Stoj, daj prednosť v jazde=vodič musí zastaviť;Pozor, deti=v blízkosti je škola alebo ihrisko;Zákaz vjazdu všetkých vozidiel=autá sem nesmú;Železničné priecestie=cesta križuje koľaje
+@t povinná výbava bicykla a jej význam | Na čo slúži na bicykli {}? | Čo na bicykli slúži na toto: {}?
+predné biele svetlo=osvetlenie cesty pred nami;zadné červené svetlo=aby nás videli vozidlá za nami;zvonček=upozornenie chodcov zvukom;brzdy=zastavenie;odrazky v kolesách=viditeľnosť zboku;prilba=ochranu hlavy pri páde
+@s | Ktorú povesť alebo hrdinu spájame s miestom {}? | S ktorým miestom sa spája: {}? | -
+Terchová:Juraj Jánošík;zbojník, ktorý bohatým bral a chudobným dával
+Trenčiansky hrad:studňa lásky;Omar a Fatima
+Sitno:spiaci rytieri vo vrchu;poklad pod Sitnom
+Devín:kráľ Svätopluk a tri prúty;Panenská veža
+@q
+Od koľkých rokov smie dieťa samo jazdiť na bicykli po ceste?|od 10 rokov|od 6 rokov|od 3 rokov|od 18 rokov
+Čo si oblečieme na jeseň podvečer, aby nás bolo vidno?|reflexnú vestu|čierny kabát|hnedú čiapku|sivý šál
+Ako prechádzame cez cestu na priechode?|rozhliadneme sa vľavo, vpravo a znova vľavo|rozbehneme sa|pozeráme do mobilu|zatvoríme oči
+Čo nerobíme v lese?|nezakladáme oheň|nekráčame po chodníku|nepozorujeme zvieratá|nedýchame
+Kam vyhodíme odpadky na výlete?|do koša alebo ich odnesieme domov|do potoka|pod strom|do ohňa
+Čo si pribalíme na turistiku?|vodu, pršiplášť a mapu|televízor|vankúš a perinu|bazén
+Kto pomáha turistom v horách v núdzi?|horská záchranná služba|pobrežná stráž|mestská polícia|colníci
+Aké telefónne číslo má horská záchranná služba?|18 300|150|12 345|155
+Čo zapisujeme do rodinnej kroniky?|udalosti rodiny|ceny potravín|jazdné poriadky|výsledky hokeja
+Podľa čoho v lese poznáme sever?|podľa kompasu|podľa farby lístia|podľa vône|podľa zvukov vtákov
+# Ľudia a práca v obci
+@t povolanie a pracovisko | Kde pracuje {}? | Kto pracuje {}?
+učiteľka=v škole;lekár=v ambulancii;predavač=v obchode;poštárka=na pošte;hasič=v požiarnej stanici;policajt=na policajnej stanici;knihovníčka=v knižnici;kuchár=v jedálni;roľník=na poli;pekár=v pekárni;automechanik=v autoservise;herec=v divadle
+@t remeslo a výrobok | Čo vyrábal {}? | Ktorý remeselník vyrábal: {}?
+kováč=podkovy a železné náradie;hrnčiar=misky a džbány z hliny;tkáč=plátno;debnár=sudy;obuvník=topánky;kolár=drevené vozy a kolesá;sklár=poháre a vázy;včelár=med a sviečky z vosku;košikár=koše z prútia;drotár=košíky a opravy z drôtu;stolár=nábytok;mlynár=múku

@@ -1,0 +1,36 @@
+# Látky a ich vlastnosti
+@t laboratórna pomôcka a jej použitie | Na čo slúži {}? | Ktorá pomôcka slúži na {}?
+skúmavka=skúšanie malého množstva látok;kadička=miešanie a zohrievanie roztokov;odmerný valec=meranie objemu kvapaliny;filtračný lievik=nalievanie a filtrovanie;kahan=zohrievanie plameňom;trecia miska s roztieradlom=drvenie tuhých látok;chladič=skvapalňovanie pár pri destilácii;teplomer=meranie teploty;laboratórny stojan=upevnenie aparatúry;filtračný papier=zachytenie tuhých častíc;varná banka=zohrievanie kvapalín pri destilácii;kryštalizačná miska=vznik kryštálov z roztoku;pipeta=odmeranie malého objemu kvapaliny;ochranné okuliare=ochranu očí;držiak na skúmavky=bezpečné držanie horúcej skúmavky
+@s | Čo je {}? | Aká látka je {}? | Čo NIE JE {}?
+rovnorodá zmes:slaná voda;vzduch bez prachu;ocot;mosadz;minerálka po vyprchaní bublín
+rôznorodá zmes:piesok s vodou;žula;olej s vodou;zeleninový šalát;hmla;zakalená voda
+chemicky čistá látka:destilovaná voda;kyslík;cukor;zlato;chlorid sodný
+@t spôsob oddeľovania zložiek a jeho princíp | Na čom je založená metóda {}? | Ktorá metóda je založená na tomto: {}?
+filtrácia=tuhá látka ostane na filtri;destilácia=zložky majú rozdielnu teplotu varu;kryštalizácia=látka sa vylúči z nasýteného roztoku;usadzovanie=ťažšie častice klesnú na dno;odparovanie=kvapalina uniká a tuhá látka ostane;oddeľovanie magnetom=železo je priťahované magnetom;preosievanie=častice majú rôznu veľkosť
+@t zmes a vhodný spôsob jej oddelenia | Ako oddelíme zložky zmesi: {}? | -
+piesok a voda=filtráciou;soľ rozpustená vo vode=odparením;železné piliny a síra=magnetom;lieh a voda=destiláciou;kamienky a múka=preosievaním
+@t druh vody a jej opis | Čo je {}? | Ako sa volá {}?
+pitná voda=zdravotne neškodná voda na pitie;destilovaná voda=čistá voda bez rozpustených látok;minerálna voda=voda s väčším obsahom minerálnych látok z prameňa;odpadová voda=voda znečistená používaním;úžitková voda=voda na umývanie a polievanie, nie na pitie;morská voda=voda s asi 3,5 % solí
+@t látka a jej charakteristická vlastnosť | Čo je typické pre látku {}? | Ktorá látka má túto vlastnosť: {}?
+modrá skalica=modré kryštály, jedovatá;etanol=horľavá kvapalina, zložka liehovín;ocot=kyslá chuť a štipľavý zápach;parafín=biela tuhá látka, vyrábajú sa z nej sviečky;sklo=priehľadné a krehké;kuchynská soľ=biele kryštály rozpustné vo vode, slaná chuť;cukor=sladká biela látka;piesok=nerozpustný vo vode, hlavná zložka je kremeň;plast=ľahký materiál vyrábaný z ropy
+# Premeny látok
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+reaktant=látka, ktorá do reakcie vstupuje;produkt=látka, ktorá reakciou vzniká;chemické zlučovanie=vznik jednej látky z dvoch alebo viacerých;chemický rozklad=vznik viacerých látok z jednej;exotermická reakcia=reakcia, pri ktorej sa teplo uvoľňuje;endotermická reakcia=reakcia, pri ktorej sa teplo spotrebúva;horľavina=látka, ktorá sa ľahko zapáli a horí;zápalná teplota=najnižšia teplota, pri ktorej látka začne horieť;katalyzátor=látka, ktorá reakciu urýchli a sama sa nespotrebuje;roztok=rovnorodá zmes rozpúšťadla a rozpustenej látky;rozpúšťadlo=zložka roztoku, v ktorej sa druhá látka rozpúšťa;nasýtený roztok=roztok, v ktorom sa už viac látky nerozpustí;zliatina=tuhý roztok kovov;hmotnostný zlomok=podiel hmotnosti zložky a roztoku;chemická reakcia=dej, pri ktorom z látok vznikajú nové látky
+@s | Čo je {}? | Čo je {}? | Čo NIE JE {}?
+chemický dej:horenie dreva;hrdzavenie železa;kysnutie cesta;kyslenie mlieka;fotosyntéza;trávenie potravy
+fyzikálny dej:topenie ľadu;var vody;rozbitie skla;rozpúšťanie cukru;sušenie bielizne;krájanie chleba
+@s | Čo je {}? | Čo je {}? | -
+rýchla reakcia:výbuch plynu;horenie papiera;ohňostroj
+pomalá reakcia:hrdzavenie klinca;zvetrávanie vápenca;vznik uhlia
+@q
+Čo hovorí zákon zachovania hmotnosti?|hmotnosť reaktantov sa rovná hmotnosti produktov|hmotnosť sa stráca|produkty sú vždy ľahšie|reaktanty sú vždy ťažšie
+Čím NESMIEME hasiť horiace elektrické zariadenie?|vodou|práškovým prístrojom|snehovým prístrojom|pieskom
+Čím uhasíme horiaci olej na panvici?|zakrytím pokrievkou|vodou|fúkaním|prudkým prenášaním
+Čo je potrebné na horenie okrem horľaviny a zápalnej teploty?|kyslík|dusík|voda|oxid uhličitý
+Ako zvýšime rýchlosť reakcie tuhej látky s kvapalinou?|rozdrvením tuhej látky|ochladením|zriedením|zakrytím nádoby
+Čo spomaľuje kazenie potravín v chladničke?|nízka teplota|svetlo|tlak|hluk
+Prečo sa pitná voda chlóruje?|na ničenie baktérií|na zmenu farby|na zlepšenie chuti|na zohriatie
+Ako riedime kyseliny?|kyselinu lejeme do vody|vodu lejeme do kyseliny|nezáleží na poradí|zmiešame naraz s pieskom
+Z čoho sa skladá mosadz?|z medi a zinku|zo železa a uhlíka|z cínu a olova|zo zlata a striebra
+Z čoho sa skladá bronz?|z medi a cínu|z medi a zinku|zo železa a niklu|z hliníka a zinku
+Ktorý plyn tvorí najväčšiu časť vzduchu?|dusík|kyslík|oxid uhličitý|argón

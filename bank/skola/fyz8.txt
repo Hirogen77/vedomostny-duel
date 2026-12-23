@@ -1,0 +1,14 @@
+# Svetlo
+@t pojem z optiky a jeho opis | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+odraz svetla=návrat lúča od povrchu zrkadla;lom svetla=zmena smeru lúča pri prechode do iného prostredia;spektrum=pás farieb po rozklade bieleho svetla;tieň=miesto, kam sa nedostane svetlo;spojná šošovka=šošovka, ktorá sústreďuje lúče do ohniska;rozptylná šošovka=šošovka, ktorá lúče rozbieha;ohnisko=bod, v ktorom sa stretnú rovnobežné lúče;ďalekozrakosť=chyba oka korigovaná spojnou šošovkou;krátkozrakosť=chyba oka korigovaná rozptylnou šošovkou;lupa=jednoduchý prístroj na zväčšenie predmetov;dúha=rozklad slnečného svetla v kvapkách vody;svetelné znečistenie=nadmerné umelé osvetlenie v noci
+@q
+Akou približnou rýchlosťou sa šíri svetlo vo vákuu?|300 000 km/s|340 m/s|30 000 km/s|3000 km/h
+Ako sa šíri svetlo v rovnorodom prostredí?|priamočiaro|do kruhu|cikcak|len nahor
+Aký je uhol odrazu, ak uhol dopadu je 40°?|40°|50°|80°|90°
+Akú farbu odráža zelený list?|zelenú|červenú|modrú|žiadnu
+Čo vznikne zložením červeného, zeleného a modrého svetla?|biele svetlo|čierne svetlo|hnedé svetlo|fialové svetlo
+# Veličiny a zákony
+@t veličina a jej jednotka | Aká je základná jednotka veličiny {}? | -
+sila=newton;tlak=pascal;práca=joule;výkon=watt;rýchlosť=meter za sekundu;hmotnosť=kilogram;dráha=meter;čas=sekunda
+@t veličina a jej vzorec | Ako vypočítame veličinu {}? | -
+tlak=F/S;rýchlosť=s/t;práca=F . s;výkon=W/t;gravitačná sila=g . m;polohová energia=m . g . h;dráha=v . t;hydrostatický tlak=h . ρ . g

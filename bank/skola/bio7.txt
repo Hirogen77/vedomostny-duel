@@ -1,0 +1,63 @@
+# Stavovce
+@s | Ktorý živočích patrí medzi {}? | Medzi ktoré stavovce patrí {}? | Ktorý NEPATRÍ medzi {}?
+ryby:kapor;šťuka;sardinka;losos;pstruh
+obojživelníky:rosnička zelená;skokan hnedý;kunka;salamandra;mlok
+plazy:krokodíl;korytnačka;užovka;chameleón;jašterica
+vtáky:tučniak;pštros;orol;sova;kolibrík
+cicavce:veľryba;netopier;klokan;delfín;vtákopysk
+@t skupina stavovcov a jej typický znak | Čím sa vyznačujú {}? | Ktoré stavovce majú tento znak: {}?
+ryby=telo pokrývajú šupiny a sliz, dýchajú žiabrami;obojživelníky=majú vlhkú kožu a larvy žijúce vo vode;plazy=majú suchú kožu so šupinami alebo štítkami;vtáky=majú perie a duté kosti;cicavce=majú srsť a mláďatá kŕmia materským mliekom
+@s | Ktorý živočích má {}? | Akú telesnú teplotu má {}? | -
+stálu telesnú teplotu:holub;pes;delfín;sliepka
+nestálu telesnú teplotu:jašterica;žaba;kapor;had
+@t časť tela stavovca a jej úloha | Čo je úlohou časti „{}“? | Ktorá časť má túto úlohu: {}?
+bočná čiara=ryba ňou vníma prúdenie vody;plávací mechúr=pomáha rybe vznášať sa;hrvoľ=zmäkčuje u vtákov potravu;kloaka=spoločný vývod tráviacej, močovej a pohlavnej sústavy;bránica=pomáha cicavcom pri dýchaní;vzdušné vaky=odľahčujú vtáky a pomáhajú dýchaniu;hryzáky=hlodavcom slúžia na hryzenie;očné zuby šeliem=slúžia na chytenie a trhanie koristi;škrupina vajca=chráni vyvíjajúce sa mláďa;placenta=vyživuje zárodok cicavcov
+@s | Pre ktorého živočícha je typické {}? | Aké oplodnenie má {}? | -
+vonkajšie oplodnenie:kapor;skokan;pstruh
+vnútorné oplodnenie:sliepka;pes;jašterica;kôň
+# Kosti, svaly, koža
+@s | Čo patrí medzi kosti {}? | Ku kostre ktorej časti tela patrí {}? | Čo NEPATRÍ medzi kosti {}?
+hornej končatiny:ramenná kosť;lakťová kosť;vretenná kosť;zápästné kosti
+dolnej končatiny:stehenná kosť;píšťala;ihlica;jabĺčko
+hlavy:sánka;čelová kosť;temenná kosť;nosová kosť
+trupu:rebrá;hrudná kosť;stavce;kľúčna kosť
+@s | Ktorý sval je {}? | Kde nájdeme {}? | -
+na hornej končatine:dvojhlavý sval ramena;trojhlavý sval ramena
+na dolnej končatine:krajčírsky sval;lýtkový sval;štvorhlavý sval stehna
+na trupe:veľký prsný sval;priamy brušný sval;trapézový sval
+na hlave:žuvacie svaly;mimické svaly
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+kĺb=pohyblivé spojenie kostí;šľacha=pripája sval ku kosti;chrupka=pružné tkanivo na koncoch kostí;kostná dreň=miesto tvorby krviniek;pokožka=vrchná vrstva kože;zamša=stredná vrstva kože s cievami a nervami;melanín=farbivo chrániace pred UV žiarením;potná žľaza=ochladzuje telo;mazová žľaza=premasťuje kožu a vlasy;skolióza=vybočenie chrbtice do strany;osteoporóza=rednutie kostí;ploché nohy=pokles nožnej klenby
+# Trávenie, dýchanie, krv
+@t orgán a jeho úloha | Čo je úlohou časti „{}“? | Ktorý orgán má túto úlohu: {}?
+ústna dutina=rozmelňuje potravu a začína štiepiť škrob;pažerák=posúva potravu do žalúdka;žalúdok=štiepi bielkoviny pomocou kyseliny;tenké črevo=vstrebáva živiny do krvi;hrubé črevo=vstrebáva vodu;pečeň=tvorí žlč a odstraňuje jedy;žlčník=zhromažďuje žlč;pankreas=tvorí tráviace enzýmy a inzulín;srdce=poháňa krv v cievach;pľúca=vymieňajú kyslík za oxid uhličitý;obličky=filtrujú krv a tvoria moč;slezina=odstraňuje staré krvinky;hrtan=obsahuje hlasivky;priedušnica=vedie vzduch do priedušiek;močový mechúr=zhromažďuje moč
+@s | Čo patrí do {}? | Do ktorej sústavy patrí {}? | Čo NEPATRÍ do {}?
+tráviacej sústavy:žalúdok;pečeň;pankreas;hrubé črevo;pažerák
+dýchacej sústavy:nosová dutina;hrtan;priedušnica;pľúca
+obehovej sústavy:srdce;tepny;žily;vlásočnice
+vylučovacej sústavy:obličky;močovody;močový mechúr;močová rúra
+nervovej sústavy:mozog;miecha;obvodové nervy;mozoček
+hormonálnej sústavy:hypofýza;štítna žľaza;nadobličky
+@t zložka krvi a jej úloha | Čo je úlohou časti „{}“? | Ktorá zložka krvi má túto úlohu: {}?
+červené krvinky=prenášajú kyslík;biele krvinky=ničia choroboplodné zárodky;krvné doštičky=zabezpečujú zrážanie krvi;krvná plazma=rozvádza živiny a hormóny
+@t živina a jej dobrý zdroj | Ktorá potravina je dobrým zdrojom: {}? | -
+bielkoviny=chudé mäso a strukoviny;zložité sacharidy=celozrnný chlieb;vitamín C=paprika a kivi;vápnik=mlieko a syry;železo=pečeň a špenát;vláknina=zelenina a ovsené vločky
+@q
+Ktorá krvná skupina je univerzálny darca?|0 Rh−|AB Rh+|A Rh+|B Rh−
+Ktorá krvná skupina je univerzálny príjemca?|AB Rh+|0 Rh−|A Rh−|B Rh+
+Koľko litrov krvi má dospelý človek?|asi 5|asi 2|asi 10|asi 15
+Koľko kostí má dospelý človek približne?|206|106|306|406
+Čo tvorí základ potravinovej pyramídy?|zelenina, ovocie a celozrnné výrobky|sladkosti|tuky|údeniny
+Z koľkých častí sa skladá srdce človeka?|zo štyroch|z dvoch|z troch|z piatich
+# Riadenie a rozmnožovanie
+@t orgán alebo žľaza a úloha | Čo je úlohou časti „{}“? | Čo má túto úlohu: {}?
+predný mozog=myslenie, reč a pamäť;mozoček=rovnováha a koordinácia pohybov;predĺžená miecha=riadi dýchanie a tlkot srdca;miecha=vedie vzruchy a obranné reflexy;štítna žľaza=riadi látkovú výmenu pomocou jódu;hypofýza=riadi ostatné žľazy a rast;nadobličky=tvoria adrenalín pri strese;vaječníky=dozrievajú v nich vajíčka;semenníky=tvoria sa v nich spermie;maternica=vyvíja sa v nej plod;vajíčkovod=dochádza v ňom k oplodneniu
+@t časť oka alebo ucha a jej úloha | Čo je úlohou časti „{}“? | Ktorá časť má túto úlohu: {}?
+sietnica=zachytáva obraz pomocou zmyslových buniek;šošovka=zaostruje obraz;dúhovka=reguluje množstvo svetla;rohovka=priehľadný obal vpredu na oku;zrakový nerv=vedie vzruchy do mozgu;ušný bubienok=rozochvieva sa zvukom;sluchové kostičky=prenášajú chvenie do vnútorného ucha;slimák=obsahuje sluchové bunky;polkruhové kanáliky=slúžia na vnímanie rovnováhy
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+reflex=rýchla mimovoľná odpoveď na podnet;hormón=látka zo žľazy, ktorá riadi činnosť orgánov;oplodnenie=splynutie vajíčka a spermie;menštruácia=pravidelné krvácanie z maternice;antikoncepcia=zabránenie nechcenému tehotenstvu;transfúzia=prevod krvi od darcu;cukrovka=ochorenie z nedostatku inzulínu;infarkt=odumretie časti srdcového svalu;pohlavne prenosná choroba=infekcia šírená pohlavným stykom
+# Zdravie a prvá pomoc
+@t ochorenie a postihnutá časť tela | Ktorú časť tela postihuje {}? | -
+zápal pľúc=pľúca;hepatitída=pečeň;angína=krčné mandle;zubný kaz=zuby;cirhóza=pečeň, často pre alkohol;zápal stredného ucha=ucho;epilepsia=mozog;artróza=kĺby;astma=priedušky;ekzém=kožu;šedý zákal=očnú šošovku;žalúdočný vred=žalúdok
+@t úraz a prvá pomoc | Ako pomôžeme, keď nastane {}? | Pri ktorom úraze pomáha: {}?
+popálenina=chladíme čistou studenou vodou;krvácanie z nosa=predkloníme hlavu a stlačíme nosné krídla;zlomenina=znehybníme končatinu dlahou;bezvedomie s dýchaním=uložíme do stabilizovanej polohy;zástava srdca=stláčame hrudník a voláme 155;podvrtnutý členok=priložíme studený obklad a stiahneme obväzom;úpal=prenesieme do tieňa a ochladzujeme;tepnové krvácanie=pritlačíme ranu a priložíme tlakový obväz

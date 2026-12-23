@@ -1,0 +1,88 @@
+# Rastliny a huby
+@t liečivá rastlina a jej použitie | Na čo pomáha {}? | Ktorá liečivá rastlina pomáha na toto: {}?
+rumanček kamilkový=zápaly v ústach a bolesti brucha;lipa=potenie pri prechladnutí;skorocel kopijovitý=kašeľ;mäta pieporná=trávenie;žihľava dvojdomá=čistenie krvi a dodanie železa;repík lekársky=kloktanie pri bolesti hrdla;materina dúška=uvoľnenie hlienov pri kašli;šípka=doplnenie vitamínu C;nechtík lekársky=hojenie rán;medovka lekárska=upokojenie pred spaním
+@s | Ktorá rastlina je {}? | Aká rastlina je {}? | Ktorá rastlina NIE JE {}?
+hospodárska:ľuľok zemiakový;cukrová repa;pšenica letná;kukurica siata;slnečnica ročná;repka olejná
+liečivá:rumanček;skorocel;mäta;repík;žihľava
+jedovatá:ľuľkovec zlomocný;konvalinka voňavá;prilbica;rulík;durman
+@s | Ktorá huba je {}? | Aká huba je {}? | Ktorá huba NIE JE {}?
+jedlá:dubák smrekový;bedľa vysoká;kuriatko jedlé;kozák brezový;masliak;pečiarka poľná
+jedovatá:muchotrávka zelená;muchotrávka červená;muchotrávka tigrovaná;hríb satanský;vláknica
+mikroskopická:pleseň;kvasinka
+@t časť rastliny alebo huby a jej úloha | Na čo slúži {}? | Ktorá časť slúži na toto: {}?
+koreň=prijímanie vody z pôdy a upevnenie;stonka=rozvádzanie vody a látok;list=výroba výživných látok pomocou svetla;kvet=rozmnožovanie rastliny;plod=ochrana semien;podhubie=výživa huby pod zemou;klobúk huby=tvorba výtrusov;hlúbik huby=držanie klobúka
+@s | Aká je rastlina, ktorá žije {}? | Koľko rokov žije {}? | -
+jeden rok (jednoročná):hrach;slnečnica;kukurica;fazuľa
+dva roky (dvojročná):mrkva;petržlen;kapusta
+veľa rokov (trváca):púpava;jahoda;tulipán;dub
+@q
+Čo potrebujú zelené rastliny na tvorbu živín?|svetlo, vodu a vzduch|tmu a chlad|mlieko|umelý sneh
+Ako sa rozmnožujú huby?|výtrusmi|semenami|vajíčkami|cibuľami
+Ako zbierame neznáme huby?|nezbierame ich|trháme všetky|ochutnáme ich|zbierame len červené
+Na čo sa používajú kvasinky?|na kysnutie cesta|na farbenie vlny|na lepenie|na svietenie
+Ktorý plyn vydýchame a rastlina ho prijíma?|oxid uhličitý|kyslík|hélium|dusík
+Kde sa ukladajú zásoby ľuľka zemiakového?|v podzemkových hľuzách|v kvetoch|v listoch|v plodoch
+Kedy sejeme ozimnú pšenicu?|na jeseň|v lete|na jar|v zime
+# Živočíchy
+@s | Ktorý živočích patrí medzi {}? | Medzi ktoré živočíchy patrí {}? | Ktorý živočích NEPATRÍ medzi {}?
+ryby:kapor;pstruh potočný;šťuka severná;zubáč;sumec
+obojživelníky:skokan hnedý;ropucha bradavičnatá;salamandra škvrnitá;mlok
+plazy:jašterica múrová;užovka obojková;vretenica severná;slepúch lámavý
+vtáky:sýkorka veľká;drozd čierny;vrana;ďateľ;bocian biely;lastovička
+cicavce:jež;krt podzemný;myš domáca;veverica;srna;netopier
+@s | Ktorý živočích je {}? | Aký živočích je {}? | Ktorý živočích NIE JE {}?
+hmyz:babôčka pávooká;mravec;včela medonosná;lienka;komár
+pavúkovec:križiak obyčajný;kliešť;kosec
+mäkkýš:slimák záhradný;slizniak;škľabka
+obrúčkavec:dážďovka zemná;pijavica
+stavovec:kapor;skokan;vrabec;mačka;jašterica
+@t živočích a zaujímavosť o ňom | Čo je typické pre živočícha: {}? | O ktorom živočíchovi platí: {}?
+jež=má na chrbte pichliače;krt=hrabe chodby pod zemou;netopier=je cicavec, ktorý lieta;užovka obojková=má žlté škvrny za hlavou a nie je jedovatá;vretenica=má kľukatú čiaru na chrbte a je jedovatá;salamandra=je čierna so žltými škvrnami;slimák záhradný=nosí ulitu;dážďovka=kyprí pôdu;včela medonosná=opeľuje kvety a vyrába med;ďateľ=vyklovává hmyz z kôry;myš domáca=škodí na zásobách potravín;babôčka pávooká=má na krídlach farebné očká;križiak=tká kruhovú sieť;kliešť=saje krv a prenáša choroby;kukučka=znáša vajcia do cudzích hniezd;slepúch=vyzerá ako had, ale je jašter
+@t živočích a jeho potrava | Čím sa živí {}? | -
+sýkorka=hmyzom a semenami;jež=dážďovkami a hmyzom;skokan=muchami a komármi;šťuka=menšími rybami;užovka=žabami;slimák záhradný=listami rastlín;krt=larvami a dážďovkami;motýľ=nektárom;myš=zrnom;sova=hlodavcami
+@q
+Čo majú všetky stavovce?|chrbticu|krídla|srsť|šupiny
+Čím dýchajú ryby?|žiabrami|pľúcami|kožou|vzdušnicami
+Čím sa cicavce odlišujú od ostatných živočíchov?|mláďatá kŕmia mliekom|znášajú vajcia|majú perie|majú žiabre
+Koľko nôh má hmyz?|šesť|osem|štyri|desať
+Koľko nôh má pavúk?|osem|šesť|desať|štyri
+Ako sa volá žubrienka po dospení?|žaba|ryba|jašterica|had
+Ako správne vyberieme kliešťa?|pinzetou, čo najskôr|necháme ho|rozpučíme ho|natrieme maslom
+# Ľudské telo
+@t orgán alebo pojem a jeho úloha | Čo robí {}? | Ktorá časť tela robí toto: {}?
+koža=vylučuje pot a chráni telo;pľúca=prijímajú kyslík zo vzduchu;žalúdok=mieša a trávi potravu;tenké črevo=vstrebáva živiny;hrubé črevo=vstrebáva vodu zo zvyškov;obličky=čistia krv a tvoria moč;močový mechúr=zhromažďuje moč;ústa=rozmelňujú potravu a miešajú ju so slinami;pažerák=posúva potravu do žalúdka;nos=ohrieva a čistí vdychovaný vzduch;priedušnica=vedie vzduch do pľúc;konečník=vylučuje nestrávené zvyšky
+@s | Čo patrí do sústavy, ktorou je {}? | Do ktorej sústavy patrí {}? | Čo NEPATRÍ do sústavy, ktorou je {}?
+tráviaca sústava:žalúdok;pažerák;tenké črevo;pečeň
+dýchacia sústava:pľúca;priedušnica;nosová dutina;hrtan
+vylučovacia sústava:obličky;močový mechúr;močová rúra
+oporná a pohybová sústava:kosti;svaly;kĺby;chrbtica
+@s | Ktorá potravina obsahuje najmä {}? | - | -
+bielkoviny:mäso;vajcia;tvaroh;fazuľa
+cukry a škrob:chlieb;ryža;zemiaky;med
+tuky:maslo;olej;slanina;orechy
+vitamíny:paprika;jablko;mrkva;citrón
+@q
+Koľko pohárov tekutín má dieťa vypiť denne?|asi šesť až osem|jeden|dvadsať|žiadny
+Prečo sa potíme?|ochladzujeme telo|zohrievame telo|rastú nám vlasy|dýchame
+Aká je normálna teplota ľudského tela?|asi 36,5 °C|asi 30 °C|asi 40 °C|asi 25 °C
+Koľko zubov má trvalý chrup dospelého?|32|20|28|40
+Prečo treba žuť pomaly?|uľahčíme trávenie|rýchlejšie zaspíme|posilníme oči|zohrejeme jedlo
+Kde sa začína trávenie potravy?|v ústach|v žalúdku|v pečeni|v pľúcach
+# Neživá príroda
+@s | Aké skupenstvo má pri izbovej teplote {}? | Aké skupenstvo má {}? | Čo NIE JE {}?
+pevná látka:železo;drevo;soľ;kameň
+kvapalná látka:voda;olej;mlieko;ocot
+plynná látka:vzduch;kyslík;oxid uhličitý;hélium
+@t jav a jeho vysvetlenie | Čo je {}? | Ako sa volá {}?
+topenie=premena ľadu na vodu;tuhnutie=premena vody na ľad;vyparovanie=premena vody na paru;skvapalňovanie=premena pary na vodu;dážď=kvapky vody padajúce z oblakov;sneh=ľadové kryštáliky v tvare vločiek;hmla=drobné kvapôčky vody pri zemi;krúpy=ľadové guľôčky padajúce pri búrke;rosa=kvapky vody na tráve ráno;inovať=ľadové kryštáliky na konároch;kolobeh vody=neustály pohyb vody medzi zemou a oblohou;vietor=pohyb vzduchu
+@s | Čo sa vo vode {}? | Čo sa stane vo vode: {}? | -
+potopí:kameň;klinec;minca;sklenená guľôčka
+udrží na hladine:korok;drevo;polystyrén;plastová fľaša so vzduchom
+rozpustí:cukor;soľ;modrá skalica
+@q
+Pri koľkých stupňoch zamŕza voda?|0 °C|10 °C|100 °C|−10 °C
+Pri koľkých stupňoch vrie voda?|100 °C|50 °C|0 °C|200 °C
+Čím meriame teplotu?|teplomerom|barometrom|pravítkom|váhami
+Kde sa vo vode ľahšie pláva?|v slanej|v sladkej|v horúcej|v čistej
+Prečo pláva loď zo železa?|vytlačí veľa vody|je teplá|železo je ľahšie ako voda|má plachty
+Z čoho sa skladá vzduch najmä?|z dusíka a kyslíka|z hélia|z vodnej pary|z dymu

@@ -1,0 +1,47 @@
+# Čas a jeho meranie
+@t časový pojem a jeho dĺžka | Koľko trvá {}? | Ako sa volá obdobie, ktoré trvá {}?
+desaťročie=10 rokov;storočie=100 rokov;tisícročie=1000 rokov;polstoročie=50 rokov;štvrťstoročie=25 rokov;polrok=6 mesiacov
+@s | Čo patrí medzi {}? | Medzi aké pramene patrí {}? | Čo NEPATRÍ medzi {}?
+písomné pramene:kronika;list;listina;noviny;denník
+hmotné pramene:minca;zbraň;nádoba;šperk;hrad
+obrazové pramene:fotografia;maľba;rytina;mapa
+ústne pramene:rozprávanie starých rodičov;povesť;pieseň
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+dejepis=predmet o živote ľudí v minulosti;historik=vedec skúmajúci minulosť;archeológ=vedec, ktorý vykopáva pamiatky zo zeme;archív=miesto uloženia starých písomností;múzeum=miesto vystavujúce predmety z minulosti;knižnica=miesto požičiavania kníh;rodostrom=znázornenie predkov a príbuzných;generácia=ľudia narodení približne v rovnakom čase;predkovia=ľudia, od ktorých pochádzame;potomkovia=ľudia, ktorí pochádzajú od nás;časová priamka=čiara so zoradenými udalosťami;letopočet=počítanie rokov od významnej udalosti;kalendár=systém delenia roka na mesiace a dni;región=väčšie územie so spoločnými znakmi;rodinný album=zbierka fotografií príbuzných;školská kronika=kniha s udalosťami školy;erb=znak rodu, mesta alebo štátu;pečať=odtlačok vo vosku, ktorý potvrdzoval listinu;priestupný rok=rok s 366 dňami
+@t merač času a jeho princíp | Ako merajú čas {}? | Ktoré hodiny pracujú takto: {}?
+slnečné hodiny=podľa tieňa;presýpacie hodiny=podľa sypania piesku;vodné hodiny=podľa vytekania vody;sviečkové hodiny=podľa horenia vosku;mechanické hodiny=pomocou pružiny a ozubených koliesok;digitálne hodiny=pomocou elektroniky
+@q
+Od ktorej udalosti počítame náš letopočet?|od narodenia Krista|od založenia Ríma|od objavenia Ameriky|od vzniku Slovenska
+Čo znamená skratka „pred n. l.“?|pred naším letopočtom|pred novým letom|predný nápis listiny|prednedávnom
+Kto zaviedol kalendár, ktorý dnes používame (1582)?|pápež Gregor XIII.|Július Caesar|Karol Veľký|Mária Terézia
+Ktoré storočie sa začalo rokom 2001?|21. storočie|20. storočie|22. storočie|2. storočie
+Ako nazývame to, čo sa už stalo?|minulosť|prítomnosť|budúcnosť|kalendár
+Ako nazývame to, čo sa práve deje?|prítomnosť|minulosť|budúcnosť|letopočet
+Na čo sa pýtame pri skúmaní prameňa?|kto ho vytvoril a prečo|koľko váži na váhe|akú má vôňu|či sa páči kamarátom
+# Písmo, kniha a správy
+@t vynález alebo dorozumievací prostriedok a jeho opis | Čo je {}? | Čo znamená opis: {}?
+obrázkové písmo=najstarší spôsob zápisu pomocou kresieb;klinové písmo=písmo vytláčané do hlinených tabuliek;hieroglyfy=obrázkové písmo starých Egypťanov;latinka=písmo, ktoré používame dnes;hlaholika=písmo, ktoré vytvoril Konštantín;cyrilika=písmo rozšírené u východných Slovanov;papyrus=materiál na písanie z vodnej rastliny;pergamen=materiál na písanie zo zvieracej kože;papier=materiál na písanie vynájdený v Číne;kníhtlač=výroba kníh pomocou kovových písmen;telegraf=posielanie správ pomocou bodiek a čiarok;Morseova abeceda=písmená vyjadrené bodkami a čiarkami;telefón=prenos hlasu po drôte;rozhlas=vysielanie zvuku na diaľku;televízia=vysielanie obrazu a zvuku;internet=celosvetová počítačová sieť;poštový holub=živý posol nosiaci správy;bubnár=oznamoval obecné správy;posol na koni=prenášal správy pred vznikom pošty;noviny=pravidelne vydávané správy na papieri;plagát=veľký obrázkový oznam na stene
+@t vynálezca a vynález | Čo vynašiel alebo zostrojil {}? | Kto vynašiel alebo zostrojil: {}?
+Ján Gutenberg=kníhtlač;Alexander Graham Bell=telefón;Samuel Morse=telegrafnú abecedu;Thomas Alva Edison=fonograf a žiarovku;Guglielmo Marconi=rádiotelegraf;Jozef Murgaš=tónový systém bezdrôtovej telegrafie;bratia Lumièrovci=kinematograf;Štefan Banič=padák;Ján Bahýľ=motorový vrtuľník;James Watt=zdokonalený parný stroj;Karl Benz=automobil so spaľovacím motorom;bratia Wrightovci=motorové lietadlo;Alfred Nobel=dynamit
+# Udalosti na časovej priamke
+@y | V ktorom roku {}? | -
+prišli Konštantín a Metod na Veľkú Moravu=863;vytlačil Gutenberg prvú Bibliu=1455;objavil Kolumbus Ameriku=1492;založili univerzitu Academia Istropolitana v Bratislave=1465;zaviedla Mária Terézia povinnú školskú dochádzku=1774;zaviedli na Slovensku prvú konskú železnicu=1840;uzákonil Štúr spisovnú slovenčinu=1843;založili Maticu slovenskú=1863;začal pravidelne vysielať československý rozhlas=1923;začala vysielať Československá televízia=1953;pristál človek na Mesiaci=1969;vznikla samostatná Slovenská republika=1993;začali sme platiť eurom=2009;letel Ivan Bella do vesmíru=1999;vypuklo Slovenské národné povstanie=1944;vzniklo Česko-Slovensko=1918;začala prvá svetová vojna=1914;skončila sa druhá svetová vojna=1945;vstúpilo Slovensko do Európskej únie=2004;prebehla Nežná revolúcia=1989
+# Ľudia, práca, náboženstvo a vojna
+@t náboženstvo a jeho svätá kniha alebo stavba | Čo patrí k náboženstvu: {}? | -
+kresťanstvo=Biblia a kostol;islam=Korán a mešita;judaizmus=Tóra a synagóga;budhizmus=učenie Budhu a pagoda
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+mýtus=príbeh o bohoch a hrdinoch;legenda=príbeh o živote svätca;povesť=príbeh s pravdivým jadrom o mieste alebo človeku;remeselník=človek, ktorý ručne vyrába predmety;roľník=človek obrábajúci pôdu;továreň=veľká dielňa so strojmi;detská práca=zamestnávanie detí namiesto školy;vojnový cintorín=miesto pochovania padlých vojakov;mier=stav bez vojny;obeť vojny=človek, ktorý vo vojne zahynul alebo trpel;partizán=bojovník za frontom;žobrák=chudobný človek prosiaci o almužnu;sluha=človek pracujúci v cudzej domácnosti;pradenie=výroba nití z ľanu alebo vlny
+@s | Čo je typické pre život {}? | Pre ktorý čas je typické: {}? | -
+v časoch prastarých rodičov:petrolejová lampa;valcha na pranie;koč s koňmi;pec na drevo
+v súčasnosti:mobilný telefón;automatická práčka;elektromobil;mikrovlnná rúra
+v praveku:pästný klin;oheň v jaskyni;kožušina zo zvierat
+@s | Čo patrí medzi významné {}? | Medzi aké pamiatky zaradíme: {}? | -
+hrady:Spišský hrad;Trenčiansky hrad;Oravský hrad;Bratislavský hrad
+drevené kostoly:Hervartov;Bodružal;Hronsek;Kežmarok
+technické pamiatky:Čiernohronská železnica;tajchy pri Banskej Štiavnici;vodný mlyn v Kolárove
+archeologické náleziská:Gánovce;Moravany nad Váhom;Gerulata Rusovce;Bojná
+# Moja rodina, obec a Slovensko
+@t príbuzný a jeho označenie | Kto je {}? | Ktorý výraz označuje: {}?
+prastarý otec=otec starého otca alebo starej mamy;pravnuk=syn vnuka alebo vnučky;svokor=otec manžela alebo manželky;vnuk=syn našej dcéry alebo syna;súrodenec=brat alebo sestra;krstný otec=muž, ktorý bol svedkom pri krste
+@t osobnosť a jej význam pre Slovensko | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Ľudovít Štúr=uzákonením spisovnej slovenčiny;Milan Rastislav Štefánik=ako generál a spoluzakladateľ Česko-Slovenska;Svätopluk=ako panovník Veľkej Moravy;Konštantín=vytvorením slovanského písma;Mária Terézia=povinnou školskou dochádzkou;Ivan Bella=letom do vesmíru;Majster Pavol=oltárom v Levoči;Juraj Jánošík=ako zbojník z povestí;Matej Bel=opisom krajiny a obyvateľov;Alexander Dubček=ako predstaviteľ Pražskej jari;Dušan Jurkovič=ako architekt mohyly na Bradle;Pavol Dobšinský=zbieraním rozprávok

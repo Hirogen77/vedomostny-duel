@@ -1,0 +1,33 @@
+# Čas a dni
+@v
+Monday=pondelok;Tuesday=utorok;Wednesday=streda;Thursday=štvrtok;Friday=piatok;Saturday=sobota;Sunday=nedeľa;today=dnes;tomorrow=zajtra;yesterday=včera;morning=ráno;afternoon=popoludnie;evening=večer;night=noc;week=týždeň;year=rok
+@v
+January=január;February=február;March=marec;April=apríl;May=máj;June=jún;July=júl;August=august;September=september;October=október;November=november;December=december;spring=jar;summer=leto;autumn=jeseň;winter=zima;birthday=narodeniny;Christmas=Vianoce;Easter=Veľká noc
+# V meste a na ceste
+@v
+school=škola;shop=obchod;park=park;cinema=kino;hospital=nemocnica;library=knižnica;post office=pošta;bus stop=autobusová zastávka;street=ulica;bridge=most;church=kostol;swimming pool=plaváreň;zoo=zoologická záhrada;museum=múzeum;restaurant=reštaurácia;playground=ihrisko;town=mesto;village=dedina;station=stanica
+@v
+bus=autobus;boat=čln;ship=loď;lorry=nákladné auto;motorbike=motorka;taxi=taxík;tram=električka;helicopter=vrtuľník;left=vľavo;right=vpravo;straight on=rovno;behind=za;in front of=pred;under=pod;next to=vedľa;between=medzi
+# Príroda a zvieratá
+@v
+river=rieka;lake=jazero;mountain=vrch;forest=les;sea=more;beach=pláž;island=ostrov;field=pole;hill=kopec;sky=obloha;star=hviezda;moon=Mesiac;cloud=oblak;storm=búrka;rainbow=dúha;grass=tráva;leaf=list
+@v
+wolf=vlk;fox=líška;squirrel=veverička;hedgehog=ježko;deer=jeleň;owl=sova;goat=koza;goose=hus;butterfly=motýľ;bee=včela;ant=mravec;whale=veľryba;shark=žralok;dolphin=delfín;penguin=tučniak;kangaroo=klokan;camel=ťava;zebra=zebra;parrot=papagáj
+# Jedlo a domácnosť
+@v
+breakfast=raňajky;lunch=obed;dinner=večera;sandwich=chlebíček;sausage=klobása;chicken=kura;rice=ryža;salad=šalát;onion=cibuľa;strawberry=jahoda;cherry=čerešňa;grapes=hrozno;peach=broskyňa;plum=slivka;honey=med;sugar=cukor;salt=soľ;glass=pohár;plate=tanier;spoon=lyžica;fork=vidlička;knife=nôž;cup=šálka
+@v
+living room=obývačka;hall=predsieň;stairs=schody;floor=podlaha;wall=stena;roof=strecha;shelf=polica;wardrobe=šatník;mirror=zrkadlo;fridge=chladnička;armchair=kreslo;carpet=koberec;picture=obraz;garage=garáž;cellar=pivnica
+# Ľudia a vlastnosti
+@v
+doctor=lekár;nurse=zdravotná sestra;policeman=policajt;fireman=hasič;cook=kuchár;farmer=farmár;singer=spevák;driver=vodič;pilot=pilot;dentist=zubár;big=veľký;small=malý;tall=vysoký;short=krátky;long=dlhý;fast=rýchly;slow=pomalý;happy=šťastný;sad=smutný;hungry=hladný;thirsty=smädný;tired=unavený;old=starý;young=mladý;new=nový;hot=horúci;cold=studený;clean=čistý;dirty=špinavý
+@v
+get up=vstávať;wash=umývať sa;go to school=ísť do školy;watch TV=pozerať televíziu;ride a bike=bicyklovať sa;cook=variť;ski=lyžovať;skate=korčuľovať sa;paint=maľovať;climb=liezť;fly=lietať;drive=šoférovať;help=pomáhať;speak=hovoriť
+@q
+Koľko je hodín: „It’s half past three.“|3:30|2:30|3:15|4:30
+Koľko je hodín: „It’s quarter to five.“|4:45|5:15|4:15|5:45
+Koľko je hodín: „It’s quarter past six.“|6:15|5:45|6:45|7:15
+Čo odpovieš na otázku „Can you swim?“|Yes, I can.|Yes, I am.|Yes, I do.|Yes, I have.
+Čo znamená „There is a cat under the table.“|Pod stolom je mačka.|Na stole je mačka.|Mačka je pri stole.|Mačka má stôl.
+Ktorá veta je správna?|She can dance.|She cans dance.|She can dances.|She can to dance.
+Ako sa opýtaš, koľko je hodín?|What’s the time?|What’s your name?|How old are you?|Where is the clock?

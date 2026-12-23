@@ -1,0 +1,54 @@
+# Číslovky a zámená
+@s | Ktorá číslovka je {}? | Aká je číslovka „{}“? | Ktorá číslovka NIE JE {}?
+základná:päť;sto;osemnásť;dvadsaťjeden;tisíc
+radová:piaty;stý;osemnásty;prvý;tisíci
+násobná:päťkrát;dvojnásobný;trikrát;stokrát;štvornásobne
+skupinová:dvoje;troje;pätoro;štvoro;desatoro
+druhová:dvojaký;trojaký;pätoraký;štvoraký
+@s | Ktoré zámeno je {}? | Aké je zámeno „{}“? | Ktoré zámeno NIE JE {}?
+osobné základné:ja;ty;my;vy;ona
+osobné privlastňovacie:môj;tvoj;náš;váš;jej
+zvratné:sa;si;seba;svoj
+opytovacie:kto;čo;aký;ktorý;kde
+ukazovacie:ten;tento;tamten;taký;tam
+# Neohybné slovné druhy
+@s | Ktorá príslovka je {}? | Aká je príslovka „{}“? | Ktorá príslovka NIE JE {}?
+miesta (kde? kam?):doma;vonku;hore;nablízku;sem
+času (kedy?):včera;dnes;zajtra;skoro;vždy
+spôsobu (ako?):pekne;pomaly;hlasno;po slovensky;veselo
+príčiny (prečo?):preto;náhodou;schválne;naschvál
+@s | Ktoré slovo je {}? | Ktorým slovným druhom je slovo „{}“? | Ktoré slovo NIE JE {}?
+predložka:pod;pred;z;do;kvôli;vďaka
+spojka:ani;no;hoci;ak;keď;aby
+častica:azda;možno;predsa;práve;áno
+citoslovce:och;fuj;žblnk;kikirikí;brr
+príslovka:rýchlo;tu;teraz;málo;zdola
+# Slovná zásoba
+@t slovo a jeho antonymum | Ktoré slovo je antonymom slova „{}“? | -
+úspech=neúspech;optimista=pesimista;hrdina=zbabelec;víťaz=porazený;zisk=strata;vojna=mier;chudoba=bohatstvo;prítomný=neprítomný;hrubý=tenký;zriedka=často;príchod=odchod;nadmerný=nedostatočný;skromný=namyslený;dovoliť=zakázať;pochváliť=pokarhať;súhlasiť=odporovať
+@t cudzie slovo a jeho význam | Čo znamená cudzie slovo „{}“? | Ktoré cudzie slovo znamená „{}“?
+kolega=spolupracovník;fanúšik=nadšený priaznivec;móda=prevládajúci vkus v obliekaní;autogram=vlastnoručný podpis známej osoby;kolekcia=zbierka;tréning=pravidelná príprava športovca;diskusia=výmena názorov;moderátor=človek, ktorý uvádza program;reportáž=správa novinára z miesta diania;fantázia=obrazotvornosť;ilúzia=klamná predstava;panika=náhly veľký strach;rekord=najlepší dosiahnutý výkon;senzácia=vzrušujúca novinka;kritika=posudok, vyslovenie výhrad;garancia=záruka;hobby=záľuba;rezervácia=zabezpečenie miesta vopred;originál=pôvodné dielo;kópia=napodobenina originálu
+@t slovo rozdelené podľa pôvodu a jeho druh | Ako sa volajú {}? | -
+slová s rovnakým alebo podobným významom=synonymá;slová s opačným významom=antonymá;slová, ktoré znejú rovnako, ale nesúvisia významom=homonymá;nové slová v jazyku=neologizmy;zastarané slová=archaizmy;slová prevzaté z iných jazykov=cudzie slová;slová z určitého kraja=nárečové slová;slová s citovým zafarbením=expresívne slová
+@q
+Ktorá dvojica slov sú homonymá?|kohútik (vták) – kohútik (vodovodný)|smelý – odvážny|deň – noc|dom – domček
+Ktorá dvojica slov sú antonymá?|svetlo – tma|pekný – krásny|dom – budova|auto – vozidlo
+Ktorá dvojica slov sú synonymá?|lekár – doktor|teplo – zima|hore – dole|malý – veľký
+Ako vzniklo slovo „vodopád“?|skladaním|odvodzovaním|skracovaním|prevzatím z angličtiny
+Ako vzniklo slovo „učiteľ“?|odvodzovaním príponou|skladaním|skracovaním|spájaním slov
+Čo je skratka „atď.“?|a tak ďalej|a tiež dnes|autor textu diela|až do
+# Slovesá – vid a spôsob
+@s | Ktoré sloveso je v {} spôsobe? | V ktorom slovesnom spôsobe je sloveso „{}“? | Ktoré sloveso NIE JE v {} spôsobe?
+oznamovacom:píšem;čítal si;budeme spať;varia;odišla
+rozkazovacom:píš!;čítajme!;choďte!;spi!;povedz!
+podmieňovacom:písal by som;išli by sme;spala by;čítal by si;chceli by
+@t nedokonavé sloveso a jeho dokonavý tvar | Ktoré sloveso je dokonavým tvarom slovesa „{}“? | Ktoré sloveso je nedokonavým tvarom slovesa „{}“?
+písať=napísať;robiť=urobiť;kupovať=kúpiť;dávať=dať;skákať=skočiť;čítať=prečítať;variť=uvariť;padať=spadnúť;otvárať=otvoriť;umývať=umyť;brať=vziať;hádzať=hodiť;kresliť=nakresliť;stavať=postaviť;volať=zavolať;jesť=zjesť
+# Literatúra
+@t literárny pojem a jeho vysvetlenie | Ktorý pojem znamená: {}? | -
+prenesenie ľudských vlastností na veci a zvieratá=personifikácia;básnický prívlastok=epiteton;opakujúca sa časť piesne=refrén;pravidelné striedanie prízvučných a neprízvučných slabík=rytmus;príbeh o živote svätca alebo o zázraku=legenda;starý príbeh o bohoch a vzniku sveta=báj;kniha hesiel usporiadaných podľa abecedy s poznatkami=encyklopédia;osoba, ktorá rozpráva príbeh v diele=rozprávač;text, podľa ktorého sa nakrúca film=scenár;osoba, ktorá riadi nakrúcanie filmu=režisér;osoba, ktorá píše scenár=scenárista;rozhovor dvoch alebo viacerých postáv=dialóg;slovný nezmysel určený na pobavenie=nonsens
+@q
+„Vietor spieval medzi stromami“ je príklad|personifikácie|prirovnania|rýmu|refrénu
+„Sivá hmla“ v básni je|epiteton|refrén|dialóg|prirovnanie
+Čo je pieseň?|zhudobnený lyrický text určený na spev|text bez veršov|návod na hru|novinová správa
+Kto je autorom slovenskej hymnickej piesne Nad Tatrou sa blýska?|Janko Matúška|Samo Chalupka|Andrej Sládkovič|Ján Kollár

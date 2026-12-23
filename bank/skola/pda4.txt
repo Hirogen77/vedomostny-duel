@@ -1,0 +1,74 @@
+# Les, pole, voda, lúka
+@s | Ktorý organizmus žije v spoločenstve {}? | V ktorom spoločenstve žije {}? | Ktorý organizmus NEŽIJE v spoločenstve {}?
+lesa:jeleň lesný;ďateľ veľký;veverica stromová;diviak lesný;sova lesná;smrek obyčajný;buk lesný
+poľa:chrabáč;škovránok poľný;syseľ pasienkový;bažant;mak vlčí;pšenica;chrček poľný
+vody a brehu:kačica divá;kapor rybničný;skokan zelený;rak riečny;trstina;lekno biele;vydra riečna
+lúky:kobylka zelená;ďatelina lúčna;margaréta biela;čmeľ zemný;lipnica lúčna;zvonček konáristý
+@t druh a jeho opis | Čo platí o druhu {}? | Ktorý druh spoznáme takto: {}?
+buk lesný=má hladkú sivú kôru a trojhranné bukvice;dub letný=má laločnaté listy a žalude;hrab obyčajný=má pílkovité listy a plody s trojlaločným krídlom;borovica lesná=má dlhé ihlice vo dvojiciach;smrek obyčajný=má štvorhranné pichľavé ihlice a visiace šišky;jedľa biela=má ploché ihlice s dvoma bielymi pásikmi;breza previsnutá=má bielu kôru;jeleň lesný=samec má rozvetvené parohy;srnec=má malé parôžky a bielu škvrnu na zadku;diviak=má tmavú štetinatú srsť a kly;líška hrdzavá=má hrdzavú srsť a huňatý chvost;sova lesná=loví v noci a lieta potichu;kuna=je štíhla šelma, ktorá loví vtáky aj hlodavce;rumanček=má biele lupienky a vypuklý žltý stred;nevädza poľná=kvitne na poli na modro;mak vlčí=kvitne na poli na červeno;bodliak=má pichľavé listy a fialové kvety;pýr plazivý=je burina s dlhými podzemkami;pŕhľava (žihľava)=má pŕhlivé chĺpky;papraď=nemá kvety, rozmnožuje sa výtrusmi
+@s | Ktorý živočích je v potravovom reťazci {}? | Čo je v potravovom reťazci {}? | -
+bylinožravec:zajac poľný;srna;húsenica;kobylka lúčna;syseľ
+mäsožravec:líška;orol skalný;šťuka;kuna;rys
+výrobca živín:tráva;dub;pšenica;ďatelina
+rozkladač:huby;baktérie;dážďovka
+@q
+Čo je začiatkom každého potravového reťazca?|zelená rastlina|dravec|huba|človek
+Ktorý reťazec je správny?|tráva – zajac – líška|líška – tráva – zajac|zajac – líška – tráva|líška – zajac – tráva
+Kto čistí les od uhynutých zvierat a chorých jedincov?|vlk|veverica|motýľ|srna
+Prečo sú lesy dôležité?|tvoria kyslík a zadržiavajú vodu|vysušujú krajinu|znečisťujú vzduch|zohrievajú mestá
+Ktorá šelma je najväčšia na Slovensku?|medveď hnedý|vlk dravý|rys ostrovid|líška hrdzavá
+# Človek a zdravie
+@t pojem o ľudskom tele a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+srdce=sval, ktorý pumpuje krv do celého tela;tepna=cieva, ktorá vedie krv zo srdca;žila=cieva, ktorá vedie krv do srdca;vlásočnica=najtenšia cieva;červená krvinka=bunka krvi prenášajúca kyslík;biela krvinka=bunka krvi bojujúca proti chorobám;krvná doštička=časť krvi, ktorá pomáha zastaviť krvácanie;krvná plazma=tekutá časť krvi;pulz=nárazy krvi, ktoré cítime na zápästí;mozog=riadi činnosť celého tela;miecha=nervové tkanivo v chrbtici;nervy=vedú správy medzi mozgom a telom;infekcia=ochorenie spôsobené baktériami alebo vírusmi;očkovanie=ochrana pred chorobou pomocou vakcíny;tehotenstvo=obdobie vývinu dieťaťa v tele matky;pôrod=príchod dieťaťa na svet;novorodenec=dieťa v prvých týždňoch života;puberta=obdobie telesného dospievania;maternica=orgán, v ktorom sa vyvíja dieťa pred narodením;pupočná šnúra=spojenie, ktorým dieťa dostáva živiny pred narodením
+@t zmysel a jeho orgán | Ktorý orgán je sídlom zmyslu {}? | Ktorému zmyslu slúži {}?
+zrak=oko;sluch=ucho;čuch=nos;chuť=jazyk;hmat=koža
+@s | V ktorom období života je {}? | Do ktorého obdobia života patrí {}? | -
+dojča (do 1 roka):učí sa sedieť a chodiť;pije materské mlieko;rastú mu prvé zúbky
+školák:učí sa čítať a písať;mení mliečne zuby za trvalé
+dospelý:pracuje a zakladá rodinu;prestal rásť
+starší človek:má vrásky a šedivé vlasy;odchádza do dôchodku
+@q
+Koľkokrát za minútu približne udrie srdce v pokoji u dospelého?|asi 70-krát|asi 10-krát|asi 200-krát|asi 500-krát
+Ako dlho trvá tehotenstvo človeka?|asi 9 mesiacov|asi 3 mesiace|asi 2 roky|asi mesiac
+Ako si kryjeme ústa pri kašli?|lakťom alebo vreckovkou|dlaňou, ktorú podáme|nijako|knihou
+Čo škodí pľúcam najviac?|fajčenie|čerstvý vzduch|beh|spánok
+Ako zastavíme silné krvácanie?|pritlačíme čistý obväz|necháme tiecť|umyjeme mydlom|zohrejeme ranu
+Aké farby má krv v tepnách?|jasnočervenú|modrú|čiernu|žltú
+# Stroje a sily
+@s | Ktorý predmet využíva {}? | Ktorý jednoduchý stroj využíva {}? | Čo NEVYUŽÍVA {}?
+páka:nožnice;kliešte;luskáčik na orechy;hojdačka;fúrik
+kladka:stavebný vrátok;sťahovanie žalúzií;vlajkový stožiar;výťah
+naklonená rovina:rampa pre vozíky;serpentíny;schody;šmykľavka
+ozubené koleso:bicyklový prevod;mechanické hodiny;ručný šľahač;vŕtačka
+klin:sekera;nôž;dláto
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+magnet=teleso, ktoré priťahuje železo;kompas=pomôcka so strelkou ukazujúcou sever;páka=tyč otáčavá okolo pevného bodu;pevná kladka=koleso, ktoré mení smer sily;voľná kladka=koleso, ktoré znižuje potrebnú silu na polovicu;kladkostroj=spojenie pevných a voľných kladiek;súkolesie=dve alebo viac do seba zapadajúcich ozubených kolies;veterný mlyn=stroj poháňaný vetrom;vodný mlyn=stroj poháňaný tečúcou vodou;rovnoramenné váhy=pomôcka na porovnanie hmotnosti dvoch telies;skrutka=naklonená rovina obtočená okolo valca;trenie=odpor pri posúvaní predmetu po podložke;gravitácia=sila, ktorou Zem priťahuje predmety
+@s | Ktorý predmet {}? | Čo platí o predmete {}? | -
+priťahuje magnet:železný klinec;oceľová spinka;niklová minca;nožnice z ocele
+magnet nepriťahuje:zlatý prsteň;hliníková fólia;drevená ceruzka;gumená loptička
+@q
+Ktoré póly magnetov sa priťahujú?|severný a južný|severný a severný|južný a južný|žiadne
+Kam smeruje strelka kompasu?|na sever|na východ|k Slnku|k najbližšiemu mestu
+Na ktorom konci hojdačky musí sedieť ľahšie dieťa, aby bola rovnováha?|ďalej od stredu|bližšie k stredu|v strede|je to jedno
+# Vesmír
+@t vesmírne teleso a jeho opis | Čo platí o telese {}? | Ktoré vesmírne teleso opisuje: {}?
+Slnko=je hviezda, okolo ktorej obiehajú planéty;Mesiac=je prirodzená družica Zeme;Merkúr=je najbližšie k Slnku;Venuša=je najteplejšia planéta;Zem=je jediná známa planéta so životom;Mars=je červená planéta;Jupiter=je najväčšia planéta;Saturn=má najvýraznejšie prstence;Urán=je planéta, ktorá akoby ležala na boku;Neptún=je najvzdialenejšia planéta
+@t pojem o vesmíre a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+hviezda=nebeské teleso, ktoré vyžaruje svetlo;planéta=teleso, ktoré obieha okolo hviezdy a nesvieti;súhvezdie=skupina hviezd tvoriaca na oblohe obrazec;ďalekohľad=prístroj na pozorovanie vzdialených telies;hvezdáreň=miesto na pozorovanie oblohy;kométa=teleso z ľadu a prachu s chvostom;meteorit=kameň z vesmíru, ktorý dopadol na Zem;raketa=stroj na let do vesmíru;kozmonaut=človek, ktorý letí do vesmíru;Slnečná sústava=Slnko a všetko, čo okolo neho obieha;Mliečna cesta=naša galaxia;Veľký voz=časť súhvezdia Veľká medvedica so siedmimi hviezdami
+@q
+Koľko planét má Slnečná sústava?|8|9|7|12
+Koľko trvá obeh Zeme okolo Slnka?|jeden rok|jeden deň|jeden mesiac|jeden týždeň
+Koľko trvá otočenie Zeme okolo osi?|24 hodín|12 hodín|7 dní|365 dní
+Čo spôsobuje striedanie dňa a noci?|otáčanie Zeme okolo osi|obeh Zeme okolo Slnka|Mesiac|oblaky
+Kto prvý vstúpil na Mesiac?|Neil Armstrong|Jurij Gagarin|Ivan Bella|Buzz Aldrin
+Kto bol prvým človekom vo vesmíre?|Jurij Gagarin|Neil Armstrong|Ivan Bella|Valentina Tereškovová
+Kto bol prvým slovenským kozmonautom?|Ivan Bella|Jurij Gagarin|Milan Rastislav Štefánik|Neil Armstrong
+Prečo Mesiac svieti?|odráža svetlo Slnka|horí|má vlastné svetlo|je z ľadu
+Podľa ktorej hviezdy určíme sever?|podľa Polárky|podľa Slnka na poludnie|podľa Síria|podľa Venuše
+# Živočíchy a ich skupiny
+@s | Ktorý živočích patrí medzi {}? | Medzi ktoré živočíchy patrí {}? | Ktorý živočích NEPATRÍ medzi {}?
+šelmy:vlk dravý;rys ostrovid;medveď hnedý;líška;kuna lesná
+hlodavce:veverica stromová;chrček;syseľ;hraboš poľný;ondatra
+párnokopytníky:jeleň lesný;srnec lesný;diviak;kamzík
+dravé vtáky:orol skalný;jastrab;sokol;myšiak lesný
+spevavé vtáky:škovránok;pinka;sýkorka;slávik

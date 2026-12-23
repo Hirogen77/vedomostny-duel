@@ -1,0 +1,98 @@
+# Rastliny
+@t pojem o rastlinách a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+klíčenie=začiatok rastu semena;semeno=časť, z ktorej vyrastie nová rastlina;bylina=rastlina s mäkkou zelenou stonkou;drevina=rastlina so zdrevnatenou stonkou;ker=drevina rozkonárená hneď od zeme;strom=drevina s kmeňom a korunou;cibuľa=podzemná časť tulipánu so zásobou živín;hľuza=podzemná časť zemiaka;opelenie=prenos peľu z kvetu na kvet;kvitnutie=obdobie, keď má rastlina kvety
+@s | Ktoré semená sa rozširujú {}? | Ako sa rozširujú semená rastliny: {}? | -
+vetrom:púpava;javor;breza
+zvieratami na srsti:lopúch;lipkavec
+vodou:kokosová palma;lekno
+ľuďmi pri siatí:pšenica;mrkva;kukurica
+@s | Čo z uvedeného je {}? | Ktorá časť rastliny je {}? | Čo NIE JE {}?
+koreň:mrkva;petržlen;reďkovka;cvikla
+list:kapusta;šalát;špenát
+plod:paradajka;paprika;uhorka;jablko
+semeno:hrach;fazuľa;šošovica;mak
+@t rastlina a výrobok z nej | Čo vyrábame z rastliny {}? | Z ktorej rastliny vyrábame {}?
+pšenica=múku;cukrová repa=cukor;slnečnica=olej;hrozno=víno a hrozienka;bavlna=látku na tričká;ľan=plátno;jačmeň=krúpy a slad;kakaovník=čokoládu;zemiak=hranolčeky;kukurica=pukance;ovos=ovsené vločky
+@q
+Čo potrebuje semeno na klíčenie?|vodu, teplo a vzduch|len svetlo|mráz|cukor
+Čím rastlina prijíma vodu z pôdy?|koreňom|kvetom|listom|plodom
+Ako zistíme vek zrezaného stromu?|podľa letokruhov|podľa výšky|podľa listov|podľa vtákov
+Ktorý strom na jeseň stráca ihličie?|smrekovec|smrek|jedľa|borovica
+Čo sa stane s rastlinou bez svetla?|zožltne a uhynie|rastie rýchlejšie|zakvitne|zdrevnatie
+# Živočíchy
+@s | Ktoré zviera je {}? | Aké zviera je {}? | Ktoré zviera NIE JE {}?
+bylinožravec:zajac;srna;krava;kôň;ovca
+mäsožravec:vlk;rys;sova;šťuka;tiger
+všežravec:diviak;medveď;prasa;sliepka
+@s | Ktoré zviera {}? | Čo robí v zime {}? | -
+spí zimným spánkom:jež;netopier;svišť;plch
+odlieta do teplých krajín:bocian;lastovička;kukučka;slávik
+ostáva u nás a hľadá potravu:srna;zajac;sýkorka;vrabec
+robí si zásoby:veverička;chrček;sojka
+@t úžitkové zviera a čo nám dáva | Čo nám dáva {}? | Od ktorého zvieraťa máme toto: {}?
+krava=mlieko a hovädzie mäso;ovca=vlnu a bryndzu;sliepka=vajcia;včela=med a vosk;prasa=bravčové mäso a šunku;hus=páperie do perín;králik=mäkkú kožušinu;kôň=silu na ťahanie voza
+@t vývinové štádium a zviera | Z čoho sa vyvinie {}? | Čo vznikne, keď dorastie {}?
+žaba=žubrienka;motýľ=húsenica a kukla;kuriatko=oplodnené vajce;ryba=ikra;včela=larva v pláste
+@t obydlie a zviera | Kto býva v obydlí: {}? | Kde býva {}?
+brloh=medveď;úľ=včela domáca;nora=líška;mravenisko=mravec;hniezdo=bocian;chliev=ošípaná;stajňa=kôň;ovčín=ovca;maštaľ=krava;kurín=sliepka;bobria hrádza=bobor;krtinec=krt;akvárium=rybička;psia búda=pes
+@s | Čo má {}? | Čo z toho má {}? | -
+dve nohy a krídla:holub;orol;kačica
+štyri nohy:pes;kôň;jašterica;žaba skokan
+šesť nôh:mucha domáca;chrobák;mravec
+osem nôh:pavúk križiak;kliešť
+# Ľudské telo
+@t časť tela a jej úloha | Na čo slúži {}? | Čo v tele robí toto: {}?
+kostra=drží telo a chráni orgány;svaly=umožňujú pohyb;lebka=chráni mozog;rebrá=chránia srdce a pľúca;chrbtica=drží trup vzpriamený;kĺb=spája kosti a umožňuje ohýbanie;srdce=poháňa krv;pľúca=slúžia na dýchanie;mozog=riadi celé telo;žalúdok=trávi potravu;koža=pokrýva a chráni telo;zuby=rozhrýzajú potravu
+@s | Ktorý pohyb je {}? | Aký je pohyb: {}? | -
+ovládaný vôľou:písanie;kopnutie do lopty;žmurknutie na kamaráta;skákanie
+bez našej vôle:tlkot srdca;trávenie v žalúdku;kýchnutie;zimomriavky
+@q
+Koľko mliečnych zubov má dieťa?|20|32|10|24
+Čo treba urobiť so zlomenou rukou?|znehybniť ju a ísť k lekárovi|cvičiť s ňou|masírovať|nič
+Ako sa volá lekár, ktorý opravuje zuby?|zubár|očný lekár|chirurg|veterinár
+Prečo treba cvičiť?|posilňujú sa svaly|zmenší sa mozog|zmäknú kosti|vypadnú zuby
+Prečo sa svaly unavia?|dlho pracovali bez odpočinku|sú z kosti|je v nich voda|sú na hlave
+Ktorá kosť je v hlave?|lebka|rebro|stavec|stehenná kosť
+Z čoho sa skladá chrbtica?|zo stavcov|z rebier|zo zubov|zo svalov
+Ako dlho si máme čistiť zuby?|aspoň dve minúty|desať sekúnd|hodinu|vôbec
+# Slovensko a sviatky
+@t sviatok a jeho dátum | Kedy je {}? | Ktorý sviatok je {}?
+Deň vzniku Slovenskej republiky=1. januára;Traja králi=6. januára;Sviatok práce=1. mája;Deň víťazstva nad fašizmom=8. mája;sviatok svätého Cyrila a Metoda=5. júla;výročie SNP=29. augusta;Deň Ústavy SR=1. septembra;Všetkých svätých=1. novembra;Mikuláš=6. decembra;Štedrý deň=24. decembra;Medzinárodný deň detí=1. júna
+@q
+Ako sa volá náš štát?|Slovenská republika|Česká republika|Rakúsko|Poľsko
+Ktoré mesto je hlavným mestom Slovenska?|Bratislava|Košice|Žilina|Nitra
+Aké farby má slovenská vlajka?|biela, modrá, červená|zelená a biela|žltá a modrá|čierna a červená
+Čo je na slovenskom štátnom znaku?|dvojkríž na troch vrchoch|orol|lev|hviezdy
+Ako sa začína slovenská hymna?|Nad Tatrou sa blýska|Kde domov můj|Aká si mi krásna|Hej, Slováci
+Ktorá rieka tečie cez Bratislavu?|Dunaj|Hron|Hornád|Poprad
+Ako sa volajú naše najvyššie hory?|Vysoké Tatry|Malé Karpaty|Beskydy|Slovenské rudohorie
+Čo robia dievčatám chlapci na Veľkonočný pondelok?|oblievajú ich a šibú|dávajú im darčeky pod stromček|zapaľujú sviečky|sadia stromy
+Čo robíme na sviatok Všetkých svätých?|zapaľujeme sviečky na hroboch|maľujeme vajíčka|staviame snehuliakov|sadíme máje
+# Povolania, doprava, voda
+@t povolanie a činnosť | Čo robí {}? | Kto {}?
+lekár=lieči ľudí;pekár=pečie chlieb;mäsiar=predáva mäso;hasič=hasí požiare;murár=stavia múry;stolár=vyrába nábytok;krajčírka=šije šaty;poštár=roznáša listy;vodič autobusu=vozí cestujúcich;veterinár=lieči zvieratá;kaderníčka=strihá vlasy;elektrikár=opravuje elektrinu;záhradník=pestuje kvety;vedec=robí výskum;policajt=dohliada na poriadok;kominár=čistí komíny;včelár=stará sa o úle;horár=stará sa o les
+@s | Ktorý dopravný prostriedok patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+cestné:auto;autobus;motorka;bicykel;kamión
+koľajové:vlak;električka;metro;zubačka
+vodné:loď;čln;plť;ponorka
+vzdušné:lietadlo;vrtuľník;balón;vetroň
+@s | Čo sa vo vode {}? | Čo sa stane vo vode s látkou {}? | -
+rozpustí:cukor;soľ;sóda bikarbóna;med
+nerozpustí a klesne na dno:piesok;kamienky;klinec
+nerozpustí a pláva:olej;korok;kúsok dreva
+@q
+Ako urýchlime rozpúšťanie cukru v čaji?|miešaním|ochladením|čakaním bez miešania|pridaním ľadu
+Ako oddelíme piesok od vody?|prefiltrujeme cez papier|zamiešame|zohrejeme do varu a vypijeme|osolíme
+Čo ostane, keď sa slaná voda odparí?|soľ|piesok|cukor|nič
+Ktoré číslo voláme pri požiari?|150|155|158|159
+Ktoré číslo voláme pri zranení?|155|150|158|181
+Čo NESMIEŠ robiť so zásuvkou?|strkať do nej predmety|vypnúť spotrebič|zavolať dospelého|nechať ju na pokoji
+Ako sa chránime pred slnkom?|krémom, klobúkom a tieňom|ničím|teplým svetrom|zatvorením očí
+# Čo k čomu patrí
+@t meradlo a čo meria | Čo meriame, keď použijeme {}? | Čím meriame {}?
+hodiny=čas;teplomer=teplotu;váhy=hmotnosť;pravítko=dĺžku;kalendár=dni a mesiace
+@s | Čo patrí {}? | Kam zaradíme: {}? | Čo NEPATRÍ {}?
+do žltého kontajnera (plasty):plastová fľaša;téglik od jogurtu;igelitové vrecko
+do modrého kontajnera (papier):noviny;zošit;kartónová škatuľa
+do zeleného kontajnera (sklo):sklená fľaša;zaváraninový pohár;rozbitá váza
+do hnedého kontajnera (bioodpad):jablkový ohryzok;šupky zo zemiakov;pokosená tráva

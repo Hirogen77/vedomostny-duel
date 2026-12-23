@@ -1,0 +1,61 @@
+# Slovensko na mape
+@t štát a svetová strana, na ktorej susedí so Slovenskom | Na ktorej svetovej strane susedí so Slovenskom {}? | -
+Poľsko=na severe;Maďarsko=na juhu;Ukrajina=na východe;Rakúsko=na juhozápade;Česko=na západe
+@s | Ktoré pohorie leží {}? | Kde leží pohorie {}? | -
+na západnom Slovensku:Malé Karpaty;Považský Inovec;Biele Karpaty
+na strednom Slovensku:Malá Fatra;Veľká Fatra;Poľana;Štiavnické vrchy
+na východnom Slovensku:Slanské vrchy;Vihorlat;Bukovské vrchy
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+pohoria:Vysoké Tatry;Nízke Tatry;Slovenské rudohorie;Pieniny;Tríbeč
+nížiny:Podunajská nížina;Záhorská nížina;Východoslovenská nížina
+rieky:Váh;Hron;Nitra;Hornád;Orava;Laborec
+jaskyne:Domica;Demänovská jaskyňa Slobody;Dobšinská ľadová jaskyňa;Ochtinská aragonitová jaskyňa
+hrady:Spišský hrad;Trenčiansky hrad;Oravský hrad;Strečno;Devín
+vodné nádrže:Oravská priehrada;Zemplínska šírava;Liptovská Mara;Domaša
+plesá:Štrbské pleso;Popradské pleso;Skalnaté pleso;Zelené pleso
+@t rieka a mesto na nej | Ktoré mesto leží na rieke {}? | Na ktorej rieke leží {}?
+Dunaj=Bratislava;Hron=Banská Bystrica;Hornád=Košice;Váh=Trenčín;Torysa=Prešov;Topľa=Bardejov;Laborec=Humenné;Kysuca=Čadca
+@t pohorie a jeho najvyšší vrch | Aký je najvyšší vrch pohoria {}? | V ktorom pohorí je najvyšším vrchom {}?
+Vysoké Tatry=Gerlachovský štít;Nízke Tatry=Ďumbier;Veľká Fatra=Ostredok;Malá Fatra=Veľký Kriváň;Západné Tatry=Bystrá;Malé Karpaty=Záruby;Štiavnické vrchy=Sitno;Slovenské rudohorie=Stolica
+@q
+Ktorý je najvyšší vrch Slovenska?|Gerlachovský štít|Kriváň|Lomnický štít|Ďumbier
+Aký je vysoký Gerlachovský štít?|2 655 m|2 043 m|1 709 m|3 100 m
+Ktorá je najdlhšia slovenská rieka?|Váh|Hron|Nitra|Hornád
+Do ktorej rieky sa vlieva Váh?|do Dunaja|do Hrona|do Tisy|do Moravy
+Ktorý vrch je symbolom Slovákov a je na eurominci?|Kriváň|Rysy|Sitno|Chopok
+Aká je mierka mapy?|pomer zmenšenia skutočnosti|farba mapy|názov mapy|okraj mapy
+Koľko krajov má Slovensko?|8|10|5|14
+Ktoré mesto je druhé najväčšie na Slovensku?|Košice|Prešov|Žilina|Nitra
+Ktorý národný park bol na Slovensku založený ako prvý?|TANAP|NAPANT|PIENAP|Slovenský raj
+# Cestujeme po Slovensku
+@t miesto a jeho zaujímavosť | Čím je známe miesto {}? | Ktoré miesto je známe týmto: {}?
+Bojnice=rozprávkovým zámkom a zoologickou záhradou;Piešťany=kúpeľmi a liečivým bahnom;Vlkolínec=zachovanými drevenicami v zozname UNESCO;Banská Štiavnica=ťažbou striebra a tajchmi;Kremnica=mincovňou;Levoča=oltárom Majstra Pavla;Bardejov=stredovekým námestím a neďalekými kúpeľmi;Čičmany=domami s bielymi maľovanými ornamentmi;Betliar=poľovníckym kaštieľom Andrášiovcov;Modra=výrobou keramiky a pôsobením Ľudovíta Štúra;Trnava=mnohými kostolmi, volajú ju malý Rím;Martin=Maticou slovenskou a národným cintorínom;Košice=Dómom svätej Alžbety;Zvolen=technickou univerzitou lesníckou a zámkom;Brezno=Horehronským múzeom;Terchová=rodiskom Juraja Jánošíka;Hervartov=dreveným gotickým kostolom;Pieniny=plavbou na pltiach po Dunajci;Slovenský raj=roklinami s rebríkmi;Nitra=najstarším kresťanským kostolom z 9. storočia;Bradlo=mohylou Milana Rastislava Štefánika;Donovaly=lyžiarskym strediskom;Vihorlat=Morským okom;Herľany=studeným gejzírom;Skalica=trdelníkom
+@s | Čo sa nachádza v regióne {}? | V ktorom regióne sa nachádza {}? | -
+Orava:Oravský hrad;Zuberec so skanzenom;Dolný Kubín
+Spiš:Levoča;Spišský hrad nad Žehrou;Kežmarok
+Liptov:Ružomberok;Vlkolínec;Liptovský Mikuláš
+Zemplín:Michalovce;Zemplínska šírava;Trebišov
+Šariš:Prešov;Bardejov;Šarišský hrad
+Kysuce:Čadca;Vychylovka so skanzenom
+Gemer:Rožňava;Krásna Hôrka;Betliar
+# Minulosť Slovenska
+@t osobnosť a jej význam | Kým bol alebo čím sa preslávil {}? | Kto sa preslávil týmto: {}?
+Pribina=bol knieža v Nitre;Rastislav=pozval na Veľkú Moravu Cyrila a Metoda;Svätopluk=vládol Veľkej Morave v čase jej najväčšej moci;Konštantín (Cyril)=vytvoril písmo hlaholiku;Metod=stal sa prvým arcibiskupom Slovanov;Matúš Čák=bol pánom Váhu a Tatier na Trenčianskom hrade;Juraj Jánošík=bol zbojníkom z Terchovej;Ľudovít Štúr=uzákonil spisovnú slovenčinu;Milan Rastislav Štefánik=bol astronóm, generál a spoluzakladateľ Česko-Slovenska;Anton Bernolák=prvý sa pokúsil o spisovnú slovenčinu;Majster Pavol=vyrezal oltár v Levoči;Jozef Murgaš=bol vynálezcom bezdrôtovej telegrafie;Štefan Banič=vynašiel padák;Jozef Maximilián Petzval=zdokonalil fotografický objektív;Andrej Hlinka=bol kňazom a politikom v Ružomberku;Mária Terézia=zaviedla povinnú školskú dochádzku;Matej Bel=napísal dielo o uhorských stoliciach;Dionýz Štúr=bol geológom;Pavol Dobšinský=zbieral ľudové rozprávky;Alexander Dubček=bol tvárou Pražskej jari
+@y | V ktorom roku {}? | -
+prišli Cyril a Metod na Veľkú Moravu=863;vzniklo Česko-Slovensko=1918;vypuklo Slovenské národné povstanie=1944;vznikla samostatná Slovenská republika=1993;vstúpilo Slovensko do Európskej únie=2004;začalo Slovensko používať euro=2009;sa skončila druhá svetová vojna=1945;prebehla Nežná revolúcia=1989;Ľudovít Štúr a jeho druhovia uzákonili spisovnú slovenčinu=1843;bola založená Matica slovenská=1863;tragicky zahynul Milan Rastislav Štefánik=1919;vpadli Tatári do Uhorska=1241
+@t pojem z minulosti a jeho vysvetlenie | Čo je alebo bolo {}? | Ktorý pojem znamená: {}?
+Veľká Morava=prvý štát našich predkov v 9. storočí;hlaholika=prvé slovanské písmo;Uhorsko=kráľovstvo, do ktorého patrilo Slovensko asi tisíc rokov;zbojník=človek, ktorý žil v horách a okrádal bohatých;banícke mesto=mesto, ktoré zbohatlo ťažbou kovov;cech=spolok remeselníkov rovnakého remesla;Tatári=kočovní bojovníci, ktorí spustošili krajinu;hradisko=opevnené sídlo Slovanov;roľník=človek, ktorý obrábal pôdu;partizán=bojovník skrývajúci sa v horách počas vojny;kaštieľ=sídlo šľachty na rovine;drevenica=ľudový dom postavený z brvien;kroj=sviatočné ľudové oblečenie;salaš=miesto v horách, kde bača chová ovce a vyrába syr;fujara=dlhý ľudový dychový nástroj
+# Štát a príroda
+@t štátny symbol alebo orgán a jeho opis | Čo je {}? | Čo znamená tento opis: {}?
+štátna vlajka=biely, modrý a červený pruh so znakom;štátny znak=dvojkríž na prostrednom z troch modrých vrchov;štátna hymna=pieseň Nad Tatrou sa blýska;prezident=hlava štátu;národná rada=parlament, ktorý prijíma zákony;vláda=skupina ministrov, ktorá riadi štát;ústava=najvyšší zákon štátu;hlavné mesto=sídlo prezidenta, vlády a parlamentu;Európska únia=spoločenstvo európskych štátov;euro=naša mena
+@t chránený druh a jeho domov | Kde žije alebo rastie {}? | -
+kamzík vrchovský tatranský=v skalách Tatier;plesnivec alpínsky=na vysokohorských vápencových skalách;hlucháň=v horských lesoch;drop fúzatý=na nížinných poliach;korytnačka močiarna=v mokradiach na nížine;svišť vrchovský=v norách na horských lúkach;zubor hrivnatý=v Bukovských vrchoch a obore v Topoľčiankach;bobor vodný=pri riekach a potokoch
+@q
+Čo znamená skratka TANAP?|Tatranský národný park|Tatranská nápojová spoločnosť|Tajomný národný poklad|Tatranský názov pamiatky
+Ktorý strom rastie v Tatrách najvyššie?|kosodrevina|dub|lipa|topoľ
+Ako sa volá stupeň nad hranicou lesa s kríkmi?|pásmo kosodreviny|dubový stupeň|lužný les|nížina
+Ktorá plodina sa pestuje na Žitnom ostrove?|kukurica|ryža pod vodou|banány|čaj
+Ktorý výrobok je typický zo salaša?|bryndza|čokoláda|olivový olej|ryža
+# Život na Slovensku
+@t tradičné jedlo alebo výrobok a jeho opis | Čo sú alebo je {}? | Ktorý slovenský výrobok alebo jedlo zodpovedá opisu: {}?
+bryndzové halušky=cestoviny zo zemiakov s ovčím syrom a slaninou;oštiepok=údený syr v ozdobnej forme;korbáčiky=pletené nite zo syra;žinčica=nápoj, ktorý ostáva pri výrobe syra;valaška=pastierska palica so sekerkou;modrotlač=látka s bielymi vzormi na modrom podklade;gajdy=ľudový nástroj s koženým mechom;kraslica=ozdobené veľkonočné vajíčko

@@ -1,0 +1,53 @@
+# Príroda a jej skúmanie
+@t pomôcka a jej použitie | Na čo slúži {}? | Ktorá pomôcka slúži na toto: {}?
+mikroskop=pozorovanie veľmi malých objektov;lupa=mierne zväčšenie predmetov;podložné sklo=položenie skúmaného objektu;krycie sklíčko=prikrytie preparátu;pinzeta=uchopenie jemných častí;preparačná ihla=rozdeľovanie drobných objektov;kvapkadlo=pridanie kvapky vody na preparát;ďalekohľad=pozorovanie vtákov z diaľky;sieťka=odchyt hmyzu;herbár=zbierka vylisovaných rastlín
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+živé časti prírody:huby;rastliny;baktérie;živočíchy;človek
+neživé časti prírody:voda;vzduch;horniny;slnečné svetlo;teplo
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+pozorovanie=sledovanie objektu bez zasahovania;pokus=overovanie javu v umelo pripravených podmienkach;organizmus=živá bytosť;spoločenstvo=rastliny, živočíchy a huby žijúce spolu na jednom mieste;potravový reťazec=postupnosť organizmov, ktoré sa navzájom živia;preparát=objekt pripravený na pozorovanie mikroskopom;poschodia lesa=výškové usporiadanie rastlín v lese
+# Les
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+ihličnaté dreviny:smrek obyčajný;borovica lesná;jedľa biela;smrekovec opadavý;tis obyčajný
+listnaté dreviny:dub zimný;buk lesný;hrab obyčajný;lipa malolistá;javor horský
+lesné kry a kríčky:lieska obyčajná;brusnica čučoriedková;baza čierna;ruža šípová;ostružina malinová
+lesné byliny:konvalinka voňavá;pečeňovník trojlaločný;snežienka jarná;ľuľkovec zlomocný;cesnak medvedí
+výtrusné rastliny:papraď samčia;ploník obyčajný;praslička lesná;rašelinník
+@s | Ktorá huba je {}? | Aká je huba {}? | Ktorá huba NIE JE {}?
+jedlá:hríb smrekový;kuriatko jedlé;bedľa vysoká;suchohríb hnedý;masliak obyčajný
+jedovatá:muchotrávka zelená;muchotrávka červená;hríb satanský;muchotrávka tigrovaná
+@s | Ktorý lesný živočích patrí medzi {}? | Medzi ktoré živočíchy patrí {}? | Ktorý NEPATRÍ medzi {}?
+hmyz:roháč obyčajný;lykožrút smrekový;mravec hôrny;mníška veľkohlavá;fúzač alpský
+obojživelníky a plazy:salamandra škvrnitá;jašterica živorodá;vretenica severná;slepúch lámavý
+vtáky lesa:ďateľ veľký;sojka obyčajná;jastrab veľký;sova lesná;kukučka obyčajná
+cicavce lesa:jeleň lesný;veverica stromová;kuna lesná;diviak lesný;rys ostrovid
+@t druh a jeho význačný znak | Podľa čoho spoznáme druh {}? | O ktorom druhu platí: {}?
+lykožrút smrekový=larvy vyhrýzajú chodbičky pod kôrou;roháč obyčajný=samec má mohutné hryzadlá podobné parohom;kukučka obyčajná=vajcia kladie do cudzích hniezd;muchotrávka zelená=je smrteľne jedovatá, má prsteň aj pošvu;papraď samčia=na spodku listov má kôpky výtrusníc;ľuľkovec zlomocný=má čierne lesklé jedovaté bobule;konvalinka voňavá=má biele zvončekovité kvety, je jedovatá;sojka obyčajná=má modré pierka na krídlach a varuje škrekotom;rys ostrovid=má štetinky na ušiach;brusnica čučoriedková=má modré jedlé bobule;tis obyčajný=je prudko jedovatý okrem červenej dužiny;ploník obyčajný=je mach, ktorý zadržiava vodu
+# Voda a jej okolie
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+rastliny pri vode a vo vode:trsť obyčajná;pálka širokolistá;lekno biele;žaburinka menšia;záružlie močiarne;leknica žltá
+bezstavovce vo vode:rak riečny;pijavica lekárska;vodnár striebristý;škľabka;nezmar hnedý;potápnik obrúbený
+ryby:kapor rybničný;šťuka severná;sumec veľký;pstruh potočný;zubáč veľkoústy;hlaváč bieloplutvý
+vodné vtáky:kačica divá;labuť veľká;bocian biely;volavka popolavá;čajka smejivá
+drobné organizmy planktónu:črievička končistá;červenoočko zelené;dafnia;zelené riasy
+@t vodný organizmus a jeho znak | Čo platí o druhu {}? | O ktorom druhu platí: {}?
+rak riečny=má päť párov nôh a klepetá;vodnár striebristý=pavúk, ktorý žije pod vodou v zvone zo vzduchu;pijavica lekárska=živí sa krvou;žubrienka=dýcha žiabrami a mení sa na žabu;vydra riečna=výborne pláva a loví ryby;šťuka severná=je dravá ryba s ostrými zubami;kapor rybničný=má pri ústach fúziky a chová sa v rybníkoch;pstruh potočný=potrebuje čistú studenú vodu;užovka obojková=pláva a má za hlavou žlté polmesiačiky;ondatra pižmová=hlodavec, ktorý žije pri vode;komár piskľavý=larvy sa vyvíjajú vo vode a samička saje krv;šidlo=dravý hmyz s larvou vo vode;lekno biele=má listy plávajúce na hladine;pálka širokolistá=má hnedé valcovité súkvetie
+# Polia, lúky a vysoké hory
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+obilniny:pšenica letná;jačmeň siaty;raž siata;ovos siaty;kukurica siata
+okopaniny:ľuľok zemiakový;repa cukrová;repa kŕmna
+olejniny:slnečnica ročná;repka olejná;mak siaty
+krmoviny:lucerna siata;ďatelina plazivá;ďatelina lúčna
+buriny:pýr plazivý;pichliač roľný;mak vlčí;nevädza poľná
+živočíchy vysokých hôr:kamzík vrchovský;svišť vrchovský;orol skalný;hraboš snežný
+rastliny vysokých hôr:borovica horská (kosodrevina);plesnivec alpínsky;poniklec biely;horec bodkovaný
+@t živočích polí a lúk a jeho znak | Čo platí o druhu {}? | O ktorom druhu platí: {}?
+zajac poľný=má dlhé uši a mláďatá rodí na povrchu;syseľ pasienkový=žije v norách a je chránený;chrček poľný=nosí zrno v lícnych vakoch;krt podzemný=má lopatovité predné nohy;škovránok poľný=spieva pri lete vysoko nad poľom;jarabica poľná=hniezdi na zemi;kobylka zelená=cvrliká trením krídel;pásavka zemiaková=škodca zemiakov s čiernymi pásikmi;čmeľ zemný=opeľuje ďatelinu;dážďovka zemná=kyprí a prevzdušňuje pôdu;hraboš poľný=hlodavec, ktorý sa môže premnožiť;svišť vrchovský=varuje ostrým hvizdom;kamzík vrchovský=má háčikovité rožky a šplhá po skalách;mlynárik kapustový=húsenice obžierajú kapustu
+@t podzemný orgán rastliny a príklad | Ktorá rastlina má ako zásobný orgán {}? | -
+cibuľu=snežienka jarná;podzemok=konvalinka;hľuzu=zemiak;zhrubnutý koreň=cukrová repa
+@q
+Ako sa volá hranica, nad ktorou v Tatrách nerastie súvislý les?|horná hranica lesa|snehová čiara|lužná hranica|nultý poludník
+Čím dýcha ryba?|žiabrami|pľúcami|vzdušnicami|kožou
+Prečo majú vodné vtáky mastné perie?|aby nepremoklo|aby lepšie voňalo|aby bolo ťažšie|aby svietilo
+Čo spôsobuje premnoženie lykožrúta?|odumieranie smrekov|lepší rast lesa|viac húb|čistejšiu vodu
+Ktoré poschodie lesa tvoria machy a huby?|prízemné|krovinové|stromové|bylinné

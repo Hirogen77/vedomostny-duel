@@ -1,0 +1,8 @@
+# Tabuľky, súbory a siete
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+adresa bunky=označenie z písmena stĺpca a čísla riadka;graf v tabuľke=obrázkové znázornenie údajov;formát súboru=spôsob uloženia údajov, vidno ho na prípone;lokálna sieť=prepojenie počítačov napríklad v jednej škole;Wi-Fi=bezdrôtové pripojenie k sieti;cloud=úložisko súborov na internete;server=počítač, ktorý poskytuje služby iným;záloha=kópia súborov pre prípad straty;komprimácia=zmenšenie veľkosti súboru;operačný systém=softvér, ktorý riadi celý počítač;aktualizácia=novšia verzia programu;hypertextový odkaz=prepojenie, ktoré otvorí iný dokument;licencia=pravidlá, ako možno používať softvér;voľne šíriteľný softvér=program, ktorý možno používať zadarmo;pirátska kópia=nelegálne získaný program alebo film;špehovací softvér=program, ktorý tajne zbiera údaje;firewall=ochrana pred neoprávneným prístupom zo siete;vnorený cyklus=opakovanie vnútri iného opakovania;nekonečný cyklus=opakovanie, ktoré sa nikdy neskončí;krokovanie=vykonávanie programu po jednom príkaze;raster=obrázok zložený z malých bodov;pixel=najmenší bod obrazu;graf cesty=miesta spojené čiarami;strom priečinkov=usporiadanie priečinkov v priečinkoch;dvojfaktorové overenie=prihlásenie heslom a ešte kódom
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+hardvér:procesor;pevný disk;klávesnica;monitor
+softvér:operačný systém Windows;prehliadač Firefox;hra Tetris;textový editor
+internetové služby:elektronická pošta;videokonferencia;vyhľadávanie;online mapy
+nebezpečenstvá na internete:falošná identita;podvodný e-mail;krádež hesla;závislosť od hier

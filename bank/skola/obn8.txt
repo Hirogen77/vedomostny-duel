@@ -1,0 +1,66 @@
+# Štát
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+štát=organizácia spoločnosti s územím, obyvateľstvom a mocou;suverenita=nezávislosť štátu;štátne občianstvo=právny vzťah človeka k štátu;monarchia=štát na čele s panovníkom;republika=štát na čele s voleným prezidentom;konštitučná monarchia=panovník, ktorého moc obmedzuje ústava;absolútna monarchia=panovník s neobmedzenou mocou;federácia=zväzok štátov so spoločnými orgánmi;unitárny štát=jednotný štát, napríklad Slovensko;demokracia=vláda ľudu prostredníctvom volených zástupcov;diktatúra=neobmedzená vláda jednotlivca alebo skupiny;totalitný režim=štát, ktorý kontroluje celý život občanov;právny štát=štát, kde sa všetci riadia zákonmi;zákonodarná moc=moc prijímať zákony;výkonná moc=moc uskutočňovať zákony;súdna moc=moc rozhodovať spory a viny;deľba moci=rozdelenie moci na tri nezávislé zložky;ústava=najvyšší zákon štátu;ombudsman=verejný ochranca práv;opozícia=strany v parlamente mimo vlády;koalícia=strany, ktoré spolu tvoria vládu
+@s | Čo patrí k moci: {}? | Ku ktorej moci patrí {}? | Čo NEPATRÍ k moci: {}?
+zákonodarná:Národná rada SR;poslanec;prijímanie zákonov
+výkonná:vláda;minister;prezident;ministerstvo
+súdna:okresný súd;Najvyšší súd;sudca;Ústavný súd
+@s | Ktorý štát je {}? | Akú formu vlády má {}? | Ktorý štát NIE JE {}?
+monarchia:Spojené kráľovstvo;Švédsko;Španielsko;Holandsko;Dánsko
+republika:Slovensko;Francúzsko;Nemecko;USA;Poľsko
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | -
+znaky demokracie:slobodné voľby;sloboda slova;viac politických strán;nezávislé súdy
+znaky diktatúry:cenzúra tlače;jediná povolená strana;prenasledovanie odporcov;kult vodcu
+@q
+Koľko poslancov má Národná rada SR?|150|200|100|79
+Na koľko rokov volíme poslancov Národnej rady SR?|na 4 roky|na 5 rokov|na 2 roky|na 6 rokov
+Na koľko rokov volíme prezidenta SR?|na 5 rokov|na 4 roky|na 7 rokov|na 6 rokov
+Koľkokrát po sebe môže byť tá istá osoba prezidentom SR?|dvakrát|raz|trikrát|neobmedzene
+Od koľkých rokov môže byť občan zvolený za prezidenta SR?|od 40 rokov|od 18 rokov|od 35 rokov|od 21 rokov
+Od koľkých rokov môže byť občan zvolený za poslanca Národnej rady SR?|od 21 rokov|od 18 rokov|od 25 rokov|od 40 rokov
+Kto vymenúva vládu SR?|prezident|predseda parlamentu|generálny prokurátor|Ústavný súd
+Kde sídli Ústavný súd SR?|v Košiciach|v Bratislave|v Banskej Bystrici|v Pezinku
+Kedy bola prijatá Ústava SR?|1. septembra 1992|1. januára 1993|17. novembra 1989|29. augusta 1944
+Kto môže zmeniť ústavu?|aspoň 90 poslancov|prezident sám|vláda|76 poslancov
+# Voľby a občan
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+voľby=výber zástupcov občanmi;aktívne volebné právo=právo voliť;pasívne volebné právo=právo byť zvolený;všeobecné voľby=voliť môže každý oprávnený občan;tajné voľby=nikto nezistí, koho sme volili;rovné voľby=každý hlas má rovnakú hodnotu;priame voľby=volíme osobne, bez prostredníka;referendum=hlasovanie občanov o dôležitej otázke;petícia=písomná žiadosť podporená podpismi;politická strana=organizácia usilujúca sa o moc vo voľbách;kandidátna listina=zoznam uchádzačov vo voľbách;volebná urna=schránka na hlasovacie lístky;volebný okrsok=územie s jednou volebnou miestnosťou;mandát=oprávnenie zastupovať voličov;poslanecká imunita=obmedzená ochrana poslanca pred stíhaním;občianske združenie=organizácia založená občanmi pre spoločný záujem
+@q
+Od koľkých rokov má občan SR právo voliť?|od 18 rokov|od 15 rokov|od 21 rokov|od 16 rokov
+Koľko percent hlasov potrebuje strana na vstup do parlamentu?|5 %|1 %|10 %|3 %
+Aká účasť je potrebná, aby bolo referendum platné?|viac ako polovica oprávnených voličov|tretina voličov|všetci voliči|10 % voličov
+Je na Slovensku povinné ísť voliť?|nie|áno|len muži|len pre pracujúcich
+# Právo
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+právna norma=pravidlo správania vynútiteľné štátom;zákon=právny predpis prijatý parlamentom;vyhláška=predpis vydaný ministerstvom;morálna norma=pravidlo založené na svedomí a mienke ľudí;spôsobilosť na práva=možnosť mať práva od narodenia;spôsobilosť na právne úkony=možnosť samostatne konať, plne od 18 rokov;zmluva=dohoda dvoch alebo viacerých strán;trestný čin=zákonom určené závažné protiprávne konanie;priestupok=menej závažné porušenie predpisov;prezumpcia neviny=každý je nevinný, kým súd nerozhodne inak;obžalovaný=ten, koho obžaloba viní pred súdom;prokurátor=zastupuje štát v trestnom konaní;advokát=poskytuje právnu pomoc a obhajuje;notár=overuje listiny a rieši dedičstvo;svedok=vypovedá o tom, čo videl alebo počul;rozsudok=rozhodnutie súdu;odvolanie=žiadosť o preskúmanie rozhodnutia;recidivista=opakovaný páchateľ;alibi=dôkaz, že niekto bol v čase činu inde;krivá výpoveď=vedomé klamstvo pred súdom
+@s | Čo upravuje {}? | Ktoré odvetvie práva upravuje: {}? | -
+občianske právo:kúpna zmluva;dedenie;nájom bytu;náhrada škody
+trestné právo:krádež;vražda;lúpež;vydieranie
+rodinné právo:uzavretie manželstva;rozvod;osvojenie;výživné
+pracovné právo:dovolenka;pracovná zmluva;výpoveď zo zamestnania
+@t orgán a jeho úloha | Čo robí {}? | Kto {}?
+polícia=vyšetruje a chráni poriadok;súd=rozhoduje o vine a treste;prokuratúra=podáva obžalobu;ústavný súd=posudzuje súlad zákonov s ústavou;verejný ochranca práv=chráni občanov pred úradmi;obecná polícia=dohliada na poriadok v obci;Zbor väzenskej a justičnej stráže=stráži väzňov a súdy
+@q
+Od koľkých rokov je človek na Slovensku trestne zodpovedný?|od 14 rokov|od 18 rokov|od 10 rokov|od 16 rokov
+Od koľkých rokov je človek plnoletý?|od 18 rokov|od 15 rokov|od 21 rokov|od 16 rokov
+Smie sa na Slovensku uložiť trest smrti?|nie|áno, za vraždu|áno, za vlastizradu|áno, vo vojne
+Ospravedlňuje neznalosť zákona?|nie|áno|len cudzincov|len seniorov
+# Ľudské práva
+@t dokument a jeho obsah alebo rok | Čo platí o dokumente {}? | O ktorom dokumente platí: {}?
+Všeobecná deklarácia ľudských práv=prijala ju OSN 10. decembra 1948;Dohovor o právach dieťaťa=chráni osoby do 18 rokov, prijatý v roku 1989;Európsky dohovor o ľudských právach=dohliada naň súd v Štrasburgu;Ústava SR=druhá hlava obsahuje základné práva a slobody;Magna charta libertatum=obmedzila moc anglického kráľa v roku 1215;Deklarácia práv človeka a občana=vznikla vo Francúzsku v roku 1789
+@s | Čo patrí medzi {}? | Medzi ktoré práva patrí {}? | Čo NEPATRÍ medzi {}?
+osobné práva:právo na život;nedotknuteľnosť obydlia;listové tajomstvo;sloboda pohybu
+politické práva:volebné právo;sloboda slova;petičné právo;právo zhromažďovať sa
+hospodárske a sociálne práva:právo na prácu;právo na vzdelanie;právo na ochranu zdravia;právo na odmenu
+práva menšín:vzdelanie vo svojom jazyku;rozvíjanie vlastnej kultúry;informácie v materinskom jazyku
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+ľudské práva=práva, ktoré má každý od narodenia;diskriminácia=nerovnaké zaobchádzanie pre odlišnosť;Amnesty International=organizácia hájaca väzňov svedomia;UNICEF=fond OSN pre deti;otroctvo=vlastnenie človeka iným človekom;mučenie=úmyselné spôsobovanie utrpenia väznenému;obchodovanie s ľuďmi=nútenie k práci alebo prostitúcii za peniaze;Štrasburg=sídlo Európskeho súdu pre ľudské práva;segregácia=oddeľovanie skupiny ľudí od ostatných
+# Štátne orgány a medzinárodné organizácie
+@t organizácia a jej úloha alebo sídlo | Čo platí o organizácii {}? | O ktorej organizácii platí: {}?
+OSN=sídli v New Yorku a chráni svetový mier;NATO=je vojenská obranná aliancia;Európska únia=má inštitúcie v Bruseli;Rada Európy=sídli v Štrasburgu a dohliada na ľudské práva;UNESCO=chráni kultúrne a prírodné dedičstvo;WHO=stará sa o zdravie vo svete;Medzinárodný súdny dvor=sídli v Haagu;Interpol=spája policajné zbory štátov;Greenpeace=bojuje za ochranu prírody;Červený kríž=pomáha pri vojnách a katastrofách
+@t ministerstvo a jeho oblasť | O čo sa stará ministerstvo {}? | Ktoré ministerstvo sa stará o toto: {}?
+zdravotníctva=nemocnice a lieky;obrany=armádu;vnútra=políciu a hasičov;financií=štátny rozpočet a dane;spravodlivosti=súdy a väznice;školstva=školy a učiteľov;kultúry=divadlá, múzeá a pamiatky;zahraničných vecí=veľvyslanectvá;životného prostredia=ochranu prírody;dopravy=cesty a železnice
+@t osobnosť a funkcia | Kým bol alebo bola v politike: {}? | Kto bol {}?
+Michal Kováč=prvým prezidentom SR (1993 – 1998);Rudolf Schuster=druhým prezidentom SR (1999 – 2004);Ivan Gašparovič=prezidentom SR v rokoch 2004 – 2014;Andrej Kiska=prezidentom SR v rokoch 2014 – 2019;Zuzana Čaputová=prvou ženou vo funkcii prezidenta SR;Tomáš Garrigue Masaryk=prvým prezidentom Česko-Slovenska;Václav Havel=posledným prezidentom ČSFR
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+veľvyslanec=zástupca štátu v cudzej krajine;abdikácia=dobrovoľné vzdanie sa funkcie;amnestia=hromadné odpustenie trestov prezidentom;veto=právo vrátiť alebo zablokovať zákon;samospráva=riadenie obce alebo kraja volenými zástupcami;župan=predseda samosprávneho kraja;lobing=ovplyvňovanie politikov v prospech skupiny;korupcia=zneužitie moci za úplatok

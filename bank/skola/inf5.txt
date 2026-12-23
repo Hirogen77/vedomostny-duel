@@ -1,0 +1,23 @@
+# Internet a komunikácia
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+príloha=súbor poslaný spolu s e-mailom;adresár=zoznam kontaktov;hypertext=text s odkazmi na iné stránky;kľúčové slovo=výraz, ktorý zadáme do vyhľadávača;doručená pošta=priečinok s prijatými e-mailami;predmet správy=stručný názov e-mailu;sociálna sieť=stránka, kde si ľudia zdieľajú príspevky;počítačový vírus=škodlivý program, ktorý sa šíri medzi počítačmi;antivírusový program=nástroj na odhalenie škodlivých programov;heker=človek, ktorý preniká do cudzích systémov;spam=nevyžiadaná hromadná správa;profil=stránka s údajmi o používateľovi;kyberšikana=ubližovanie niekomu cez internet;domovská stránka=prvá stránka webového sídla
+@t časť e-mailovej správy a jej úloha | Na čo slúži pole {}? | Ktoré pole e-mailu slúži na toto: {}?
+Komu=uvedie sa v ňom adresa prijímateľa;Predmet=uvedie sa v ňom, o čom správa je;Kópia=uvedú sa ďalší ľudia, ktorí správu dostanú;Príloha=pridá sa v ňom súbor;Text správy=napíše sa v ňom samotný obsah
+# Text, obrázky a prezentácie
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+odrážka=značka na začiatku položky zoznamu;číslovaný zoznam=položky označené poradím;okraj strany=voľné miesto pri kraji papiera;kontrola pravopisu=funkcia, ktorá podčiarkne preklepy;prechod snímky=efekt pri zmene obrazovky v prezentácii;pozadie snímky=farba alebo obrázok za textom;rozloženie snímky=usporiadanie nadpisu, textu a obrázkov;otočenie obrázka=zmena jeho smeru o uhol;preklopenie=zrkadlové prevrátenie obrázka;orezanie=odstránenie nepotrebných krajov obrázka;rozlíšenie obrázka=počet bodov, z ktorých sa skladá;písmo=vzhľad všetkých znakov, napríklad Arial;hlavička=text opakovaný hore na každej strane;päta=text opakovaný dole na každej strane
+@t klávesová skratka a jej výsledok | Čo urobí skratka {}? | Ktorá skratka urobí toto: {}?
+Ctrl+C=skopíruje označenú časť;Ctrl+V=vloží obsah schránky;Ctrl+X=vystrihne označenú časť;Ctrl+Z=vráti poslednú zmenu;Ctrl+S=uloží dokument;Ctrl+P=vytlačí dokument;Ctrl+A=označí celý obsah;Ctrl+F=vyhľadá text v dokumente;Ctrl+B=nastaví tučné písmo
+# Programy a súbory
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+algoritmus=presný návod krok za krokom;cyklus=opakovanie skupiny príkazov;telo cyklu=príkazy, ktoré sa opakujú;parameter príkazu=údaj, ktorý príkaz spresní, napríklad počet krokov;postupnosť=príkazy vykonávané jeden po druhom;ladenie programu=hľadanie a oprava chýb;bunka=políčko tabuľky v priesečníku riadka a stĺpca;stĺpec=zvislý rad buniek označený písmenom;riadok tabuľky=vodorovný rad buniek označený číslom;labyrint=spleť ciest s prekážkami;frekvenčná tabuľka=zoznam s počtom výskytov;šifra=spôsob, ako utajiť správu;odpadkový kôš=priečinok s vymazanými súbormi;digitálna encyklopédia=zbierka hesiel na internete;stiahnutie=prenesenie súboru z internetu do počítača;nahratie=prenesenie súboru z počítača na internet
+@s | Ktorá prípona patrí {}? | Čomu patrí prípona {}? | -
+obrázku:.png;.jpg;.gif
+textovému dokumentu:.docx;.txt;.odt
+prezentácii:.pptx;.odp
+zvuku:.mp3;.wav
+tabuľke:.xlsx;.ods
+@q
+Čo urobíš s podozrivou prílohou od neznámeho?|neotvorím ju|otvorím ju hneď|pošlem ju triede|uložím a spustím
+Ktorá informácia je dôveryhodnejšia?|z overenej encyklopédie|z anonymnej diskusie|z reklamy|z reťazovej správy
+Ako sa zachováš pri kyberšikane spolužiaka?|nahlásim to dospelému|pridám sa|budem sa smiať|zdieľam to ďalej

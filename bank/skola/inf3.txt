@@ -1,0 +1,27 @@
+# Počítač a zariadenia
+@t zariadenie a jeho použitie | Na čo slúži {}? | Ktoré zariadenie slúži na toto: {}?
+klávesnica=písanie písmen a číslic;myš=pohyb kurzora a klikanie;monitor=zobrazenie obrazu z počítača;tlačiareň=prenos dokumentu na papier;reproduktor=prehrávanie zvuku nahlas;mikrofón=nahrávanie hlasu;slúchadlá=počúvanie zvuku len pre seba;webová kamera=snímanie obrazu pri videohovore;skener=prevod papierového obrázka do počítača;USB kľúč=prenášanie súborov vo vrecku;tablet=prácu dotykom priamo na obrazovke;fotoaparát=vytváranie fotografií;nabíjačka=dobíjanie batérie;joystick=ovládanie počítačových hier;interaktívna tabuľa=premietanie a kreslenie pred celou triedou
+@t kláves a jeho úloha | Čo urobí kláves {}? | Ktorý kláves urobí toto: {}?
+Enter=prejde na nový riadok alebo potvrdí voľbu;Backspace=zmaže znak vľavo od kurzora;Delete=zmaže znak vpravo od kurzora;medzerník=vloží medzeru medzi slová;Shift=pri stlačení s písmenom napíše veľké písmeno;Caps Lock=zapne trvalé písanie veľkých písmen;Esc=zruší alebo ukončí akciu;šípka vpravo=posunie kurzor o jeden znak doprava
+@s | Čo je {}? | Kam zaradíme: {}? | Čo NIE JE {}?
+vstupné zariadenie:počítačová myš;skenovacie zariadenie;kamera;dotykové pero
+výstupné zariadenie:obrazovka;projektor;reproduktory;tlačiareň dokumentov
+program:internetový prehliadač;textový editor;kresliaci editor;hra na počítači
+nosič údajov:pamäťová karta;pevný disk;USB pamäť
+# Kreslenie a písanie
+@t nástroj v kresliacom programe a jeho úloha | Čo robí {}? | Ktorý nástroj robí toto: {}?
+ceruzka=kreslí tenkú čiaru voľnou rukou;štetec=kreslí hrubšie farebné ťahy;guma=odstraňuje časti obrázka;vedierko=vyplní uzavretú plochu farbou;kvapkadlo=zoberie farbu z obrázka;lupa=priblíži časť obrázka;výber=označí časť obrázka na presunutie;pečiatka=odtláča pripravený obrázok;nástroj čiara=nakreslí rovnú úsečku;nástroj elipsa=nakreslí kruh alebo ovál;nástroj obdĺžnik=nakreslí tvar so štyrmi pravými uhlami;nástroj text=vloží do obrázka písmená;paleta=ponúka farby na výber
+@t činnosť v programe a jej výsledok | Čo sa stane, keď použijeme príkaz {}? | Ktorý príkaz použijeme, keď chceme toto: {}?
+Uložiť=práca sa zachová na disku;Otvoriť=zobrazí sa už uložený súbor;Nový=začneme s prázdnym dokumentom;Kopírovať=označená časť sa zapamätá a ostane na mieste;Vystrihnúť=označená časť sa zapamätá a zmizne z miesta;Prilepiť=vloží sa to, čo je v schránke;Späť=zruší sa posledná zmena;Tlačiť=dokument sa pošle na papier;Zavrieť=okno programu sa ukončí
+# Internet a bezpečnosť
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+internet=celosvetová sieť prepojených počítačov;webová stránka=dokument zobrazený v prehliadači;prehliadač=program na prezeranie webových stránok;odkaz=miesto, na ktoré klikneme a otvorí sa iná stránka;heslo=tajné slovo na prihlásenie;e-mail=elektronický list;súbor=uložený obrázok, text alebo zvuk s menom;priečinok=miesto, do ktorého ukladáme súbory;ikona=malý obrázok, ktorým spúšťame program;kurzor=značka, ktorá ukazuje miesto na obrazovke;animácia=rýchlo sa striedajúce obrázky, ktoré vytvárajú pohyb;vyhľadávač=stránka na hľadanie informácií na webe;plocha=prvá obrazovka po zapnutí počítača;robot=stroj, ktorý vykonáva príkazy;príkaz=pokyn, ktorý má počítač alebo robot splniť;program=postupnosť príkazov pre počítač
+@q
+Komu môžeš prezradiť svoje heslo?|rodičom|kamarátom v triede|neznámemu na internete|všetkým
+Čo urobíš, ak ti na internete napíše neznámy človek?|poviem to rodičom|pošlem mu adresu|stretnem sa s ním|dám mu heslo
+Ktorý údaj nemáš písať neznámym na internete?|adresu bydliska|obľúbenú farbu|názov hry|počasie
+Čo urobíš, keď uvidíš na internete niečo, čo ťa vystraší?|zavolám dospelého|budem to posielať ďalej|vypnem svetlo|nič nikomu nepoviem
+Ako dlho je zdravé sedieť pri počítači bez prestávky?|len krátko, potom sa ponaťahovať|celé popoludnie|celú noc|päť hodín
+Čo spravíš pred vypnutím počítača?|uložím si prácu|vytiahnem kábel zo zásuvky|zakryjem monitor|stlačím naraz všetky klávesy
+Smieme použiť cudzí obrázok ako vlastný?|nie, patrí autorovi|áno, vždy|áno, ak sa páči|áno, v noci
+Čo je najlepšie heslo?|dlhé s písmenami a číslicami|1234|moje meno|heslo

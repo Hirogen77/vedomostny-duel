@@ -1,0 +1,40 @@
+# Rýmy a slová
+@t rýmujúce sa slová | Ktoré slovo sa rýmuje so slovom „{}“? | -
+mačka=kačka;vlak=mrak;zima=rýma;kvet=svet;myš=skrýš;líška=myška;had=hrad;pes=les;noc=pomoc;strom=hrom;mama=lama;sneh=beh;slon=balón;lavica=ulica;guma=puma;krava=tráva;muha=duha;koláč=oráč
+@t slovo opačného významu | Ktoré slovo znamená opak slova „{}“? | -
+veľký=malý;deň=noc;teplo=zima;smiech=plač;dobrý=zlý;hore=dole;rýchlo=pomaly;čistý=špinavý;starý=mladý;veselý=smutný;tma=svetlo;plný=prázdny;vysoký=nízky;suchý=mokrý;dlhý=krátky;čierny=biely
+# Vety a čítanie
+@q
+Čím sa začína každá veta?|veľkým písmenom|malým písmenom|čiarkou|číslom
+Čo píšeme na konci oznamovacej vety?|bodku|čiarku|otáznik|nič
+Čo píšeme na konci otázky?|otáznik|bodku|výkričník|čiarku
+Z čoho sa skladá veta?|zo slov|z obrázkov|z čísel|z kníh
+Z čoho sa skladajú slová?|z hlások a slabík|z viet|z bodiek|z riadkov
+Ako píšeme mená ľudí?|s veľkým začiatočným písmenom|s malým začiatočným písmenom|len číslicami|bez samohlások
+Ktoré slovo píšeme s veľkým písmenom?|Peter|chlapec|otec|žiak
+Ktoré slovo píšeme s veľkým začiatočným písmenom?|Bratislava|mesto|dedina|ulica
+Ktorá hláska je samohláska?|a|m|t|s
+Ktorá hláska je spoluhláska?|m|e|o|u
+Ktoré slovo je napísané s dĺžňom?|ráno|mama|okno|kniha
+Ktoré slovo má mäkčeň?|čaj|voda|noha|lopta
+Ako sa volá znamienko nad písmenom á?|dĺžeň|mäkčeň|vokáň|bodka
+Ako sa volá znamienko nad písmenom č?|mäkčeň|dĺžeň|vokáň|čiarka
+Ako sa volá znamienko nad písmenom ô?|vokáň|mäkčeň|dĺžeň|bodka
+Kto píše knihy?|spisovateľ|kuchár|vodič|pekár
+Kto kreslí obrázky do kníh?|ilustrátor|predavač|čitateľ|knihovník
+Kde si môžeme požičať knihy?|v knižnici|v lekárni|v pekárni|na pošte
+Ako sa volá kniha, z ktorej sa prváci učia čítať?|šlabikár|atlas|slovník|žiacka knižka
+Ako sa volá názov príbehu nad textom?|nadpis|slabika|riadok|bodka
+# Rozprávky
+@t rozprávková postava a jej rozprávka | V ktorej rozprávke vystupuje {}? | -
+zlý vlk a babička=O Červenej čiapočke;sedem trpaslíkov=O Snehulienke;črievička a macocha=O Popoluške;domček z perníka=O Jankovi a Marienke;princezná a vreteno=O Šípkovej Ruženke;kozliatka a prefíkaný vlk=O siedmich kozliatkach;škaredá čierna kačička=O škaredom káčatku;tri prasiatka a vlk=O troch prasiatkach;vodná panna a princ=O malej morskej víle
+@q
+Koľko trpaslíkov poznala Snehulienka?|sedem|tri|päť|desať
+Čo stratila Popoluška na zámku?|črievičku|korunu|plášť|prsteň
+Čo niesla Červená čiapočka babičke?|košík s dobrotami|knihu|zrkadlo|topánky
+Ako sa často začína rozprávka?|Kde bolo, tam bolo|Vážený pán|Milý denník|Dovidenia
+Kto v rozprávke väčšinou zvíťazí?|dobro|zlo|drak|nikto
+Čo robí princ v rozprávke najčastejšie?|zachraňuje princeznú|pečie chlieb|opravuje auto|učí v škole
+Z čoho postavilo najmúdrejšie prasiatko dom?|z tehál|zo slamy|z dreva|z papiera
+Čo zjedla Snehulienka od zlej kráľovnej?|jablko|hrušku|koláč|cukrík
+Kto uložil Šípkovú Ruženku do dlhého spánku?|zlá sudička|kráľ|princ|trpaslík

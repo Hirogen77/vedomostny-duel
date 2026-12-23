@@ -1,0 +1,25 @@
+# Ľudia a vzťahy
+@v
+husband=manžel;wife=manželka;son=syn;daughter=dcéra;cousin=bratranec alebo sesternica;nephew=synovec;niece=neter;parents=rodičia;twins=dvojičky;teenager=tínedžer;adult=dospelý;engaged=zasnúbený;married=ženatý alebo vydatá;divorced=rozvedený;argue=hádať sa;trust=dôverovať;relationship=vzťah;stepfather=nevlastný otec;only child=jedináčik;get on well=dobre vychádzať
+@v
+honest=čestný;shy=hanblivý;polite=zdvorilý;rude=nezdvorilý;selfish=sebecký;generous=štedrý;patient=trpezlivý;confident=sebavedomý;stubborn=tvrdohlavý;cheerful=veselý;hard-working=pracovitý;reliable=spoľahlivý;jealous=žiarlivý;proud=hrdý;nervous=nervózny;surprised=prekvapený;angry=nahnevaný;worried=ustarostený;bored=znudený;excited=nadšený;lonely=osamelý;curly=kučeravý;blond=svetlovlasý;slim=štíhly
+# Mesto a bezpečnosť
+@v
+traffic=premávka;crossroads=križovatka;pavement=chodník;traffic lights=semafor;zebra crossing=priechod pre chodcov;town hall=radnica;square=námestie;skyscraper=mrakodrap;building=budova;monument=pamätník;bank=banka;police station=policajná stanica;fire station=požiarna stanica;car park=parkovisko;petrol station=čerpacia stanica;roundabout=kruhový objazd;tunnel=tunel;underground=metro;fire=požiar;flood=povodeň;earthquake=zemetrasenie;rescue=zachrániť;danger=nebezpečenstvo;crime=zločin;witness=svedok
+# Médiá a technika
+@v
+newspaper=noviny;magazine=časopis;news=správy;programme=program;cartoon=kreslený film;advertisement=reklama;screen=obrazovka;keyboard=klávesnica;printer=tlačiareň;password=heslo;website=webová stránka;download=stiahnuť;search=vyhľadávať;message=správa;send=poslať;charger=nabíjačka;headphones=slúchadlá;device=zariadenie;battery=batéria;machine=stroj;remote control=diaľkové ovládanie;switch on=zapnúť;switch off=vypnúť;repair=opraviť
+# Práca a povolania
+@v
+job=práca;engineer=inžinier;electrician=elektrikár;plumber=inštalatér;hairdresser=kaderníčka;lawyer=právnik;scientist=vedec;journalist=novinár;secretary=sekretárka;architect=architekt;builder=stavbár;carpenter=stolár;tailor=krajčír;vet=zverolekár;soldier=vojak;translator=prekladateľ;accountant=účtovník;office=kancelária;factory=továreň;boss=šéf;salary=plat;earn=zarábať;colleague=kolega;part-time job=práca na čiastočný úväzok
+@q
+Doplňte: I ___ TV when he came. (práve som pozeral)|was watching|watched|am watching|watch
+Doplňte: They ___ football at five yesterday.|were playing|was playing|are playing|play
+Doplňte: We have lived here ___ 2015.|since|for|ago|from
+Doplňte: She has known him ___ ten years.|for|since|ago|during
+Doplňte: Have you ever ___ to London?|been|be|was|went
+Doplňte: You look ill. You ___ see a doctor. (mal by si)|should|must to|shouldn’t|can’t
+Doplňte: I think it ___ rain tomorrow.|will|is|does|has
+Čo znamená „I used to play chess.“|Kedysi som hrával šach.|Budem hrať šach.|Práve hrám šach.|Chcem hrať šach.
+Doplňte: The woman ___ lives next door is a nurse.|who|which|where|whose
+Doplňte: The book ___ I am reading is great.|which|who|where|whose

@@ -1,0 +1,42 @@
+# Vetné členy – pojmy
+@t otázka a vetný člen | Na ktorý vetný člen sa pýtame otázkou {}? | -
+kto? čo?=podmet;čo robí podmet?=prísudok;koho? čo? komu? okrem nominatívu=predmet;aký? ktorý? čí?=prívlastok;kde? kam? odkiaľ?=príslovkové určenie miesta;kedy? odkedy? dokedy?=príslovkové určenie času;ako?=príslovkové určenie spôsobu;prečo?=príslovkové určenie príčiny
+@q
+Ktoré vetné členy sú hlavné?|podmet a prísudok|predmet a prívlastok|príslovkové určenie a predmet|prívlastok a prísudok
+Aký sklad tvorí podmet s prísudkom?|prisudzovací|určovací|priraďovací|vedľajší
+Ako sa volá podmet, ktorý vo vete nie je slovne vyjadrený?|nevyjadrený|rozvitý|zhodný|viacnásobný
+Aký prísudok je vo vete „Peter je lekár“?|slovesno-menný|slovesný|nevyjadrený|viacnásobný
+Aký prísudok je vo vete „Peter číta“?|slovesný|slovesno-menný|nevyjadrený|menný bez spony
+Kde stojí zhodný prívlastok najčastejšie?|pred podstatným menom|na konci vety|za slovesom|pred predložkou
+Ktorý prívlastok sa s podstatným menom zhoduje v rode, čísle a páde?|zhodný|nezhodný|vetný|voľný
+Ktoré spojenie obsahuje nezhodný prívlastok?|kniha od otca|stará kniha|otcova kniha|táto kniha
+# Slová cudzieho pôvodu
+@t cudzie slovo a jeho význam | Čo znamená slovo „{}“? | Ktoré slovo znamená „{}“?
+atmosféra=ovzdušie;akcia=činnosť, podujatie;aktuálny=časový, súčasný;adresát=príjemca zásielky;kapacita=objem, obsah;experiment=pokus;konflikt=spor;konkrétny=určitý;kontakt=styk;kvalita=akosť;kvantita=množstvo;legálny=zákonný;maximálny=najväčší;minimálny=najmenší;model=vzor;obligátny=zvyčajný;oficiálny=úradný;perspektíva=výhľad do budúcnosti;pasívny=nečinný;populárny=obľúbený;princíp=zásada;profesia=povolanie;problém=ťažkosť, sporná otázka;reagovať=odpovedať na podnet;realita=skutočnosť;rituál=obrad;solidarita=súdržnosť;štandardný=bežný;tolerancia=znášanlivosť;tradícia=ustálený zvyk;transport=preprava;expozícia=súbor vystavených diel;analýza=rozbor;argument=dôvod, dôkaz;defekt=porucha;detail=podrobnosť;dialóg=rozhovor;efektívny=účinný;energický=rázny;ideálny=dokonalý;informácia=správa, poučenie;iniciatíva=podnet na činnosť;katastrofa=nešťastie veľkého rozsahu;komentár=vysvetlenie, poznámka
+@s | Ktoré slovo je napísané {}? | - | Ktoré slovo NIE JE napísané {}?
+správne:chémia;história;gymnázium;synonymum;fyzika;polícia;politika;matematika;biológia;literatúra;rytmus;systém;typický;symfónia;disk
+nesprávne:gimnázium;synonimum;sistém;simfónia;tipický;polýcia;matematyka;byológia;lyteratúra;hystória;ritmus;polytika;dysk
+# Slovesá a tvary
+@s | Ktorý tvar slovesa je {}? | Aký je tvar „{}“? | Ktorý tvar slovesa NIE JE {}?
+v prítomnom čase:píšem;kreslíme;spievajú;beží;varíš
+v minulom čase:písal som;kreslili sme;spievala;bežal;varili ste
+v budúcom čase:budem písať;nakreslíme;zaspievajú;pobeží;uvaríš
+v neurčitku:písať;kresliť;spievať;bežať;variť
+# Stavba textu a slohu
+@t časť príbehu a jej opis | Ktorá časť príbehu je {}? | -
+zoznámenie s postavami a prostredím=úvod;začiatok problému alebo sporu=zápletka;najnapínavejšie miesto deja=vyvrcholenie;nečakaná zmena deja=obrat;vyriešenie a koniec príbehu=rozuzlenie
+@s | Ktorý výrok je {}? | Čo je výrok „{}“? | Ktorý výrok NIE JE {}?
+príslovie:Bez práce nie sú koláče;Kto druhému jamu kope, sám do nej padá;Lož má krátke nohy;Tichá voda brehy myje
+porekadlo:je toho ako maku;chodí okolo horúcej kaše;má obe ruky ľavé;robí z komára somára
+pranostika:Katarína na ľade, Vianoce na blate;Lucia noci upíja;Na Tri krále o krok ďalej;Medardova kvapka štyridsať dní kvapká
+prirovnanie:chudý ako trieska;zdravý ako buk;tvrdý ako kameň;hladný ako vlk
+# Literatúra
+@t rým a jeho schéma | Ktorá schéma patrí rýmu, ktorý sa volá {}? | Ako sa volá rým so schémou {}?
+združený=aabb;striedavý=abab;obkročný=abba;prerývaný=abcb
+@t dielo a jeho autor | Kto napísal dielo {}? | Ktoré dielo napísal/a {}?
+Mor ho!=Samo Chalupka;Maco Mlieč=Jozef Gregor Tajovský;Zahoreli hory=Jozef Horák;Robinson Crusoe=Daniel Defoe;Malý princ=Antoine de Saint-Exupéry;Jediná=Klára Jarunková;Čenkovej deti=Fraňo Kráľ;Tarzan=Edgar Rice Burroughs;Dvadsaťtisíc míľ pod morom=Jules Verne;Kniha džunglí=Rudyard Kipling;Harry Potter=Joanne K. Rowlingová;Hobit=J. R. R. Tolkien;Chlapci z Pavelskej ulice=Ferenc Molnár;Poklad na ostrove=Robert Louis Stevenson;Oliver Twist=Charles Dickens
+@t literárny žáner a jeho opis | Ktorý pojem znamená: {}? | -
+krátky vtipný príbeh s nečakanou pointou=anekdota;krátky príbeh so zvieratami a mravným ponaučením=bájka;príbeh z budúcnosti alebo vesmíru s vymyslenou technikou=vedecko-fantastická literatúra;príbeh s nebezpečenstvom, cestami a hrdinstvom=dobrodružná literatúra;kratšie prozaické dielo s jednou dejovou líniou=poviedka;verš bez rýmu a pravidelného rytmu=voľný verš;smutná báseň s tragickým koncom=balada
+# Ustálené spojenia
+@t ustálené spojenie a jeho význam | Čo znamená spojenie „{}“? | Ktoré spojenie znamená „{}“?
+mať deravú hlavu=zabúdať;vodiť niekoho za nos=klamať niekoho;hodiť flintu do žita=vzdať sa;brať nohy na plecia=utekať;mať plné zuby niečoho=mať niečoho dosť;spadnúť z neba=objaviť sa nečakane;držať jazyk za zubami=mlčať;mať zlaté ruky=byť šikovný;strkať nos do cudzích vecí=byť zvedavý;robiť z komára somára=preháňať;stáť na vlastných nohách=byť samostatný;ísť ako po masle=dariť sa bez problémov;vidieť všetko čierne=byť pesimista;byť ako ryba vo vode=cítiť sa dobre;mať srdce na dlani=byť úprimný a dobrý;zavesiť na klinec=prestať s niečím;chodiť okolo horúcej kaše=vyhýbať sa téme;spať ako dudok=spať tvrdo;zdvihnúť kotvy=odísť;mať maslo na hlave=byť vinný;klásť polená pod nohy=robiť prekážky;otvoriť niekomu oči=ukázať pravdu;ležať v žalúdku=byť nepríjemný;liať vodu do mora=robiť zbytočnú prácu;mať dlhé prsty=kradnúť;byť samé ucho=pozorne počúvať;ťahať za jeden povraz=spolupracovať;hádzať hrach na stenu=márne presviedčať;nemať všetkých doma=byť pochabý;padnúť do oka=zapáčiť sa

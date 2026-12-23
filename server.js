@@ -9,17 +9,23 @@ import { gzipSync } from 'node:zlib';
 import { WebSocketServer } from 'ws';
 import QRCode from 'qrcode';
 import { Bank, Game } from './public/engine.js';
+import { ROCNIKY, predmety, subor, vybrane } from './public/skola.js';
 
 const PUB = join(fileURLToPath(new URL('.', import.meta.url)), 'public');
 const PORT = process.env.PORT || 3000;
 const bank = new Bank(JSON.parse(readFileSync(join(PUB, 'questions.json'))));
+// Otázky pre školu sa načítajú, až keď si ich niekto vyberie.
+const parts = new Map();
+const part = (r, p) => { const f = subor(r, p); if (!parts.has(f)) parts.set(f, new Bank(JSON.parse(readFileSync(join(PUB, f))), p, f)); return parts.get(f); };
+const load = v => v ? Bank.join(vybrane(v).map(p => part(v.r, p))) : bank;
+const SKOLA = ROCNIKY.reduce((n, r) => n + predmety(r).length, 0);
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json' };
 const cache = new Map();
 
 const http = createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   const head = { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer' };
-  if (url.pathname === '/health') { res.writeHead(200, { ...head, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); return res.end(JSON.stringify({ ok: true, app: 'duel', rooms: rooms.size, questions: bank.q.length })); }
+  if (url.pathname === '/health') { res.writeHead(200, { ...head, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); return res.end(JSON.stringify({ ok: true, app: 'duel', rooms: rooms.size, questions: bank.size, school: SKOLA })); }
   if (url.pathname === '/qr.svg') {
     const code = (url.searchParams.get('c') || '').toUpperCase();
     if (!/^[A-Z]{4}$/.test(code)) { res.writeHead(400); return res.end(); }
@@ -76,7 +82,7 @@ wss.on('connection', ws => {
     if (!token) return;
     if (m.t === 'create') {
       if (rooms.size >= MAX_ROOMS) return send(ws, { t: 'err', m: 'Server je plný, skúste to o chvíľu.' });
-      const code = newCode(), r = { game: new Game(bank, { code }), conns: new Map(), tokens: new Map(), idle: Date.now(), sent: -1 };
+      const code = newCode(), r = { game: new Game(bank, { code, load }), conns: new Map(), tokens: new Map(), idle: Date.now(), sent: -1 };
       rooms.set(code, r); const pid = randomUUID().slice(0, 8);
       r.game.addPlayer({ id: pid, name: m.name }); r.tokens.set(token, pid); return enter(r, pid);
     }
@@ -95,4 +101,4 @@ wss.on('connection', ws => {
 });
 setInterval(() => wss.clients.forEach(ws => { if (!ws.alive) return ws.terminate(); ws.alive = false; ws.ping(); }), 20000);
 
-http.listen(PORT, () => console.log(`Vedomostný duel beží na http://localhost:${PORT} (otázok: ${bank.q.length})`));
+http.listen(PORT, () => console.log(`Vedomostný duel beží na http://localhost:${PORT} (otázok: ${bank.size})`));

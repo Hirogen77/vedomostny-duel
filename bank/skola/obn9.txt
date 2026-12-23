@@ -1,0 +1,44 @@
+# Voľba povolania
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+povolanie=činnosť, na ktorú sa človek pripravuje a ktorou si zarába;zamestnanie=konkrétna práca za mzdu;kvalifikácia=odborná príprava na výkon práce;životopis=prehľad vzdelania a praxe uchádzača;motivačný list=vysvetlenie, prečo chceme danú prácu;pracovný pohovor=stretnutie uchádzača so zamestnávateľom;rekvalifikácia=získanie novej odbornosti;celoživotné vzdelávanie=učenie sa počas celého života;gymnázium=všeobecná príprava na vysokú školu;stredná odborná škola=príprava na konkrétne povolanie;maturita=záverečná skúška strednej školy;výučný list=doklad o vyučení v odbore;duálne vzdelávanie=spojenie školy s praxou vo firme;úrad práce=pomáha nezamestnaným nájsť miesto;brigáda=krátkodobá práca;výchovný poradca=pomáha žiakom vybrať školu;konkurz=výber zamestnanca z viacerých uchádzačov;prax=skúsenosti z vykonávania práce
+@s | Ktoré povolanie patrí medzi {}? | Kam patrí povolanie {}? | Ktoré NEPATRÍ medzi {}?
+technické povolania:strojár;elektrotechnik;programátor;stavebný inžinier
+zdravotnícke povolania:lekár;zdravotná sestra;fyzioterapeut;farmaceut
+pedagogické povolania:učiteľ;vychovávateľ;logopéd;tréner detí
+umelecké povolania:herec;sochár;hudobník;tanečník
+povolania v službách:kaderník;čašník;predavač;kuchár
+remeslá:murár;stolár;inštalatér;pokrývač
+poľnohospodárske povolania:agronóm;zootechnik;vinohradník;lesník
+# Ekonomika a trh
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+ekonómia=veda o hospodárení;ekonomika=hospodárstvo štátu alebo podniku;trh=miesto stretu ponuky a dopytu;ponuka=tovar, ktorý chcú predávajúci predať;dopyt=tovar, ktorý chcú kupujúci kúpiť;cena=hodnota tovaru vyjadrená v peniazoch;konkurencia=súperenie predávajúcich o zákazníka;monopol=jediný výrobca alebo predajca na trhu;zisk=rozdiel, keď sú príjmy vyššie ako náklady;strata=rozdiel, keď sú náklady vyššie ako príjmy;náklady=peniaze vynaložené na výrobu;kapitál=peniaze, stroje a budovy na podnikanie;služba=činnosť pre zákazníka, napríklad strihanie;tovar=výrobok určený na predaj;výroba=premena surovín na výrobky;spotreba=používanie výrobkov a služieb;hrubý domáci produkt=hodnota všetkého vyrobeného v štáte za rok;inflácia=zvyšovanie cien a pokles hodnoty peňazí;nezamestnanosť=stav, keď ľudia chcú pracovať a nemajú prácu;príkazová ekonomika=o výrobe rozhoduje štát;trhová ekonomika=o výrobe rozhoduje trh;zmiešaná ekonomika=trh doplnený zásahmi štátu;vzácnosť=obmedzenosť zdrojov voči potrebám;reklama=propagácia tovaru;export=vývoz tovaru do zahraničia;import=dovoz tovaru zo zahraničia
+@s | Čo patrí medzi výrobné faktory: {}? | Ktorý výrobný faktor predstavuje {}? | -
+práca:murár na stavbe;učiteľ v triede;programátor vo firme
+pôda a prírodné zdroje:les;ložisko rudy;rieka;orná pôda
+kapitál:stroj v továrni;budova skladu;nákladné auto firmy
+@s | Ktorá činnosť patrí do {}? | Do ktorého sektora patrí {}? | Čo NEPATRÍ do {}?
+prvotného sektora:pestovanie obilia;ťažba dreva;rybolov;ťažba uhlia
+druhotného sektora:výroba áut;stavba domov;pečenie chleba v továrni;výroba nábytku
+sektora služieb:doprava;školstvo;bankovníctvo;cestovný ruch
+@s | V ktorom prípade {}? | Čo sa stane s cenou, keď {}? | -
+cena rastie:je málo tovaru a veľa kupujúcich;zdraželi suroviny;tovar je zrazu veľmi módny
+cena klesá:je priveľa tovaru;pribudli konkurenti;tovar vyšiel z módy
+# Podnikanie a spotrebiteľ
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+živnosť=samostatné podnikanie fyzickej osoby;živnostenský list=doklad oprávňujúci podnikať;s. r. o.=spoločnosť s ručením obmedzeným;akciová spoločnosť=firma, ktorej kapitál je rozdelený na akcie;akcia=cenný papier s podielom na firme;dividenda=podiel akcionára na zisku;družstvo=spoločenstvo členov so spoločným podnikaním;podnikateľ=človek, ktorý na vlastné riziko dosahuje zisk;podnikateľský plán=opis zámeru, nákladov a výnosov;zamestnávateľ=ten, kto dáva prácu a mzdu;zamestnanec=ten, kto pracuje za mzdu;pracovná zmluva=dohoda o druhu práce, mieste a mzde;skúšobná lehota=čas na overenie zamestnanca, najviac tri mesiace;hrubá mzda=mzda pred odpočítaním daní a odvodov;čistá mzda=mzda, ktorú zamestnanec dostane na účet;odbory=organizácia chrániaca zamestnancov;spotrebiteľ=ten, kto kupuje tovar pre seba;reklamácia=uplatnenie nároku pri chybnom tovare;záručná lehota=čas, počas ktorého možno reklamovať, spravidla 2 roky;pokladničný doklad=potvrdenie o nákupe;Slovenská obchodná inšpekcia=úrad na ochranu spotrebiteľa;dátum spotreby=deň, dokedy možno potravinu bezpečne zjesť
+@q
+Koľko dní má spotrebiteľ na vrátenie tovaru z e-shopu bez udania dôvodu?|14 dní|3 dni|60 dní|žiadny
+Čo potrebujeme najmä pri reklamácii?|doklad o kúpe|občiansky preukaz predavača|obal od iného tovaru|dvoch svedkov
+Od koľkých rokov môže mladý človek uzavrieť pracovnú zmluvu po skončení povinnej školskej dochádzky?|od 15 rokov|od 12 rokov|od 21 rokov|od 10 rokov
+# Finančná gramotnosť
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+rozpočet=plán príjmov a výdavkov;príjem=peniaze, ktoré dostaneme;výdavok=peniaze, ktoré minieme;prebytok rozpočtu=príjmy sú vyššie ako výdavky;schodok rozpočtu=výdavky sú vyššie ako príjmy;úspory=peniaze odložené na budúcnosť;banka=inštitúcia prijímajúca vklady a poskytujúca úvery;centrálna banka=banka dohliadajúca na ostatné banky;Národná banka Slovenska=centrálna banka nášho štátu;bežný účet=účet na každodenné platby;úver=požičané peniaze, ktoré treba vrátiť;úrok=cena za požičané peniaze;hypotéka=úver na bývanie zabezpečený nehnuteľnosťou;istina=požičaná suma bez úroku;splátka=pravidelne vracaná časť dlhu;RPMN=ukazovateľ celkovej ceny úveru za rok;debetná karta=karta, ktorou míňame vlastné peniaze;kreditná karta=karta, ktorou míňame peniaze banky;PIN=tajný kód ku karte;bankomat=prístroj na výber hotovosti;trvalý príkaz=automatická pravidelná platba;poisťovňa=inštitúcia, ktorá za poistné kryje škodu;poistné=suma platená za poistenie;daň=povinná platba štátu;DPH=daň zahrnutá v cene tovaru;exekúcia=nútené vymáhanie dlhu;dlžník=ten, kto má vrátiť peniaze;veriteľ=ten, kto peniaze požičal;kurz=pomer, v akom sa vymieňajú meny;sporenie=pravidelné odkladanie peňazí;investovanie=vloženie peňazí s cieľom zhodnotenia;ochranný prvok bankovky=vodoznak alebo hologram proti falšovaniu
+@s | Čo patrí v domácnosti medzi {}? | Kam v rozpočte zaradíme: {}? | Čo NEPATRÍ medzi {}?
+príjmy:mzda;prídavky na deti;dôchodok;úrok z vkladu
+pevné výdavky:nájomné;splátka úveru;elektrina;poistenie bytu
+zbytné výdavky:lístky do kina;značkové tenisky navyše;sladkosti;nová hra
+@q
+Ktorá banka riadi menovú politiku eurozóny?|Európska centrálna banka|Národná banka Slovenska|Svetová banka|Tatra banka
+Kde sídli Európska centrálna banka?|vo Frankfurte nad Mohanom|v Bruseli|v Paríži|v Bratislave
+Čo robíme s PIN kódom?|nikomu ho neprezradíme|napíšeme ho na kartu|pošleme ho e-mailom|povieme predavačovi
+Ako rozoznáme pravú bankovku?|podľa vodoznaku a hologramu|podľa vône|podľa hmotnosti|podľa ceny

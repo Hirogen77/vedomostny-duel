@@ -1,0 +1,55 @@
+# Jednotlivec v spoločnosti
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+socializácia=začleňovanie človeka do spoločnosti;osobnosť=jedinečný súbor vlastností človeka;temperament=vrodený spôsob prežívania a reagovania;charakter=súbor morálnych vlastností;schopnosti=predpoklady na zvládnutie činnosti;vlohy=vrodené predpoklady;talent=mimoriadne rozvinuté nadanie;záujmy=činnosti, ktorým sa radi venujeme;potreba=pocit nedostatku, ktorý chceme odstrániť;motív=dôvod nášho konania;svedomie=vnútorný hlas hodnotiaci naše činy;sebapoznanie=uvedomenie si vlastných predností a chýb;sebavýchova=vedomé zlepšovanie seba samého;puberta=obdobie telesného a duševného dospievania;emócia=cit, napríklad radosť alebo strach;pamäť=schopnosť uchovať si informácie;pozornosť=sústredenie na určitú vec;myslenie=riešenie problémov v mysli;predstavivosť=vytváranie obrazov v mysli;inteligencia=schopnosť riešiť nové situácie;vôľa=vytrvalosť pri dosahovaní cieľa;psychológia=veda o duševnom živote človeka;mimika=vyjadrovanie výrazom tváre;gestikulácia=vyjadrovanie pohybmi rúk;neverbálna komunikácia=dorozumievanie bez slov
+@t temperament a jeho opis | Aký je {}? | Ktorý typ temperamentu je {}?
+sangvinik=veselý, spoločenský a vyrovnaný;cholerik=výbušný a prudký;flegmatik=pokojný a pomalý;melancholik=citlivý a uzavretý
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+kladné vlastnosti:čestnosť;pracovitosť;štedrosť;odvaha;trpezlivosť
+záporné vlastnosti:lakomosť;závisť;lenivosť;namyslenosť;zbabelosť
+telesné potreby:jedlo;spánok;voda;teplo
+duševné potreby:láska;uznanie;bezpečie;poznanie
+# Učenie a životný štýl
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+učenie=získavanie vedomostí a zručností;denný režim=rozvrhnutie činností počas dňa;psychohygiena=starostlivosť o duševné zdravie;stres=napätie organizmu pri záťaži;aktívny oddych=odpočinok pohybom;závislosť=neovládateľná túžba po látke alebo činnosti;nelátková závislosť=závislosť od hier alebo internetu;prevencia=predchádzanie problémom;abstinencia=úplné zdržanie sa návykovej látky;droga=látka meniaca vedomie a vyvolávajúca návyk;anorexia=chorobné odmietanie jedla;bulímia=záchvaty prejedania a vracania;obezita=chorobná nadváha;vyvážená strava=pestrá strava v primeranom množstve;gamblerstvo=závislosť od hazardných hier;opakovanie učiva=spôsob, ako upevniť pamäť;motivácia=vnútorná alebo vonkajšia pohnútka k činnosti
+@s | Čo je {}? | Ako pôsobí na zdravie {}? | Čo NIE JE {}?
+prospešné pre zdravie:pravidelný šport;osem hodín spánku;pitie vody;pobyt v prírode;priateľské vzťahy
+škodlivé pre zdravie:fajčenie;alkohol;drogy;nedostatok spánku;celodenné sedenie pri počítači
+@s | Čo je pri učení {}? | Aké je pre učenie: {}? | -
+prospešné:prestávky medzi učením;vlastné poznámky;ticho a poriadok na stole;vysvetľovanie učiva nahlas
+rušivé:zapnutá televízia;správy na mobile;učenie po polnoci;hlad a smäd
+# Sociálne skupiny a vzťahy
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+sociálna skupina=ľudia spojení spoločným cieľom alebo vzťahmi;malá skupina=skupina, v ktorej sa všetci poznajú;veľká skupina=skupina, v ktorej sa ľudia osobne nepoznajú;formálna skupina=skupina s pevnými pravidlami, napríklad trieda;neformálna skupina=skupina vzniknutá zo sympatií;sociálna rola=správanie očakávané v určitej pozícii;sociálne postavenie=miesto človeka v spoločnosti;vodca=člen skupiny s najväčším vplyvom;dav=náhodné zhromaždenie množstva ľudí;partia=skupina rovesníkov;rovesník=človek v rovnakom veku;autorita=uznávaná vážnosť človeka;kooperácia=spolupráca;súperenie=snaha byť lepší ako druhý;predsudok=názor bez overenia skutočnosti;stereotyp=zjednodušená predstava o skupine ľudí;komunikácia=výmena informácií;manipulácia=skryté ovplyvňovanie druhých
+@s | Čo je príkladom: {}? | Aká skupina je {}? | -
+malá sociálna skupina:rodina;školská trieda;futbalový tím;partia kamarátov
+veľká sociálna skupina:národ;obyvatelia Bratislavy;veriaci katolíci;dôchodcovia
+# Spoločnosť, náboženstvo a konflikty
+@t náboženstvo a jeho znak | Čo patrí k náboženstvu {}? | Ku ktorému náboženstvu patrí {}?
+kresťanstvo=viera v Ježiša Krista a Biblia;islam=viera v Alaha a Korán;judaizmus=viera v Jahveho a Tóra;hinduizmus=viera v mnohých bohov a kolobeh životov;budhizmus=učenie o ceste k nirváne
+@s | Čo patrí k náboženstvu: {}? | Ku ktorému náboženstvu patrí {}? | Čo NEPATRÍ k náboženstvu: {}?
+kresťanstvo:krst;Veľká noc;kostol;Nový zákon
+islam:mešita;ramadán;púť do Mekky;imám
+judaizmus:synagóga;šabat;chanuka;rabín
+budhizmus:meditácia;dalajláma;pagoda
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+spoločnosť=súhrn ľudí a vzťahov medzi nimi;národ=ľudia spojení jazykom, kultúrou a dejinami;národnosť=príslušnosť k národu;etnikum=skupina so spoločným pôvodom a kultúrou;kultúra=súhrn duchovných a materiálnych hodnôt;vojna=ozbrojený boj medzi štátmi alebo skupinami;terorizmus=násilie na vyvolanie strachu;extrémizmus=presadzovanie krajných názorov aj násilím;rasizmus=presvedčenie o nadradenosti jednej rasy;xenofóbia=strach a nenávisť k cudzincom;antisemitizmus=nenávisť voči Židom;diskriminácia=znevýhodňovanie skupiny ľudí;migrácia=presun obyvateľov z miesta na miesto;utečenec=človek, ktorý opustil krajinu pre vojnu alebo prenasledovanie;azyl=ochrana poskytnutá cudzincovi;sekta=uzavretá náboženská skupina s nebezpečným vodcom;ateista=človek, ktorý neverí v boha;multikultúrna spoločnosť=spolužitie viacerých kultúr;genocída=vyvražďovanie národa alebo etnika;vandalizmus=úmyselné ničenie cudzích vecí;OSN=organizácia na udržanie mieru vo svete;Červený kríž=organizácia pomáhajúca raneným a núdznym;UNICEF=organizácia pomáhajúca deťom sveta
+@q
+Ktorá cirkev má na Slovensku najviac veriacich?|rímskokatolícka|evanjelická|pravoslávna|gréckokatolícka
+Čo je najlepšou obranou proti predsudkom?|spoznávanie iných ľudí|izolácia|posmech|klebety
+Čo urobíš, keď ti niekto ponúkne drogu?|odmietnem a odídem|vyskúšam raz|vezmem kamarátovi|kúpim ju
+Aký je vhodný čas spánku pre trinásťročného žiaka?|8 až 10 hodín|4 hodiny|5 hodín|14 hodín
+# Komunikácia, médiá a hodnoty
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+masmédiá=prostriedky šíriace správy veľkému množstvu ľudí;dezinformácia=úmyselne šírená nepravdivá informácia;hoax=falošná poplašná správa;reklama=platená správa, ktorá nás láka kúpiť tovar;kyberšikanovanie=ubližovanie cez internet a mobil;fake news=vymyslené správy tváriace sa ako skutočné;cenzúra=kontrola a zakazovanie obsahu médií;verejnoprávne médium=televízia a rozhlas slúžiace verejnosti;bulvár=noviny zamerané na senzácie;súkromie=právo na ochranu osobných vecí;aktívne počúvanie=sústredenie na to, čo druhý hovorí;monológ=prejav jedného človeka;dialóg=rozhovor dvoch ľudí;kritika=vecné hodnotenie správania alebo práce;kompliment=slová uznania a pochvaly;ospravedlnenie=priznanie chyby a prejav ľútosti;mediátor=človek, ktorý pomáha riešiť spor;aktivista=človek, ktorý sa verejne zasadzuje za zmenu;subkultúra=skupina s vlastným štýlom, hudbou a oblečením;generačný konflikt=spor mladších so staršími pre rozdielne názory
+@t osobnosť a jej odkaz | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Matka Tereza=pomocou chudobným v Kalkate;Mahátma Gándhí=nenásilným odporom;Martin Luther King=bojom proti rasizmu v USA;Nelson Mandela=odstránením apartheidu;Henri Dunant=založením Červeného kríža;Rosa Parksová=odmietnutím uvoľniť miesto v autobuse;Malala Júsufzajová=bojom za vzdelanie dievčat;Anna Franková=denníkom z čias holokaustu;Oskar Schindler=záchranou židovských robotníkov;Jozef Gabčík=účasťou na atentáte na Heydricha
+@s | Ktorý spôsob riešenia konfliktu je {}? | Aký je tento spôsob riešenia konfliktu: {}? | -
+vhodný:pokojný rozhovor;hľadanie kompromisu;požiadanie o pomoc učiteľa;ospravedlnenie
+nevhodný:bitka;urážky;ohováranie;vyhrážanie sa
+@s | Ktorá sociálna rola patrí {}? | Kde má človek rolu: {}? | -
+v rodine:syn;matka;vnuk
+v škole:žiak;učiteľka;riaditeľ
+v práci:vedúci;kolega;zamestnanec
+v športe:kapitán družstva;rozhodca;brankár
+@t signál tela a jeho význam | Čo zvyčajne vyjadruje {}? | -
+úsmev=radosť;zovreté päste=hnev;sklopený zrak=hanbu;pokrčenie plecami=nevedomosť;zívanie=únavu alebo nudu;otvorené oči a ústa=prekvapenie;prikývnutie=súhlas;krútenie hlavou=nesúhlas

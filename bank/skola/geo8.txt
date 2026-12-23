@@ -1,0 +1,66 @@
+# Poloha a povrch Slovenska
+@s | Ktoré pohorie patrí do {}? | Kam zaradíme: {}? | Ktoré pohorie NEPATRÍ do {}?
+pásma jadrových pohorí:Vysoké Tatry;Nízke Tatry;Malá Fatra;Veľká Fatra;Tríbeč
+sopečných pohorí:Štiavnické vrchy;Poľana;Vihorlat;Slanské vrchy;Kremnické vrchy
+Slovenského rudohoria a krasu:Slovenský kras;Muránska planina;Volovské vrchy;Slovenský raj
+flyšových pohorí:Kysucké Beskydy;Javorníky;Nízke Beskydy;Biele Karpaty;Čergov
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+nížiny Slovenska:Podunajská;Záhorská;Východoslovenská
+kotliny Slovenska:Liptovská;Popradská;Turčianska;Hornonitrianska;Košická;Zvolenská
+jaskyne Slovenska:Domica;Ochtinská aragonitová;Dobšinská ľadová;Belianska;Jasovská
+národné parky Slovenska:TANAP;NAPANT;Slovenský raj;Poloniny;Muránska planina;Slovenský kras
+@t vrch a pohorie, v ktorom je najvyšší | Ktorého pohoria je najvyšším vrchom {}? | Ktorý vrch je najvyšší v pohorí {}?
+Gerlachovský štít=Vysoké Tatry;Ďumbier=Nízke Tatry;Veľký Kriváň=Malá Fatra;Ostredok=Veľká Fatra;Stolica=Stolické vrchy;Sitno=Štiavnické vrchy;Záruby=Malé Karpaty;Inovec=Považský Inovec;Babia hora=Oravské Beskydy;Minčol=Čergov;Šimonka=Slanské vrchy;Vihorlat=Vihorlatské vrchy;Veľká Javorina=Biele Karpaty
+@q
+Aká je približná rozloha Slovenska?|49 000 km²|78 000 km²|93 000 km²|30 000 km²
+Koľko obyvateľov má Slovensko približne?|5,4 milióna|10 miliónov|3 milióny|8 miliónov
+Ktoré je najnižšie položené miesto Slovenska?|pri Klíne nad Bodrogom|Štúrovo|Bratislava|Komárno
+Ku ktorému pohoriu patrí väčšina slovenských hôr?|ku Karpatom|k Alpám|k Uralu|k Pyrenejam
+S ktorým štátom má Slovensko najdlhšiu hranicu?|s Maďarskom|s Poľskom|s Českom|s Ukrajinou
+S ktorým štátom má Slovensko najkratšiu hranicu?|s Ukrajinou|s Rakúskom|s Poľskom|s Českom
+Ktorý vrch sa považuje za jeden zo stredov Európy na Slovensku?|Krahule (oblasť Kremnice)|Gerlach|Devín|Sninský kameň
+# Vody, podnebie a príroda
+@s | Ktorá rieka je {}? | Ktorého toku je prítokom {}? | Ktorá rieka NIE JE {}?
+prítokom Dunaja:Váh;Hron;Morava;Ipeľ
+prítokom Váhu:Orava;Kysuca;Nitra;Turiec;Belá
+prítokom Bodrogu alebo jeho zdrojníc:Ondava;Laborec;Latorica;Topľa
+prítokom Hornádu:Torysa;Hnilec;Olšava
+@t vodná nádrž a rieka | Na ktorej rieke je vodná nádrž {}? | Ktorá vodná nádrž je na rieke {}?
+Oravská priehrada=Orava;Gabčíkovo=Dunaj;Liptovská Mara=Váh;Domaša=Ondava;Ružín=Hornád;Palcmanská Maša=Hnilec;Nová Bystrica=Bystrica;Starina=Cirocha;Zemplínska šírava=Laborec
+@t výškový stupeň a jeho typické rastliny | Ktoré rastliny sú typické pre {}? | Pre ktorý výškový stupeň je typické: {}?
+lužné lesy nížin=topoľ a vŕba;dubový stupeň=dub a hrab;bukový stupeň=buk a jedľa;smrekový stupeň=smrek;kosodrevinový stupeň=borovica horská;alpínsky stupeň=trávy, machy a horce
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+pleso=horské jazero po ľadovci;tajch=umelá banská nádrž pri Banskej Štiavnici;minerálny prameň=voda s rozpustenými látkami;termálna voda=teplá podzemná voda;inverzia=v doline je chladnejšie ako na horách;hlavné európske rozvodie=hranica medzi úmorím Čierneho a Baltského mora;černozem=najúrodnejšia pôda nížin;hnedozem=úrodná pôda pahorkatín;endemit=druh rastúci len na jednom území;biosférická rezervácia=územie chránené v programe UNESCO;flyš=striedanie pieskovcov a ílovcov;ponor=miesto, kde sa potok stráca do krasu
+@t kúpeľné mesto a jeho zameranie | Čo sa lieči v kúpeľoch {}? | -
+Piešťany=reuma a kĺby;Bardejovské Kúpele=trávenie a dýchanie;Sliač=srdce a cievy;Štrbské Pleso=choroby dýchacích ciest a alergie;Číž=pohybové ústrojenstvo jódovou vodou;Korytnica (kedysi)=tráviace ústrojenstvo;Smrdáky=kožné choroby
+# Kraje, mestá a okresy
+@s | Ktoré mesto leží v {}? | V ktorom kraji leží {}? | Ktoré mesto NELEŽÍ v {}?
+Bratislavskom kraji:Malacky;Pezinok;Senec;Modra;Stupava
+Trnavskom kraji:Piešťany;Dunajská Streda;Galanta;Skalica;Senica;Hlohovec
+Trenčianskom kraji:Prievidza;Považská Bystrica;Púchov;Ilava;Partizánske;Myjava
+Nitrianskom kraji:Nové Zámky;Komárno;Levice;Topoľčany;Šaľa;Zlaté Moravce
+Žilinskom kraji:Martin;Čadca;Ružomberok;Liptovský Mikuláš;Dolný Kubín;Námestovo
+Banskobystrickom kraji:Zvolen;Lučenec;Brezno;Rimavská Sobota;Banská Štiavnica;Detva
+Prešovskom kraji:Poprad;Bardejov;Humenné;Kežmarok;Snina;Levoča
+Košickom kraji:Michalovce;Spišská Nová Ves;Rožňava;Trebišov;Gelnica;Sobrance
+# Hospodárstvo a pamiatky
+@t mesto a jeho známy podnik alebo priemysel | Čím je v hospodárstve známe mesto {}? | V ktorom meste nájdeme: {}?
+Bratislava=závod Volkswagen a rafinéria Slovnaft;Žilina=závod automobilky Kia;Trnava=závod automobiliek Stellantis;Nitra=závod Jaguar Land Rover;Košice=oceliareň U. S. Steel;Žiar nad Hronom=hlinikáreň Slovalco;Ružomberok=papierne Mondi;Šaľa=chemický závod Duslo;Púchov=výroba pneumatík Matador Continental;Mochovce=atómová elektráreň pri Leviciach;Jaslovské Bohunice=atómová elektráreň pri Trnave;Martin=strojárstvo;Humenné=výroba chemických vlákien Chemlon;Partizánske=výroba obuvi;Lednické Rovne=sklárne;Nováky=chemické závody a uhlie;Rožňava=ťažba magnezitu a rúd v okolí;Prievidza=ťažba hnedého uhlia
+@s | Ktorá pamiatka alebo lokalita patrí {}? | Kam zaradíme: {}? | Čo NEPATRÍ {}?
+do zoznamu kultúrneho dedičstva UNESCO:Vlkolínec;Banská Štiavnica;Bardejov;Levoča a Spišský hrad;drevené kostoly Karpát
+do zoznamu prírodného dedičstva UNESCO:jaskyne Slovenského krasu;karpatské bukové pralesy;Dobšinská ľadová jaskyňa
+medzi strediská cestovného ruchu pri vode:Zemplínska šírava;Senecké jazerá;Domaša;Podhájska
+medzi lyžiarske strediská:Jasná;Donovaly;Štrbské Pleso;Vrátna
+@s | Čo sa pestuje najmä {}? | Kde sa najviac pestuje {}? | -
+na nížinách:pšenica;kukurica;cukrová repa;slnečnica
+v podhorí a na horách:zemiaky;ovos;ľan
+v Malých Karpatoch a Tokaji:vinič;hrozno na sladké vína
+@t región a jeho mesto | Ktoré mesto je centrom regiónu {}? | V ktorom regióne leží {}?
+Spiš=Levoča;Šariš=Prešov;Zemplín=Michalovce;Orava=Dolný Kubín;Liptov=Liptovský Mikuláš;Turiec=Martin;Gemer=Rimavská Sobota;Kysuce=Čadca;Záhorie=Malacky;Novohrad=Lučenec;Horehronie=Brezno;Ponitrie=Topoľčany
+@q
+Ktorá národnostná menšina je na Slovensku najpočetnejšia?|maďarská|česká|rusínska|ukrajinská
+Koľko okresov má Slovensko?|79|38|100|50
+Ktoré mesto na Slovensku má viac ako 400 000 obyvateľov?|Bratislava|Košice|Prešov|Nitra
+Ktoré letisko na Slovensku je najväčšie?|M. R. Štefánika v Bratislave|v Poprade|v Sliači|v Piešťanoch
+Ktorá diaľnica má spájať Bratislavu s Košicami?|D1|D2|D4|R7
+Kde sa na Slovensku prekladá tovar medzi širokým a normálnym rozchodom koľají?|v Čiernej nad Tisou|v Kútoch|v Štúrove|v Čadci

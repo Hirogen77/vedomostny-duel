@@ -1,0 +1,26 @@
+# Životné prostredie
+@v
+environment=životné prostredie;pollution=znečistenie;rubbish=odpadky;recycle=recyklovať;waste=odpad;protect=chrániť;endangered=ohrozený;extinct=vyhynutý;global warming=globálne otepľovanie;climate=podnebie;drought=sucho;energy=energia;coal=uhlie;gas=plyn;solar panel=solárny panel;wind turbine=veterná turbína;rainforest=dažďový prales;species=druh;destroy=ničiť;save=šetriť, zachrániť;air=vzduch;soil=pôda;litter bin=odpadkový kôš;reduce=znížiť;reuse=znovu použiť;hurricane=hurikán;ozone layer=ozónová vrstva
+# Veda a vesmír
+@v
+planet=planéta;Earth=Zem;universe=vesmír;spaceship=kozmická loď;astronaut=kozmonaut;telescope=ďalekohľad;gravity=gravitácia;research=výskum;experiment=pokus;laboratory=laboratórium;discovery=objav;invention=vynález;chemistry=chémia;physics=fyzika;electricity=elektrina;speed=rýchlosť;weight=hmotnosť;length=dĺžka;height=výška;temperature=teplota;measure=merať;iron=železo;gold=zlato;silver=striebro;copper=meď;steel=oceľ;wood=drevo;wool=vlna;cotton=bavlna;leather=koža (materiál);plastic=plast
+# Kultúra a umenie
+@v
+painting=maľba;sculpture=socha;exhibition=výstava;gallery=galéria;painter=maliar;novel=román;poem=báseň;poet=básnik;writer=spisovateľ;chapter=kapitola;character=postava;plot=dej;play=divadelná hra;stage=javisko;actor=herec;audience=publikum;director=režisér;composer=skladateľ;orchestra=orchester;band=kapela;song=pieseň;lyrics=text piesne;concert=koncert;performance=vystúpenie;famous=slávny;custom=zvyk;tradition=tradícia;carnival=karneval;fireworks=ohňostroj
+# Spoločnosť
+@v
+government=vláda;president=prezident;prime minister=predseda vlády;law=zákon;vote=voliť;election=voľby;freedom=sloboda;peace=mier;citizen=občan;society=spoločnosť;human rights=ľudské práva;poverty=chudoba;homeless=bez domova;charity=charita;volunteer=dobrovoľník;religion=náboženstvo;population=obyvateľstvo;immigrant=prisťahovalec;border=hranica;army=armáda;prison=väzenie;punishment=trest;guilty=vinný;judge=sudca;decision=rozhodnutie
+# Cestovanie a služby
+@v
+flight=let;delay=meškanie;departure=odchod, odlet;arrival=príchod, prílet;boarding card=palubný lístok;customs=colná kontrola;single ticket=jednosmerný lístok;return ticket=spiatočný lístok;fare=cestovné;receipt=potvrdenka;reservation=rezervácia;complain=sťažovať sa;souvenir=suvenír;currency=mena;exchange=vymeniť;tip=prepitné;bill=účet;discount=zľava;voyage=plavba;adventure=dobrodružstvo;view=výhľad;crowded=preplnený;lost=stratený;foreigner=cudzinec
+@q
+Doplňte: The house ___ built in 1900.|was|were|has|did
+Doplňte: English is ___ all over the world.|spoken|speak|spoke|speaking
+Doplňte: If it rains, we ___ at home.|will stay|stayed|would stay|stays
+Doplňte: If I ___ rich, I would travel a lot.|were|am|will be|be
+Doplňte: I’m interested ___ history.|in|on|at|of
+Doplňte: She is afraid ___ spiders.|of|from|in|at
+Doplňte: He is good ___ Maths.|at|in|on|for
+Doplňte: You like tea, ___ you?|don’t|do|aren’t|didn’t
+Doplňte: She isn’t Slovak, ___ she?|is|isn’t|does|was
+Ako sa odpovedá na „Thank you very much.“|You’re welcome.|Nice to meet you.|I’m fine.|Good luck.

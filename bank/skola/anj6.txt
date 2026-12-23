@@ -1,0 +1,28 @@
+# Zdravie a telo
+@v
+headache=bolesť hlavy;toothache=bolesť zubov;stomachache=bolesť brucha;cough=kašeľ;cold=prechladnutie;temperature=horúčka;sore throat=bolesť hrdla;medicine=liek;pill=tabletka;healthy=zdravý;ill=chorý;hurt=bolieť;broken leg=zlomená noha;blood=krv;heart=srdce;bone=kosť;skin=koža;brain=mozog;stomach=žalúdok;neck=krk;back=chrbát;chest=hruď;elbow=lakeť;thumb=palec na ruke;toe=prst na nohe;ambulance=sanitka;accident=nehoda
+# Cestovanie
+@v
+ticket=lístok;airport=letisko;passport=cestovný pas;luggage=batožina;suitcase=kufor;platform=nástupište;journey=cesta;holiday=dovolenka;hotel=hotel;tent=stan;sleeping bag=spací vak;campsite=kemp;map=mapa;guide=sprievodca;tourist=turista;castle=hrad;sightseeing=prehliadka pamiatok;arrive=pricestovať;leave=odísť;pack=baliť sa;stay=zostať, bývať;visit=navštíviť;abroad=v zahraničí;north=sever;south=juh;east=východ;west=západ
+# Príroda a počasie
+@v
+weather=počasie;sunny=slnečno;cloudy=oblačno;windy=veterno;foggy=hmlisto;rainy=daždivo;snowy=zasnežene;warm=teplo;freezing=mrazivo;lightning=blesk;thunder=hrom;desert=púšť;jungle=džungľa;waterfall=vodopád;valley=údolie;cave=jaskyňa;volcano=sopka;ocean=oceán;coast=pobrežie;stone=kameň;sand=piesok;ground=zem;plant=rastlina;seed=semeno;root=koreň;branch=konár
+# Udalosti a príbehy
+@v
+wedding=svadba;party=oslava;present=darček;guest=hosť;invitation=pozvánka;story=príbeh;prince=princ;princess=princezná;witch=bosorka;giant=obor;dragon=drak;sword=meč;treasure=poklad;ghost=duch;knight=rytier;thief=zlodej;ago=pred (časom);suddenly=zrazu;finally=nakoniec;once=raz;war=vojna;century=storočie;inventor=vynálezca;invent=vynájsť;discover=objaviť;born=narodený;die=zomrieť;hero=hrdina
+# Jedlo a varenie
+@v
+flour=múka;oil=olej;pepper=korenie;garlic=cesnak;mushroom=huba;cucumber=uhorka;cabbage=kapusta;peas=hrášok;beans=fazuľa;beef=hovädzie mäso;pork=bravčové mäso;ham=šunka;yoghurt=jogurt;biscuit=keks;pancake=palacinka;jam=džem;bottle=fľaša;bowl=miska;pan=panvica;pot=hrniec;recipe=recept;boil=variť vo vode;fry=smažiť;bake=piecť;cut=krájať;mix=miešať;delicious=lahodný;menu=jedálny lístok;waiter=čašník
+@q
+Doplňte: There aren’t ___ eggs in the fridge.|any|some|much|a
+Doplňte: How ___ milk do we need?|much|many|any|few
+Doplňte: How ___ apples do you want?|many|much|any|little
+Doplňte: I ___ at home yesterday.|was|were|am|been
+Doplňte: They ___ in London last week.|were|was|are|be
+Doplňte: ___ you see Tom yesterday?|Did|Do|Were|Have
+Doplňte: She ___ go to school last Friday.|didn’t|doesn’t|wasn’t|don’t
+Doplňte: You ___ wear a seat belt in the car. (musíš)|must|can|may|mustn’t
+Doplňte: You ___ smoke here. (nesmieš)|mustn’t|must|can|should
+Čo znamená „I am going to visit my aunt.“|Chystám sa navštíviť tetu.|Navštívil som tetu.|Navštevujem tetu často.|Teta ma navštívi.
+Doplňte: A lion is ___ than a cat.|bigger|big|biggest|more big
+Doplňte: This is the ___ book in the library.|most interesting|more interesting|interestingest|interesting

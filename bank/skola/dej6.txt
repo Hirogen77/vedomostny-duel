@@ -1,0 +1,40 @@
+# Pravek
+@s | Čo je typické pre obdobie: {}? | Do ktorého obdobia patrí {}? | Čo NIE JE typické pre obdobie: {}?
+staršia doba kamenná:lov mamutov;život v jaskyniach;pästný klin;jaskynné maľby;zber plodov
+mladšia doba kamenná:začiatok poľnohospodárstva;prvé stále osady;keramika;brúsené nástroje;tkanie látok
+doba bronzová:zliatina medi a cínu;bronzové meče a šperky;popolnicové polia
+doba železná:železný pluh;Kelti na našom území;hrnčiarsky kruh v dielňach
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+Homo sapiens=človek rozumný;Homo erectus=človek vzpriamený;neandertálec=vyhynutý človek, ktorého odliatok lebky našli v Gánovciach;venuša=malá soška ženy z praveku;rod=skupina pokrvných príbuzných;kmeň=spojenie viacerých rodov;šaman=pravekí ľudia ho považovali za spojenie s duchmi;menhir=vztýčený kameň;Stonehenge=praveká stavba z kameňov v Anglicku;oppidum=opevnené keltské mesto;Biatec=nápis na keltskej minci z Bratislavy;archeológia=veda skúmajúca hmotné pamiatky zo zeme;usadlý spôsob života=trvalé bývanie na jednom mieste;kočovníctvo=putovanie za potravou a pastvinami
+@t nálezisko a jeho význam | Čím je známe miesto {}? | Ktoré miesto je známe týmto: {}?
+Gánovce=odliatkom lebky neandertálca;Moravany nad Váhom=soškou venuše z mamutoviny;Altamira=jaskynnými maľbami bizónov v Španielsku;Lascaux=jaskynnými maľbami vo Francúzsku;Dolní Věstonice=venušou z pálenej hliny;Havránok=keltským hradiskom pri Liptovskej Mare
+# Najstaršie štáty
+@s | Čo patrí k starovekému štátu {}? | Ku ktorému starovekému štátu patrí {}? | Čo NEPATRÍ k štátu {}?
+Egypt:Níl;faraón;pyramídy;hieroglyfy;mumifikovanie
+Mezopotámia:Eufrat a Tigris;Chammurapiho zákonník;klinové písmo;zikkurat;Babylon
+Čína:Chuang-che;Veľký múr;hodváb;papier;terakotová armáda
+India:Indus;kasty;Budha;Harappa
+@t pojem a jeho vysvetlenie | Čo je alebo kto je {}? | Ktorý pojem znamená: {}?
+faraón=panovník starého Egypta;mumia=balzamované telo;sfinga=socha s telom leva a hlavou človeka;Ra=egyptský boh Slnka;Osiris=egyptský vládca ríše mŕtvych;Tutanchamón=mladý faraón, ktorého hrobku objavili v roku 1922;Cheops=faraón, ktorému patrí najväčšia pyramída;pisár=vzdelaný úradník ovládajúci písmo;zavlažovanie=privádzanie vody na polia kanálmi;otrok=človek, ktorý bol majetkom iného;judaizmus=náboženstvo Židov;Mojžiš=vyviedol Židov z Egypta;Feničania=moreplavci, ktorí vytvorili hláskové písmo;Chammurapi=babylonský kráľ, autor zákonníka
+# Staroveké Grécko
+@t boh a jeho oblasť | Kým je v gréckych bájach {}? | Kto je v gréckych bájach {}?
+Zeus=vládcom bohov a hromu;Poseidón=bohom mora;Hádes=vládcom podsvetia;Aténa=bohyňou múdrosti;Ares=bohom vojny;Afrodita=bohyňou lásky;Hermes=poslom bohov;Apolón=bohom slnka a umenia
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Homér=eposmi Ilias a Odysea;Perikles=rozkvetom Atén a demokracie;Alexander Veľký=dobytím Perzskej ríše;Hippokrates=základmi lekárstva;Sokrates=filozofiou a výrokom Viem, že nič neviem;Pytagoras=vetou o pravouhlom trojuholníku;Archimedes=zákonom o plávaní telies;Herodotos=ako otec dejepisu;Aristoteles=ako učiteľ Alexandra Veľkého;Leonidas=obranou Termopyl;Drakon=prísnymi zákonmi
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+polis=grécky mestský štát;demokracia=vláda ľudu;akropola=opevnená vyvýšená časť mesta s chrámami;agora=námestie a trhovisko;olympijské hry=preteky na počesť Dia;Sparta=štát známy prísnou vojenskou výchovou;Parthenón=chrám bohyne Atény;amfiteáter=polkruhové divadlo na svahu;kolonizácia=zakladanie osád za morom;Trója=mesto dobyté pomocou dreveného koňa;tyran=vládca, ktorý sa násilím zmocnil moci
+# Staroveký Rím
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Július Caesar=dobytím Galie a vládou ako diktátor;Octavianus Augustus=ako prvý rímsky cisár;Hannibal=prechodom cez Alpy so slonmi;Spartakus=povstaním otrokov;Nero=prenasledovaním kresťanov;Konštantín Veľký=povolením kresťanstva;Marcus Aurelius=ako cisár a filozof bojujúci pri Hrone;Kleopatra=ako posledná kráľovná Egypta;Romulus=podľa povesti založením Ríma
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+senát=poradný zbor v Ríme;konzul=jeden z dvoch najvyšších úradníkov republiky;légia=základná jednotka rímskeho vojska;gladiátor=zápasník v aréne;Limes Romanus=opevnená hranica na Dunaji a Rýne;Koloseum=najväčší rímsky amfiteáter;akvadukt=vodovod na oblúkoch;patricij=príslušník urodzených Rimanov;plebejec=obyčajný slobodný Riman;Gerulata=rímsky tábor v dnešných Rusovciach;Laugaricio=nápis na trenčianskej skale;fórum=hlavné námestie rímskeho mesta;Pantheon=chrám všetkých bohov;latinčina=jazyk Rimanov;barbar=označenie pre cudzincov za hranicami ríše;katakomby=podzemné chodby, kde sa schádzali kresťania
+# Stredovek
+@s | Kto patrí medzi {}? | Medzi koho v stredoveku patrí {}? | Kto NEPATRÍ medzi {}?
+duchovenstvo:kňaz;mních;biskup;opát
+šľachtu:gróf;rytier;barón;vojvoda
+poddaných:roľník;pastier;sluha na panstve
+mešťanov:obchodník;remeselník;richtár mesta
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+léno=pôda požičaná za vernosť a službu;feudál=majiteľ pôdy a poddaných;vazal=šľachtic, ktorý prijal pôdu od vyššieho pána;desiatok=daň cirkvi z úrody;robota=povinná práca poddaných pre pána;turnaj=súťaž rytierov;križiacka výprava=vojna za oslobodenie Jeruzalema;kláštor=sídlo mníchov;románsky sloh=staviteľský štýl s hrubými múrmi a polkruhovými oblúkmi;gotika=staviteľský štýl s lomenými oblúkmi a vysokými oknami;univerzita=vysoká škola, prvá vznikla v Bologni;mor=choroba, ktorá v 14. storočí zabila tretinu Európy;inkvizícia=cirkevný súd nad kacírmi;Vikingovia=severskí moreplavci a bojovníci;islam=náboženstvo, ktoré založil Mohamed;Mekka=posvätné mesto moslimov;Byzancia=východorímska ríša s hlavným mestom Konštantínopol;cech=združenie remeselníkov
+@y | V ktorom roku {}? | -
+sa konali prvé známe olympijské hry=-776;bol podľa povesti založený Rím=-753;sa odohrala bitka pri Maratóne=-490;zvíťazili Gréci pri Salamíne=-480;zomrel Alexander Veľký=-323;bol zavraždený Július Caesar=-44;vypuklo Spartakovo povstanie=-73;zničila sopka Vezuv Pompeje=79;povolil Konštantín kresťanstvo (Milánsky edikt)=313;rozdelila sa Rímska ríša na dve časti=395;zanikla Západorímska ríša=476;odišiel Mohamed z Mekky do Mediny=622;korunovali Karola Veľkého za cisára=800;rozdelila sa cirkev na západnú a východnú=1054;začala sa prvá križiacka výprava=1096;zasiahla Európu veľká morová epidémia=1348;začala sa storočná vojna=1337;dobyli Turci Konštantínopol=1453

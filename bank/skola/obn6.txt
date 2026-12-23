@@ -1,0 +1,62 @@
+# Moja rodina
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+rodina=skupina ľudí spojených príbuzenstvom, manželstvom alebo osvojením;úplná rodina=rodina s oboma rodičmi;neúplná rodina=rodina len s jedným z rodičov;viacgeneračná rodina=spoločné bývanie detí, rodičov a starých rodičov;náhradná rodina=rodina, ktorá sa stará o dieťa namiesto rodičov;adopcia=osvojenie cudzieho dieťaťa;pestúnska starostlivosť=dočasná starostlivosť o cudzie dieťa v rodine;manželstvo=zväzok muža a ženy uzavretý pred úradom alebo v kostole;rozvod=úradné zrušenie manželstva;súrodenci=deti tých istých rodičov;domáce práce=povinnosti spojené so starostlivosťou o dom;rodinný rozpočet=prehľad príjmov a výdavkov domácnosti;výživné=peniaze, ktoré platí rodič na dieťa po rozvode;domáce násilie=ubližovanie členovi rodiny;krízové centrum=miesto pomoci obetiam násilia;detský domov=zariadenie pre deti bez starostlivosti rodičov;úcta=prejav vážnosti voči druhému;tradícia=zvyk odovzdávaný z generácie na generáciu
+@t príbuzný a vysvetlenie | Kto je {}? | Ako sa volá {}?
+svokra=matka manžela alebo manželky;švagor=manžel sestry alebo brat manželky;synovec=syn brata alebo sestry;neter=dcéra brata alebo sestry;prastará mama=mama starej mamy alebo starého otca;zať=manžel dcéry;nevesta=manželka syna;bratranec=syn tety alebo strýka;krstná mama=žena, ktorá sa pri krste stala sprievodkyňou dieťaťa
+@s | Ktorá činnosť patrí k funkcii rodiny: {}? | Ku ktorej funkcii rodiny patrí {}? | -
+ekonomická:zarábanie peňazí;nákup potravín;platenie účtov
+výchovná:vedenie k slušnosti;pomoc s úlohami;určovanie pravidiel
+citová:objatie a útecha;spoločné rozhovory;prejav lásky
+biologická:narodenie detí;pokračovanie rodu
+@s | Čo je {} dieťaťa? | Čo z hľadiska dieťaťa predstavuje {}? | -
+právo:vzdelanie zadarmo;ochrana pred násilím;hra a odpočinok;zdravotná starostlivosť;vyjadriť svoj názor
+povinnosť:chodiť do školy;rešpektovať rodičov;pomáhať primerane doma;neničiť cudzie veci
+# Slušnosť a vzťahy
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+priateľstvo=blízky vzťah založený na dôvere;spolužiak=ten, s kým chodíme do triedy;konflikt=stret názorov alebo záujmov;kompromis=riešenie, v ktorom obaja trochu ustúpia;empatia=schopnosť vcítiť sa do druhého;tolerancia=rešpektovanie odlišnosti;šikanovanie=opakované úmyselné ubližovanie slabšiemu;ohováranie=rozprávanie zlých vecí za chrbtom;asertivita=schopnosť povedať svoj názor bez útoku;agresor=ten, kto ubližuje;obeť=ten, komu ubližujú;svedok=ten, kto videl, čo sa stalo;etiketa=pravidlá spoločenského správania;norma=pravidlo, ktoré určuje, ako sa správať;sankcia=trest za porušenie pravidla;sused=človek bývajúci vedľa nás;hodnota=to, čo považujeme za dôležité;zodpovednosť=ochota niesť následky svojho konania;charita=pomoc núdznym;dobrovoľník=človek pomáhajúci bez odmeny
+@s | Ktoré správanie je {}? | Aké je správanie: {}? | Ktoré správanie NIE JE {}?
+slušné:pustiť si sadnúť staršieho človeka;pozdraviť pri príchode;poďakovať za pomoc;počúvať, keď niekto hovorí
+neslušné:skákať do reči;posmievať sa;strkať sa v rade;kričať na susedov
+@q
+Kto pozdraví prvý?|mladší staršieho|starší mladšieho|vyšší nižšieho|nikto
+Kto prvý podáva ruku?|starší mladšiemu|mladší staršiemu|dieťa učiteľovi|návšteva hostiteľovi vždy
+Na aké číslo môže dieťa zavolať Linku detskej istoty?|116 111|150|18 300|12 345
+Čo urobíš, keď vidíš šikanovanie?|oznámim to učiteľovi alebo rodičovi|natočím to a zdieľam|pridám sa|odídem a mlčím
+Čo robíme pri konflikte ako prvé?|upokojíme sa a vypočujeme druhého|kričíme hlasnejšie|udrieme|urazíme sa navždy
+# Moja trieda a škola
+@t osoba alebo orgán v škole a jeho úloha | Čo robí {}? | Kto v škole {}?
+riaditeľ školy=vedie celú školu;triedny učiteľ=stará sa o jednu triedu;predseda triedy=zastupuje žiakov triedy;pokladník triedy=stará sa o triedne peniaze;týždenník=utiera tabuľu a hlási chýbajúcich;školský psychológ=pomáha s osobnými problémami žiakov;výchovný poradca=radí pri výbere povolania;žiacky parlament=predkladá návrhy žiakov vedeniu;rada školy=volí kandidáta na riaditeľa;zástupca riaditeľa=pripravuje rozvrh a zastupovanie;školník=udržiava budovu;školský klub=stará sa o deti po vyučovaní
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+školský poriadok=pravidlá správania v škole;triedna samospráva=žiaci zvolení na riadenie života triedy;žiacka knižka=záznam známok a oznamov;prázdniny=voľno počas školského roka;vyučovacia hodina=45 minút učenia;vysvedčenie=úradný doklad o prospechu;pochvala=ocenenie za dobré správanie;pokarhanie=výchovné opatrenie za porušenie poriadku;voľby=výber zástupcov hlasovaním;kandidát=človek uchádzajúci sa o funkciu;väčšina=viac ako polovica hlasov;tajné hlasovanie=nikto nevidí, ako sme sa rozhodli
+# Moja obec a vlasť
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+občan=príslušník štátu s právami a povinnosťami;občiansky preukaz=doklad totožnosti;cestovný pas=doklad na cesty mimo Európskej únie;starosta=volený predstaviteľ obce;primátor=volený predstaviteľ mesta;obecné zastupiteľstvo=zbor poslancov obce;obecný úrad=miesto vybavovania vecí obce;samospráva=právo obce rozhodovať o svojich veciach;štátna vlajka=biely, modrý a červený pruh so znakom;štátny znak=dvojkríž na troch vrchoch;štátna hymna=pieseň Nad Tatrou sa blýska;štátna pečať=okrúhly symbol na najdôležitejších listinách;prezident=hlava štátu;Európska únia=spoločenstvo európskych štátov;región=územie so spoločnými znakmi;vlastenectvo=láska k vlasti;národnostná menšina=skupina občanov inej národnosti;kraj=územná časť štátu, na Slovensku je ich osem
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+štátne symboly Slovenska:vlajka;znak;hymna;pečať
+štátne sviatky Slovenska:1. január;5. júl;29. august;1. september
+členské štáty Európskej únie:Česko;Rakúsko;Poľsko;Nemecko
+štáty mimo Európskej únie:Švajčiarsko;Nórsko;Ukrajina;Srbsko
+úlohy obce:oprava miestnych ciest;verejné osvetlenie;odvoz odpadu;údržba parkov
+@q
+Od koľkých rokov má občan občiansky preukaz povinne?|od 15 rokov|od 10 rokov|od 18 rokov|od 21 rokov
+Koľko hviezd je na vlajke Európskej únie?|12|27|15|10
+Kedy vstúpilo Slovensko do Európskej únie?|2004|1993|2009|1998
+Akú melódiu má hymna Európskej únie?|Óda na radosť|Nad Tatrou sa blýska|Pre Elišku|Marseillaisa
+Kedy je Deň Európy?|9. mája|1. januára|17. novembra|28. októbra
+# Európa a svet okolo nás
+@t štát Európskej únie a jeho hlavné mesto | Ktoré je hlavné mesto štátu Európskej únie: {}? | Ktorý štát Európskej únie má hlavné mesto {}?
+Česko=Praha;Rakúsko=Viedeň;Maďarsko=Budapešť;Poľsko=Varšava;Nemecko=Berlín;Francúzsko=Paríž;Taliansko=Rím;Španielsko=Madrid;Belgicko=Brusel;Holandsko=Amsterdam;Grécko=Atény;Portugalsko=Lisabon;Írsko=Dublin;Dánsko=Kodaň;Švédsko=Štokholm;Fínsko=Helsinki;Chorvátsko=Záhreb;Slovinsko=Ľubľana
+@t osobnosť spätá so Slovenskom a jej význam | Čím je známy {}? | Kto je známy týmto: {}?
+Milan Rastislav Štefánik=ako generál, astronóm a spoluzakladateľ štátu;Ľudovít Štúr=uzákonením spisovnej slovenčiny;Michal Kováč=ako prvý prezident Slovenskej republiky;Zuzana Čaputová=ako prvá prezidentka SR;Alexander Dubček=ako symbol Pražskej jari;Petra Vlhová=zlatom z olympijského slalomu;Peter Sagan=tromi titulmi majstra sveta v cyklistike;Ivan Bella=ako prvý slovenský kozmonaut;Pavol Országh Hviezdoslav=ako básnik z Oravy;Karol Duchoň=ako spevák
+@s | Ktorý dokument alebo miesto súvisí s {}? | S čím súvisí {}? | -
+totožnosťou občana:občiansky preukaz;rodný list;pas
+zdravím:karta poistenca;očkovací preukaz;lekársky predpis
+vzdelaním:vysvedčenie;žiacka knižka;diplom
+dopravou:vodičský preukaz;technický preukaz;cestovný lístok
+@s | Čo vybavíme na mieste: {}? | Kam pôjdeme, keď potrebujeme {}? | -
+obecný úrad:prihlásiť trvalý pobyt;zaplatiť daň za psa
+matrika:vybaviť rodný list;uzavrieť manželstvo;zapísať narodenie dieťaťa
+polícia:nahlásiť krádež;vybaviť občiansky preukaz
+úrad práce:nájsť si zamestnanie;požiadať o dávku v nezamestnanosti
+@t deň a jeho význam | Čo si pripomíname, keď je {}? | Kedy si pripomíname {}?
+1. január=vznik Slovenskej republiky;1. máj=vstup do Európskej únie a sviatok práce;8. máj=víťazstvo nad fašizmom;5. júl=príchod Cyrila a Metoda;29. august=Slovenské národné povstanie;1. september=prijatie ústavy;17. november=boj za slobodu a demokraciu

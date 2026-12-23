@@ -1,0 +1,38 @@
+# Pozdravy, farby, škola
+@v
+hello=ahoj;goodbye=dovidenia;please=prosím;thank you=ďakujem;yes=áno;no=nie;good morning=dobré ráno;good night=dobrú noc;name=meno;friend=priateľ
+@v
+red=červený;blue=modrý;green=zelený;yellow=žltý;black=čierny;white=biely;brown=hnedý;pink=ružový;orange=oranžový;grey=sivý;purple=fialový
+@v
+book=kniha;pen=pero;pencil=ceruzka;ruler=pravítko;rubber=guma;school bag=školská taška;desk=lavica;chair=stolička;teacher=učiteľ;classroom=trieda;board=tabuľa;notebook=zošit;scissors=nožnice;pencil case=peračník;window=okno;door=dvere
+# Rodina a telo
+@v
+mother=matka;father=otec;sister=sestra;brother=brat;grandmother=stará mama;grandfather=starý otec;baby=bábätko;boy=chlapec;girl=dievča;family=rodina;uncle=strýko;aunt=teta
+@v
+head=hlava;hair=vlasy;eye=oko;ear=ucho;nose=nos;mouth=ústa;tooth=zub;arm=ruka (rameno);hand=ruka (dlaň);finger=prst;leg=noha;foot=chodidlo;face=tvár;body=telo;knee=koleno;shoulder=plece
+# Zvieratá a hračky
+@v
+dog=pes;cat=mačka;fish=ryba;bird=vták;rabbit=králik;horse=kôň;cow=krava;pig=prasa;sheep=ovca;duck=kačka;hen=sliepka;mouse=myš;hamster=škrečok;tortoise=korytnačka;lion=lev;tiger=tiger;elephant=slon;monkey=opica;bear=medveď;snake=had;frog=žaba;spider=pavúk;giraffe=žirafa;crocodile=krokodíl
+@v
+ball=lopta;doll=bábika;car=auto;train=vlak;kite=šarkan;teddy bear=plyšový medvedík;bike=bicykel;computer=počítač;robot=robot;puzzle=skladačka;plane=lietadlo;game=hra
+# Jedlo a oblečenie
+@v
+apple=jablko;banana=banán;pear=hruška;lemon=citrón;bread=chlieb;butter=maslo;cheese=syr;milk=mlieko;water=voda;juice=džús;tea=čaj;egg=vajce;meat=mäso;soup=polievka;cake=koláč;ice cream=zmrzlina;chocolate=čokoláda;potato=zemiak;tomato=paradajka;carrot=mrkva
+@v
+T-shirt=tričko;trousers=nohavice;skirt=sukňa;dress=šaty;shoes=topánky;socks=ponožky;hat=klobúk;cap=šiltovka;jacket=bunda;sweater=sveter;gloves=rukavice;scarf=šál
+# Dom, počasie, činnosti
+@v
+house=dom;room=izba;kitchen=kuchyňa;bathroom=kúpeľňa;bedroom=spálňa;garden=záhrada;bed=posteľ;table=stôl;lamp=lampa;clock=hodiny;sun=slnko;rain=dážď;snow=sneh;wind=vietor;tree=strom;flower=kvet
+@v
+run=bežať;jump=skákať;swim=plávať;sing=spievať;dance=tancovať;read=čítať;write=písať;draw=kresliť;eat=jesť;drink=piť;sleep=spať;play=hrať sa;sit=sedieť;stand=stáť;open=otvoriť;close=zatvoriť;listen=počúvať;look=pozerať sa
+@q
+Ako sa opýtaš na meno?|What’s your name?|How are you?|How old are you?|Where are you?
+Čo odpovieš na otázku „How are you?“|I’m fine, thank you.|I’m nine.|My name is Eva.|It’s a dog.
+Ako sa opýtaš na vek?|How old are you?|What’s this?|How are you?|What colour is it?
+Ako po anglicky povieš „Volám sa Peter.“|My name is Peter.|I like Peter.|This Peter.|I have Peter.
+Čo znamená „I like apples.“|Mám rád jablká.|Mám jablko.|Vidím jablká.|Jem jablko.
+Čo znamená „Sit down, please.“|Sadnite si, prosím.|Vstaňte, prosím.|Otvorte knihy.|Poďte sem.
+Čo znamená „Stand up!“|Vstaň!|Sadni si!|Počúvaj!|Zatvor dvere!
+# Sviatky a obľúbené veci
+@v
+Santa Claus=Mikuláš;Christmas tree=vianočný stromček;present=darček;egg hunt=hľadanie vajíčok;chick=kuriatko;pumpkin=tekvica;balloon=balón;candle=sviečka;sweets=cukríky;party=oslava;kiss=bozk;song=pieseň;story=príbeh;colour=farba;number=číslo;circle=kruh;square=štvorec;triangle=trojuholník;big=veľký;small=malý;happy=šťastný;sad=smutný

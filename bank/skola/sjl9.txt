@@ -1,0 +1,55 @@
+# Jazykové štýly a slohové útvary
+@t jazykový štýl a jeho použitie | Kde sa používa {} štýl? | Ktorý jazykový štýl sa používa {}?
+náučný=v učebniciach a vedeckých článkoch;publicistický=v novinách a televíznom spravodajstve;administratívny=v úradných listoch a tlačivách;rečnícky=v slávnostných prejavoch pred poslucháčmi;hovorový=v bežnom súkromnom rozhovore;umelecký=v poviedkach, románoch a básňach
+@t slohový postup a jeho opis | Čo robí {} postup? | Ktorý slohový postup {}?
+rozprávací=zachytáva sled udalostí;opisný=vymenúva znaky a vlastnosti predmetu;informačný=stručne oznamuje fakty;výkladový=vysvetľuje príčiny a súvislosti
+@s | Ktorý útvar patrí k {} postupu? | Ku ktorému slohovému postupu patrí {}? | Ktorý útvar NEPATRÍ k {} postupu?
+rozprávaciemu:poviedka;bežné rozprávanie zážitku;rozprávka
+opisnému:charakteristika osoby;odborný opis;opis pracovného postupu
+informačnému:oznámenie;pozvánka;žiadosť;prihláška;telegrafická správa
+výkladovému:výklad;úvaha;slávnostný prejav
+@t slohový útvar a jeho účel | - | Ktorý slohový útvar slúži na to, aby {}?
+žiadosť=sme od úradu niečo úradne požadovali;životopis=sme zamestnávateľovi predstavili vzdelanie a prax;pozvánka=sme niekoho zavolali na podujatie;úvaha=sme vyjadrili vlastný názor a zamyslenie;charakteristika=sme vystihli vlastnosti človeka;reportáž=sme priblížili atmosféru udalosti z miesta diania;výťah=sme stručne zachytili hlavné body textu;recenzia=sme zhodnotili knihu alebo film;prihláška=sme sa zapísali na súťaž alebo krúžok
+# Roviny jazyka a jazykoveda
+@t jazykovedná disciplína a predmet jej skúmania | Čo skúma {}? | Ktorá časť jazykovedy skúma {}?
+fonetika=zvukovú stránku jazyka;lexikológia=slovnú zásobu;morfológia=slovné druhy a tvary slov;syntax=stavbu viet a súvetí;štylistika=výber jazykových prostriedkov v prejavoch;ortografia=pravopis
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+útvary národného jazyka:spisovný jazyk;nárečie;slang
+interpunkčné znamienka:bodka;čiarka;pomlčka;dvojbodka;výkričník
+diakritické znamienka:mäkčeň;dĺžeň;vokáň;dve bodky
+zvukové prostriedky reči:dôraz;melódia;prestávka;tempo;prízvuk
+@q
+Kto uzákonil v roku 1843 spisovnú slovenčinu na základe stredoslovenského nárečia?|Ľudovít Štúr|Anton Bernolák|Ján Kollár|Martin Kukučín
+Kto prvý uzákonil spisovnú slovenčinu v roku 1787?|Anton Bernolák|Ľudovít Štúr|Ján Hollý|Samo Chalupka
+Ktorý krátky vodorovný znak píšeme v slove slovensko-český?|spojovník|pomlčku|čiarku|bodkočiarku
+Ktorá veta obsahuje správny zápor?|Nikto nič nepovedal.|Nikto nič povedal.|Niekto nič nepovie nikdy áno.|Nikto povedal nič áno.
+Ako sa volá vsunutá veta alebo výraz, ktorý nie je vetným členom?|vsuvka|prístavok|oslovenie|podmet
+V ktorej vete je oslovenie?|Peter, podaj mi knihu.|Peter podáva knihu.|Peter, môj brat, číta.|Vidím Petra.
+V ktorej vete je prístavok?|Bratislava, hlavné mesto Slovenska, leží na Dunaji.|Peter, poď sem!|Prišiel, uvidel, zvíťazil.|Neviem, kde si.
+Ktoré podstatné meno je nesklonné?|kakao|okno|mesto|kolo
+Ktoré podstatné meno je nesklonné?|kupé|pole|srdce|vajce
+Podľa akého vzoru sa skloňuje v množnom čísle slovo „pes“ v tvare psy?|dub|chlap|hrdina|stroj
+Aký je akuzatív jednotného čísla slova „pani“ v spojení „vidím“?|paniu|pani|paňou|panej
+Ktorý tvar je správny?|s pani učiteľkou|s paňou učiteľkou|s paniou učiteľkou|s panej učiteľkou
+Koľko viet má súvetie „Keď zazvonilo, deti vybehli a kričali.“?|tri|dve|jednu|štyri
+# Súvetia
+@s | Ktoré súvetie je {}? | Aké je súvetie „{}“? | Ktoré súvetie NIE JE {}?
+priraďovacie zlučovacie:Svieti slnko a spievajú vtáky.;Zazvonil a vošiel.;Mama umýva riad a Eva ho utiera.
+priraďovacie odporovacie:Chcel prísť, ale ochorel.;Je malý, no silný.;Učil sa, predsa však neuspel.
+priraďovacie vylučovacie:Buď pôjdeme pešo, alebo zostaneme doma.;Príde dnes alebo zajtra zavolá.
+podraďovacie:Neviem, kedy sa vráti.;Dom, v ktorom bývam, je starý.;Povedal, že príde.;Ostal doma, lebo pršalo.
+@t druh vedľajšej vety a príklad | V ktorom súvetí je {}? | -
+vedľajšia veta predmetová=Povedal, že príde neskôr.;vedľajšia veta prívlastková=Kniha, ktorú čítam, je pútavá.;vedľajšia veta podmetová=Kto hľadá, nájde.;vedľajšia veta časová=Keď svitlo, vydali sme sa na cestu.;vedľajšia veta miestna=Šli sme, kam nás viedol chodník.;vedľajšia veta príčinná=Ostali sme doma, lebo pršalo.;vedľajšia veta podmienková=Ak budeš cvičiť, zlepšíš sa.;vedľajšia veta účelová=Prišiel, aby nám pomohol.
+# Frazeológia a slovná zásoba
+@t frazeologizmus a jeho význam | Čo znamená frazeologizmus „{}“? | Ktorý frazeologizmus znamená „{}“?
+Achillova päta=slabé, zraniteľné miesto;Pyrrhovo víťazstvo=víťazstvo s priveľkými stratami;danajský dar=dar, ktorý prináša skazu;sizyfovská práca=márna a nekonečná námaha;Ariadnina niť=pomoc pri hľadaní východiska;Damoklov meč=stále hroziace nebezpečenstvo;trójsky kôň=skrytá lesť;Augiášov chliev=veľký neporiadok;Pandorina skrinka=zdroj všetkých nešťastí;judášsky bozk=falošný prejav priateľstva;šalamúnske riešenie=múdre rozhodnutie;kainovo znamenie=znak viny;prekročiť Rubikon=urobiť nezvratné rozhodnutie;labutia pieseň=posledné dielo umelca;krokodílie slzy=predstieraný žiaľ;medvedia služba=pomoc, ktorá uškodila;čierna ovca=človek vymykajúci sa zo skupiny v zlom;biela vrana=výnimočný človek;zakopať vojnovú sekeru=uzmieriť sa;kocky sú hodené=rozhodnutie padlo;mlátiť prázdnu slamu=hovoriť bez obsahu;kúpiť mačku vo vreci=kúpiť niečo bez prezretia;byť na koni=mať vyhraté;sedieť na dvoch stoličkách=pridŕžať sa dvoch strán naraz;písať na vodu=robiť niečo bez trvalého výsledku
+@t cudzie slovo a jeho význam | Čo znamená slovo „{}“? | Ktoré slovo znamená „{}“?
+altruista=človek nezištne pomáhajúci iným;ambícia=ctižiadosť;analógia=obdoba;apatia=ľahostajnosť;arogantný=namyslený, povýšenecký;asimilácia=prispôsobenie, splynutie;autentický=pravý, hodnoverný;chronologický=usporiadaný podľa času;diskriminácia=znevýhodňovanie niekoho;empatia=vcítenie sa do iného;etický=mravný;fanatik=slepo zaujatý človek;fiktívny=vymyslený;hypotéza=vedecká domnienka;ignorovať=nevšímať si;improvizácia=konanie bez prípravy;integrita=celistvosť;intuícia=vnuknutie, tušenie;investícia=vloženie prostriedkov s cieľom zisku;ironický=posmešný;kompetentný=oprávnený, odborne spôsobilý;kompromis=dohoda na základe ústupkov;konfrontácia=porovnanie, stret;konsenzus=všeobecná zhoda;konštruktívny=užitočný, budujúci;korupcia=podplácanie;manipulácia=ovplyvňovanie niekoho v svoj prospech;mentalita=spôsob myslenia;monotónny=jednotvárny;nostalgia=clivota za minulým;paradox=zdanlivý protiklad;parafráza=vyjadrenie toho istého inými slovami;plagiát=dielo odpísané od iného autora;prestíž=vážnosť, dobré meno;prognóza=predpoveď;provokácia=úmyselné vyvolávanie konfliktu;racionálny=rozumový;relevantný=závažný, dôležitý pre vec;represia=násilné potláčanie;skepsa=pochybovanie;spontánny=samovoľný;stereotyp=zaužívaný vzorec;symbol=znak zastupujúci pojem;tendencia=smerovanie;univerzálny=všeobecne použiteľný;verdikt=rozhodnutie súdu;virtuálny=zdanlivý, vytvorený počítačom
+# Literatúra
+@t literárny pojem a jeho opis | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+dráma=literárny druh určený na predvádzanie na javisku;tragédia=divadelná hra s nešťastným koncom;komédia=veselá divadelná hra so šťastným koncom;činohra=vážna divadelná hra s hovoreným slovom;aforizmus=stručná, vtipne vyjadrená myšlienka;monológ=súvislý prejav jednej postavy;replika=jedna prehovorená časť dialógu na scéne;dejstvo=väčšia časť divadelnej hry;scénická poznámka=pokyn autora pre hercov a režiséra;reflexívna lyrika=básne s úvahami o živote;spoločenská lyrika=básne reagujúce na spoločenské udalosti;ľúbostná lyrika=básne o láske;prírodná lyrika=básne o krajine a prírode;básnická otázka=otázka, na ktorú autor nečaká odpoveď;satira=výsmech spoločenských chýb
+@t dielo a jeho autor | Kto napísal dielo {}? | -
+Rómeo a Júlia=William Shakespeare;Hamlet=William Shakespeare;Lakomec=Molière;Ženský zákon=Jozef Gregor Tajovský;Dobrodružstvo pri obžinkoch=Ján Palárik;Inkognito=Ján Palárik;Krvavé sonety=Pavol Országh Hviezdoslav;Hájnikova žena=Pavol Országh Hviezdoslav;Ťapákovci=Božena Slančíková-Timrava;Živý bič=Milo Urban;Jozef Mak=Jozef Cíger Hronský;Drak sa vracia=Dobroslav Chrobák;Tri gaštanové kone=Margita Figuli;Nox et solitudo=Ivan Krasko;Verše=Ivan Krasko;Starec a more=Ernest Hemingway;Kto chytá v žite=Jerome David Salinger;Na západe nič nového=Erich Maria Remarque;Modlitbičky=Milan Rúfus;Revízor=Nikolaj Vasilievič Gogoľ
+# Odborné a cudzie slová
+@t cudzie slovo a jeho význam | Čo znamená slovo „{}“? | Ktoré slovo znamená „{}“?
+abdikovať=vzdať sa funkcie;absurdný=nezmyselný;akceptovať=prijať;aktualizovať=prispôsobiť súčasnosti;amatér=nadšenec, neprofesionál;apelovať=naliehavo vyzývať;aspekt=hľadisko;benefícia=dobročinné podujatie;biografia=životopis;citácia=doslovné uvedenie cudzieho textu;deficit=nedostatok, schodok;deportácia=násilné vysťahovanie;dilema=ťažká voľba medzi dvoma možnosťami;elita=vybraná, najlepšia vrstva;epilóg=záver diela;prológ=úvod diela;etapa=časové obdobie, úsek;eufória=pocit nadmernej radosti;evolúcia=postupný vývoj;exil=vyhnanstvo;facilitovať=uľahčovať priebeh;generácia=pokolenie;hierarchia=usporiadanie podľa nadriadenosti;idol=zbožňovaný vzor;implicitný=nevyslovený, skrytý;incident=nepríjemná príhoda;inovácia=zavedenie novoty;komparovať=porovnávať;kvalifikácia=odborná spôsobilosť;legenda mapy=vysvetlivky značiek;metropola=hlavné mesto;negovať=popierať;permanentný=stály, trvalý;precízny=veľmi presný;rezignovať=vzdať sa ďalšieho úsilia;rivalita=súperenie;verbálny=slovný

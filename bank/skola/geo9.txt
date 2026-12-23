@@ -1,0 +1,34 @@
+# Príroda Ameriky
+@s | Čo v Amerike patrí medzi {}? | Kam v Amerike patrí {}? | Čo NEPATRÍ medzi americké {}?
+rieky:Amazonka;Mississippi;Missouri;Orinoco;Paraná;Colorado
+pohoria:Kordillery;Andy;Apalačské vrchy;Brazílska vysočina;Skalnaté vrchy
+jazerá:Horné jazero;Michiganské jazero;Titicaca;Ontario;Erijské jazero
+nížiny:Amazonská nížina;Atlantická nížina;Orinocká nížina;Laplatská nížina
+ostrovy:Grónsko;Kuba;Haiti;Jamajka;Ohňová zem;Newfoundland
+mestá USA:New York;Chicago;Los Angeles;Miami;Atlanta
+mestá Latinskej Ameriky:Rio de Janeiro;Buenos Aires;Lima;São Paulo;Mexiko
+@t miesto alebo útvar a jeho zvláštnosť | Čo platí o mieste {}? | O ktorom mieste Ameriky platí: {}?
+Aconcagua=je najvyšší vrch Ameriky;Denali=je najvyšší vrch Severnej Ameriky;Amazonka=je najvodnatejšia rieka sveta;Angelov vodopád=je najvyšší vodopád sveta;Grand Canyon=vyhĺbila ho rieka Colorado;Atacama=je najsuchšia púšť sveta;Titicaca=je vysoko položené jazero v Andách;Niagarské vodopády=ležia na hranici USA a Kanady;Panamský prieplav=spája Atlantický a Tichý oceán;Yellowstone=je najstarší národný park sveta;Machu Picchu=je horské mesto Inkov;Galapágy=sú ostrovy, kde bádal Darwin;Grónsko=je najväčší ostrov sveta;Údolie smrti=je najhorúcejšie miesto USA;Bermudy=sú ostrovy v Atlantiku;Mexický záliv=leží medzi USA, Mexikom a Kubou
+# Obyvateľstvo a hospodárstvo Ameriky
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+Indiáni=pôvodní obyvatelia Ameriky;Inuiti=pôvodní obyvatelia severu;mestic=človek s európskymi aj indiánskymi predkami;Latinská Amerika=oblasť, kde sa hovorí po španielsky a portugalsky;Silicon Valley=centrum počítačových firiem v Kalifornii;Wall Street=finančné centrum v New Yorku;favela=chudobná štvrť v Brazílii;hurikán=ničivá tropická búrka v Karibiku;préria=trávnatá step Severnej Ameriky;pampa=trávnatá step Argentíny;Aztékovia=pôvodná civilizácia v Mexiku;Mayovia=pôvodná civilizácia na Yucatáne;Inkovia=pôvodná civilizácia v Peru;megalopolis=pás zrastených veľkomiest;kovboj=pastier dobytka na západe USA;rezervácia=územie vyhradené pôvodným obyvateľom;NAFTA (dnes USMCA)=dohoda o voľnom obchode USA, Kanady a Mexika
+@t štát Ameriky a jeho produkt alebo znak | Čím je známy štát {}? | Ktorý štát je známy týmto: {}?
+Brazília=karnevalom a kávou;Kuba=cigarami a cukrovou trstinou;Kanada=javorovým sirupom;Argentína=tangom a chovom dobytka;Peru=Inkami a lamami;Čile=meďou a dlhým úzkym tvarom;Kolumbia=kávou a smaragdmi;Mexiko=kaktusmi, sombrérom a tortillami;Ekvádor=banánmi a Galapágmi;Venezuela=ropou a Angelovým vodopádom;Jamajka=reggae a atlétmi;USA=Hollywoodom a dolárom;Bolívia=soľnou planinou Uyuni;Panama=prieplavom medzi oceánmi;Paraguaj=priehradou Itaipú
+# Austrália a Oceánia
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+mestá Austrálie:Sydney;Melbourne;Perth;Brisbane;Canberra
+zvieratá Austrálie:klokan rudý;koala;vtákopysk;emu;pes dingo
+časti Oceánie:Polynézia;Melanézia;Mikronézia
+rastliny Austrálie:eukalyptus;akácia;fľaškovník
+@t pojem alebo miesto a jeho opis | Čo je {}? | Čo zodpovedá opisu: {}?
+Veľká koralová bariéra=najväčší koralový útes sveta;Uluru=posvätná červená skala v strede Austrálie;aborigéni=pôvodní obyvatelia Austrálie;Maori=pôvodní obyvatelia Nového Zélandu;Murray=najdlhšia rieka Austrálie;Veľké predelové vrchy=pohorie na východe Austrálie;Tasmánia=ostrov na juh od Austrálie;atol=kruhový koralový ostrov;bumerang=lovecká zbraň, ktorá sa vracia;Veľká artézska panva=zásoba podzemnej vody;kivi=nelietavý vták Nového Zélandu;buš=riedky krovinatý porast vnútrozemia;Mount Kosciuszko=najvyšší vrch austrálskej pevniny;Havajské ostrovy=sopečné ostrovy patriace USA;James Cook=moreplavec, ktorý preskúmal východné pobrežie;vačkovec=cicavec nosiaci mláďa vo vaku
+# Polárne oblasti
+@s | Čo je typické pre oblasť: {}? | Pre ktorú oblasť je typické: {}? | Čo NIE JE typické pre oblasť: {}?
+Arktída:ľadový medveď;Inuiti;Severný ľadový oceán;Špicbergy
+Antarktída:tučniak cisársky;južný pól;ľadovec hrubý až 4 km;stanica Vostok
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+kryha=plávajúci kus ľadu;ľadovec=masa ľadu na pevnine;polárna stanica=miesto vedeckého výskumu v ľade;kril=drobné kôrovce, potrava veľrýb;polárna žiara=svetelný jav na oblohe;Roald Amundsen=prvý človek na južnom póle;Robert Scott=polárnik, ktorý zahynul pri návrate z južného pólu;Antarktická zmluva=dohoda o mierovom využívaní Antarktídy;globálne otepľovanie=príčina topenia ľadovcov;permafrost=trvalo zamrznutá pôda
+@q
+Ktorý svetadiel nemá stálych obyvateľov?|Antarktída|Austrália|Južná Amerika|Afrika
+Kde bola nameraná najnižšia teplota na Zemi?|v Antarktíde|v Arktíde|na Sibíri|v Grónsku
+Komu patrí Antarktída?|žiadnemu štátu|Austrálii|USA|Nórsku

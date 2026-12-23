@@ -1,0 +1,97 @@
+# Živočíchy
+@t zviera a jeho mláďa | Ako sa volá mláďa zvieraťa {}? | Ktoré zviera má mláďa {}?
+pes=šteniatko;mačka=mačiatko;krava=teliatko;kôň=žriebätko;koza=kozľa;ovca=jahňa;prasa=prasiatko;sliepka=kuriatko;kačka=káčatko;hus=húsatko;líška=líšťa;medveď=medvieďa;vlk=vĺča;zajac=zajačik;srna=srnča;lev=levíča;slon=slonča;diviak=diviača
+@t zviera a zvuk, ktorý vydáva | Aký zvuk vydáva {}? | Ktoré zviera {}?
+pes=šteká;mačka=mňaučí;krava=bučí;kôň=erdží;ovca=bľačí;prasa=krochká;kohút=kikiríka;sliepka=kotkodáka;kačka=kváka;hus=gága;žaba=kŕka;vlk=zavýja;lev=reve;včela=bzučí;had=syčí;medveď=mrmle;kukučka=kuká;vrana=kráka
+@s | Ktoré zviera žije {}? | Kde žije {}? | Ktoré zviera NEŽIJE {}?
+vo vode:kapor;pstruh;šťuka;žralok;delfín;rak
+v lese:jeleň;diviak;líška;veverička;medveď;ďateľ veľký
+na dvore pri človeku:sliepka;krava;ovca;prasa;hus;kôň
+v zoologickej záhrade ako cudzokrajné zviera:slon;žirafa;tiger;zebra;opica;klokan
+@s | Čo je {}? | Čo je {}? | Čo NIE JE {}?
+vták:sýkorka;vrabec;lastovička;sova;bocian
+ryba:kapor obyčajný;pstruh potočný;sumec;šťuka severná
+hmyz:včela;motýľ;mravec;mucha;lienka
+cicavec:pes;mačka;myš;krava;králik
+@t zviera a to, čím sa živí | Čím sa živí {}? | -
+krava=trávou a senom;veverička=orieškami a šiškami;včela=nektárom z kvetov;medveď=lesnými plodmi aj mäsom;sova=myšami;mačka=mäsom;zajac=trávou a kôrou;ježko=hmyzom a slimákmi;bocian=žabami;ďateľ=hmyzom spod kôry
+@t zviera a pokrytie tela | Aký povrch tela má {}? | -
+vták=perie;ryba=šupiny;pes=srsť;korytnačka=pancier;slimák=ulita a mäkké telo;ježko=pichliače;ovca=vlna;had=suchá koža so šupinami
+# Rastliny
+@t časť rastliny a jej úloha | Na čo slúži {}? | Ktorá časť rastliny slúži na toto: {}?
+koreň=drží rastlinu v zemi a nasáva vodu;stonka=vedie vodu a drží listy;list=prijíma svetlo zo Slnka;kvet=láka hmyz a tvorí semená;plod=ukrýva semená;semeno=vyrastie z neho nová rastlina;kmeň=nesie korunu stromu;konár=nesie listy a plody stromu
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | Čo NEPATRÍ medzi {}?
+listnaté stromy:dub;buk;lipa;breza;javor;gaštan
+ihličnaté stromy:smrek;borovica;jedľa;smrekovec;tis
+záhradné kvety:tulipán;ruža;narcis;georgína;ľalia
+lúčne kvety:sedmokráska;púpava;margaréta;zvonček;ďatelina
+kry:ríbezľa;egreš;šípka;malina;lieska
+@s | Čo je {}? | Čo je {}? | Čo NIE JE {}?
+ovocie:jablko;hruška;čerešňa;slivka;hrozno;banán;pomaranč
+zelenina:mrkva;kapusta;cibuľa;uhorka;kaleráb;petržlen;hrach
+obilnina:pšenica;raž;jačmeň;ovos;kukurica
+huba:dubák;kozák;muchotrávka;bedľa
+@t strom a jeho plod | Aký plod má {}? | Na ktorom strome rastie {}?
+dub=žaluď;buk=bukvica;smrek=šiška visiaca nadol;jabloň=jablko;čerešňa (strom)=čerešňa;orech=orech v zelenej šupke;gaštan=gaštan v pichľavom obale;slivka (strom)=slivka
+# Človek a rodina
+@t zmysel a orgán | Ktorým orgánom {}? | Čo robíme orgánom {}?
+vidíme=očami;počujeme=ušami;cítime vôňu=nosom;cítime chuť=jazykom;cítime dotyk a teplo=kožou
+@t príbuzný a vysvetlenie | Kto je {}? | Ako voláme človeka: {}?
+otec mojej mamy=starý otec;mama môjho otca=stará mama;brat mojej mamy=ujo;sestra mojej mamy=teta;syn mojich rodičov=brat;dcéra mojich rodičov=sestra;syn môjho strýka=bratranec;dcéra môjho strýka=sesternica
+@s | Čo patrí k {}? | K čomu patrí {}? | Čo NEPATRÍ k {}?
+umývaniu tela:mydlo;uterák;šampón;sprcha
+čisteniu zubov:zubná kefka;zubná pasta;pohárik na vyplachovanie
+jedeniu:lyžica;vidlička;tanier;obrúsok
+učeniu:zošit;peračník;kniha;pravítko
+@s | Čo je {}? | - | Čo NIE JE {}?
+zdravé na desiatu:jablko;mrkva;celozrnný chlieb;jogurt;voda;orechy
+nezdravé vo veľkom množstve:cukríky;čipsy;sladená limonáda;čokoláda;lízanky;keksy
+# Cesta a bezpečnosť
+@t farba na semafore alebo značka a jej význam | Čo znamená {}? | -
+červený panáčik=stoj;zelený panáčik=môžeš ísť po rozhliadnutí;biele pruhy na ceste=priechod pre chodcov;reflexný prvok=aby nás vodič videl v tme;policajt so zdvihnutou rukou=všetci stoja
+@t telefónne číslo a koho privoláme | Koho privoláme na čísle {}? | Na ktoré číslo zavoláme, ak potrebujeme privolať: {}?
+150=hasičov;155=záchranku;158=políciu;112=jednotnú tiesňovú linku
+@q
+Kam sa pozrieme najprv, keď chceme prejsť cez cestu?|vľavo|vpravo|hore|dozadu
+Po ktorej strane cesty bez chodníka kráčame?|po ľavej|po pravej|stredom|je to jedno
+Kde čakáme na autobus?|na zastávke|na ceste|na križovatke|na priechode
+Čo si dáme na hlavu, keď sa bicyklujeme?|prilbu|šiltovku|šál|klobúk
+Čo si zapneme v aute?|bezpečnostný pás|rádio|svetlo|topánky
+S kým môžeš ísť zo školy?|s dospelým, ktorého určili rodičia|s neznámym človekom|s kýmkoľvek v aute|s predavačom
+Smieš zjesť neznáme bobule v lese?|nie|áno|len červené|len čierne
+Čo povieme, keď niekomu ublížime?|prepáč|dobrý deň|dovidenia|ďakujem
+Čo povieme, keď niečo dostaneme?|ďakujem|prepáč|ahoj|nie
+Ako pozdravíme učiteľku ráno?|dobré ráno|dobrú noc|čau|dovidenia
+Kto učí deti v škole?|učiteľ|lekár|kuchár|vodič
+Kto varí v školskej jedálni?|kuchárka|školník|riaditeľka|sestrička
+Kto sa stará o budovu školy?|školník|lekár|predavač|hasič
+# Voda, svetlo a okolie
+@s | Čo je {}? | Aký je materiál: {}? | -
+priehľadné:okenné sklo;číra voda;vzduch
+priesvitné:mliečne sklo;papier na pečenie;tenká záclona
+nepriesvitné:drevené dvere;kniha;tehlový múr
+zdroj svetla:Slnko;žiarovka;sviečka
+@t slovo a jeho opak | Čo je opakom slova {}? | -
+vpravo=vľavo;hore=dolu;vpredu=vzadu;predtým=potom;začiatok=koniec;ráno=večer;blízko=ďaleko;vnútri=vonku;deň=noc
+@s | Čo sa dá pozorovať, keď je {}? | Ktoré ročné obdobie to je: {}? | -
+jar:kvitnú snežienky;vracajú sa lastovičky;liahnu sa kuriatka
+leto:dozrievajú jahody;máme veľké prázdniny;kúpeme sa vonku
+jeseň:opadáva lístie;zbierame gaštany;sťahovavé vtáky odlietajú
+zima:sneží;stromy sú bez listov;sánkujeme sa
+@q
+Aká voda tečie v potoku?|sladká|slaná|horúca|sladená cukrom
+Aká voda je v mori?|slaná|sladká|kyslá|čistá na pitie
+Kedy je náš tieň najdlhší?|ráno a večer|na obed|v noci|nikdy
+Kde vzniká tieň?|na opačnej strane, ako je svetlo|na strane svetla|nad hlavou|v zemi
+Čo potrebuje rastlina na rast?|vodu, svetlo a pôdu|tmu a sneh|cukor|hračky
+Z čoho prší?|z oblakov|zo Slnka|z Mesiaca|zo stromov
+Koľko dní má týždeň?|sedem|päť|osem|desať
+Koľko ročných období má rok?|štyri|dve|tri|päť
+# Škola a domov
+@s | Čo nájdeme {}? | Kde nájdeme {}? | -
+v kuchyni:sporák;hrniec;chladnička;varecha
+v kúpeľni:vaňa;umývadlo;zubná kefka;sprcha
+v triede:tabuľa;lavice;krieda;nástenka
+v záhrade:záhony;hrable;krhla;skleník
+@t čo robíme a kde | Kam ideme, keď potrebujeme {}? | -
+kúpiť chlieb=do obchodu;poslať balík=na poštu;vyliečiť zub=k zubárovi;požičať si knihu=do knižnice;kúpiť liek=do lekárne;pozrieť film=do kina;cestovať vlakom=na stanicu;ostrihať vlasy=do kaderníctva;pozrieť divadlo=do divadla;plávať v zime=na krytú plaváreň

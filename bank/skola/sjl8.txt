@@ -1,0 +1,46 @@
+# Druhy viet a súvetí
+@s | Ktorá veta je {}? | Aká je veta „{}“? | Ktorá veta NIE JE {}?
+jednoduchá holá:Vták letí.;Deti spia.;Slnko svieti.;Peter číta.
+jednoduchá rozvitá:Malý vták letí nad lesom.;Deti ticho spia v izbe.;Peter číta napínavú knihu.;Ranné slnko svieti cez okno.
+jednočlenná:Prší.;Svitá.;Sneží.;Ticho.
+súvetie:Prší, a preto sme doma.;Neviem, kde je Peter.;Keď svieti slnko, ideme von.;Mama varí a otec číta.
+@t vzťah viet v súvetí a príklad | Ktoré súvetie vyjadruje vzťah: {}? | -
+zlučovací=Otec varí a mama číta.;stupňovací=Nielen spieva, ale aj tancuje.;odporovací=Bol unavený, ale pracoval ďalej.;vylučovací=Buď prídeš, alebo zavoláš.
+@t druh vetného skladu a príklad | Ktoré spojenie tvorí {}? | -
+prisudzovací sklad=vlak mešká;určovací sklad s prívlastkom=ranný vlak;určovací sklad s predmetom=opravuje vlak;priraďovací sklad=vlaky a autobusy;určovací sklad s príslovkovým určením=mešká ráno
+@q
+Koľko hlavných vetných členov má dvojčlenná veta?|dva|jeden|tri|žiadny
+Ako sa volá základ jednočlennej vety?|vetný základ|podmet|predmet|prívlastok
+Ktorá spojka patrí odporovaciemu súvetiu?|ale|a|alebo|i
+Ktorá spojka patrí vylučovaciemu súvetiu?|alebo|a|ale|no
+Kde píšeme čiarku?|Neviem, či príde.|Mama, a otec prišli.|Číta, knihu.|Veľký, pes šteká.
+# Pravopis vlastných mien
+@s | Ktorý názov je napísaný {}? | - | Ktorý názov NIE JE napísaný {}?
+správne:Vysoké Tatry;Slovenská republika;Banská Bystrica;Nízke Tatry;Tichý oceán;Ministerstvo zdravotníctva SR;Matica slovenská;Univerzita Komenského;Bratislavský hrad;Slovenské národné povstanie;Čierne more;Malý Dunaj;Štrbské Pleso;Veľká noc;Vianoce;Nový rok;Európska únia;Spišská Nová Ves;Červený kríž;Severná Amerika
+nesprávne:vysoké Tatry;Slovenská Republika;Banská bystrica;nízke Tatry;Tichý Oceán;Matica Slovenská;Univerzita komenského;Bratislavský Hrad;Slovenské Národné Povstanie;Čierne More;Malý dunaj;Veľká Noc;vianoce;Európska Únia;Spišská nová Ves;Severná amerika
+@t krajina a jej obyvateľ | Ako sa volá obyvateľ krajiny {}? | -
+Francúzsko=Francúz;Taliansko=Talian;Dánsko=Dán;Grécko=Grék;Švajčiarsko=Švajčiar;Belgicko=Belgičan;Portugalsko=Portugalec;Fínsko=Fín;Írsko=Ír;Holandsko=Holanďan;Nórsko=Nór;Rumunsko=Rumun;Srbsko=Srb;Turecko=Turek;Egypt=Egypťan;Japonsko=Japonec;Čína=Číňan;Kanada=Kanaďan;Brazília=Brazílčan;Mexiko=Mexičan
+# Cudzie slová
+@t cudzie slovo a jeho význam | Čo znamená slovo „{}“? | Ktoré slovo znamená „{}“?
+abstraktný=nehmotný, pomyselný;absolvovať=úspešne skončiť;adaptácia=prispôsobenie sa;agresívny=útočný;aktivita=činnosť;alternatíva=možnosť voľby;anonymný=bez uvedenia mena;apetít=chuť do jedla;archív=miesto na uchovávanie písomností;aroma=príjemná vôňa;autorita=vážnosť, uznávaná osoba;bariéra=prekážka;chaos=zmätok;debata=rozprava;definitívny=konečný;dekorácia=výzdoba;demolácia=zbúranie;diferencia=rozdiel;disciplína=poriadok, kázeň;dominantný=prevládajúci;egoista=sebec;emócia=cit;existovať=jestvovať;export=vývoz;import=dovoz;extrémny=krajný;fragment=zlomok, úryvok;globálny=celosvetový;harmónia=súlad;humánny=ľudský;identita=totožnosť;imitovať=napodobňovať;inšpirácia=podnet na tvorbu;integrácia=začlenenie do celku;intenzívny=silný, dôkladný;izolovaný=oddelený;komplikovaný=zložitý;korektný=slušný, správny;lokálny=miestny;logický=rozumový, správne odvodený;migrácia=sťahovanie;motivácia=podnecovanie k činnosti;negatívny=záporný;pozitívny=kladný;objektívny=nestranný;publikovať=uverejniť;rekonštrukcia=obnova;stabilný=pevný, stály;subjektívny=osobný, zaujatý;vitálny=plný života
+# Tvorenie a stavba slov
+@t slovo a slovotvorný základ, z ktorého vzniklo | Z ktorého slova vzniklo slovo „{}“? | -
+rybár=ryba;lesník=les;kuchynka=kuchyňa;školský=škola;prababka=babka;bezhlavý=hlava;nemocnica=nemocný;kvetinárka=kvetina;pekáreň=pekár;nadľudský=ľudský;chlapček=chlapec;medvedica=medveď;prepísať=písať;slniečko=slnko;okienko=okno
+@s | Ktoré slovo vzniklo {}? | Ako vzniklo slovo „{}“? | -
+skladaním:teplomer;vodovod;zemetrasenie;samoobsluha;rýchlobežka
+odvodzovaním:horár;zimný;podhorie;učiteľka;stolček
+skracovaním:SR;OSN;atď.;napr.;SAV
+prevzatím z cudzieho jazyka:weekend;futbal;džem;tenis;tím
+@s | Ktoré slovo patrí medzi {}? | Kam patrí slovo „{}“? | -
+zdrobneniny:domček;mačiatko;rúčka;stromček;autíčko
+názvy osôb podľa činnosti:hasič;predavač;lekár;tanečník
+názvy miest:cukráreň;letisko;kúpalisko;dielňa
+názvy vlastností:múdrosť;krása;lenivosť;statočnosť
+# Literatúra
+@t literárny pojem a jeho opis | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+lyrika=literárny druh vyjadrujúci city a nálady;epika=literárny druh založený na deji;román=rozsiahle prozaické dielo s viacerými dejovými líniami;poviedka=kratšie prozaické dielo s jednou dejovou líniou;novela=kratšie prozaické dielo s nečakaným zvratom;balada=epická báseň s tragickým koncom;romanca=epická báseň so šťastným koncom;detektívny román=dielo o odhaľovaní zločinu;dievčenský román=dielo o prvých láskach a dospievaní;denník=osobné záznamy usporiadané podľa dní;cestopis=opis zážitkov z cudzích krajín;sonet=báseň zo 14 veršov;metafora=prenesenie významu na základe podobnosti;hyperbola=umelecké zveličenie;vnútorný monológ=úvahy postavy, ktoré nahlas nevysloví
+@t dielo a jeho autor | Kto napísal dielo {}? | -
+Marína=Andrej Sládkovič;Smrť Jánošíkova=Ján Botto;Žltá ľalia=Ján Botto;Detvan=Andrej Sládkovič;Turčín Poničan=Samo Chalupka;Slávy dcera=Ján Kollár;Kocúrkovo=Ján Chalupka;Pes baskervillský=Arthur Conan Doyle;Vražda v Orient exprese=Agatha Christie;Denník Anny Frankovej=Anna Franková;Traja mušketieri=Alexandre Dumas;Chalúpka strýka Toma=Harriet Beecher-Stoweová;R.U.R.=Karel Čapek;Rysavá jalovica=Martin Kukučín;Keď báčik z Chochoľova umrie=Martin Kukučín;Neprebudený=Martin Kukučín;Statky-zmätky=Jozef Gregor Tajovský;Červené víno=František Hečko;Jozef Mak=Jozef Cíger Hronský;Kytica=Karel Jaromír Erben;Kubo=Jozef Hollý
+# Synonymá a štýl
+@t slovo a jeho synonymum | Ktoré slovo je synonymom slova „{}“? | -
+smútok=žiaľ;odvaha=smelosť;hnev=zlosť;vetchý=chatrný;zástup=dav;úbohý=biedny;náhle=znenazdajky;oslavovať=velebiť;pokojný=mierny;nepriateľ=protivník;usilovný=pracovitý;hrôza=des;zvesť=správa;blýskať sa=ligotať sa;ukryť=schovať;dovoliť=povoliť;spomienka=reminiscencia;nezbedný=neposlušný;ustatý=unavený;veľkodušný=šľachetný;mlčanlivý=zamĺknutý;pramienok=potôčik;putovať=cestovať;huňatý=chlpatý;ozaj=naozaj

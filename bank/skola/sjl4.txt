@@ -1,0 +1,56 @@
+# Slovné druhy
+@s | Ktoré slovo je {}? | Ktorým slovným druhom je slovo „{}“? | Ktoré slovo NIE JE {}?
+podstatné meno:odvaha;obloha;priateľstvo;lekár;Bratislava;potok
+prídavné meno:usilovný;strieborný;sestrin;domáci;hlboký;ranný
+zámeno:nikto;tento;môj;ktorý;náš;sa
+číslovka:osem;tisíc;druhý;štvrtý;pätnásť;tridsiaty
+sloveso:premýšľa;odpočíval;zaspím;nakúpiť;počúvajú;rozumel
+príslovka:včera;pomaly;vonku;veľmi;ticho;doma
+predložka:pri;medzi;okolo;nad;cez;bez
+spojka:a;ale;lebo;pretože;alebo;že
+častica:áno;nie;nech;kiež;asi;vraj
+citoslovce:bác;haló;hav;joj;hurá;mňau
+@t otázka a slovný druh | Na ktorý slovný druh sa pýtame otázkou {}? | -
+kto? čo?=podstatné meno;aký? aká? aké?=prídavné meno;koľko? koľký?=číslovka;čo robí? čo sa s ním deje?=sloveso;kde? kedy? ako?=príslovka
+@q
+Koľko slovných druhov má slovenčina?|desať|osem|šesť|dvanásť
+Koľko pádov sa v škole vyučuje?|šesť|sedem|päť|štyri
+Na ktorý pád sa pýtame „bez koho? bez čoho?“|genitív|datív|lokál|akuzatív
+Na ktorý pád sa pýtame „komu? čomu?“|datív|genitív|inštrumentál|nominatív
+Na ktorý pád sa pýtame „vidím koho? čo?“|akuzatív|datív|lokál|genitív
+Na ktorý pád sa pýtame „o kom? o čom?“|lokál|datív|akuzatív|inštrumentál
+Na ktorý pád sa pýtame „s kým? s čím?“|inštrumentál|lokál|genitív|nominatív
+Na ktorý pád sa pýtame „kto? čo?“|nominatív|akuzatív|genitív|datív
+# Predpony a výslovnosť
+@s | Ktorá spoluhláska je {}? | Aká je spoluhláska „{}“? | Ktorá spoluhláska NIE JE {}?
+znelá:b;d;ď;dz;dž;z;ž;g;h;v
+neznelá:p;t;ť;c;č;s;š;k;ch;f
+samohláska:a;e;i;o;u
+@q
+Ktorá predpona je v slove „rozbehnúť“?|roz-|ro-|be-|hnúť-
+Ktorá predpona je v slove „nakresliť“?|na-|nak-|kres-|n-
+Ktorá predpona je v slove „podpísať“?|pod-|po-|pís-|podp-
+Ktorá predpona je v slove „vyhrať“?|vy-|vyh-|hra-|v-
+Ktorá predpona je v slove „predpoveď“?|pred-|pre-|po-|veď-
+Ktorá predpona je v slove „odletieť“?|od-|o-|le-|odl-
+Ktoré slovo je napísané správne?|zbohom|sbohom|z bohom|zbochom
+Ktoré slovo je správne napísané?|spraviť|zpraviť|spravyť|s praviť
+Ako vyslovíme slovo „dub“?|dup|dub|tup|dubb
+Ako vyslovíme slovo „hrad“?|hrat|hrad|chrat|hratt
+Ako vyslovíme slovo „mráz“?|mrás|mráz|mraš|mrác
+Ako vyslovíme slovo „ľad“?|ľat|ľad|lad|ľať
+Ako sa volá prispôsobenie výslovnosti znelých a neznelých spoluhlások?|spodobovanie|skloňovanie|časovanie|stupňovanie
+# Priama reč a literatúra
+@t literárny žáner a jeho opis | Ako sa volá {}? | -
+príbeh, v ktorom zvieratá hovoria a konajú ako ľudia a má ponaučenie=bájka;príbeh s pravdivým jadrom o mieste, osobe alebo udalosti=povesť;vymyslený príbeh s kúzlami a šťastným koncom=rozprávka;príbeh rozprávaný obrázkami s bublinami=komiks;text, ktorý hrajú herci na javisku=divadelná hra;kniha s poznatkami o svete okolo nás=náučná kniha;ľudová múdrosť s ponaučením=príslovie;ľudová predpoveď počasia=pranostika
+@t povesť a jej miesto | S ktorým miestom sa spája povesť {}? | -
+o Čachtickej panej=Čachtický hrad;o Omarovi a Fatime=Trenčiansky hrad;o Svätoplukovi a troch prútoch=Veľká Morava;o Margite a Besnej=Strečno;o Jánošíkovi=Terchová
+@q
+Ktoré znamienko píšeme pred priamou rečou po uvádzacej vete?|dvojbodku|bodku|čiarku|pomlčku
+Čím ohraničujeme priamu reč?|úvodzovkami|zátvorkami|čiarkami|bodkami
+Kto napísal slávne bájky v starovekom Grécku?|Ezop|Homér|Platón|Dobšinský
+Ako sa volá text na bublinách v komikse?|reč postáv|refrén|nadpis|strofa
+Kto napísal Smelého Zajka?|Jozef Cíger Hronský|Pavol Dobšinský|Ľudmila Podjavorinská|Krista Bendová
+Kto napísal veršovaný príbeh Čin-Čin o vrabčej rodine?|Ľudmila Podjavorinská|Mária Rázusová-Martáková|Krista Bendová|Elena Čepčeková
+Kto napísal príbehy o Osmijankovi?|Krista Bendová|Ľudmila Podjavorinská|Klára Jarunková|Daniel Hevier
+Čo je refrén?|opakujúca sa časť piesne alebo básne|prvý verš|meno autora|názov básne

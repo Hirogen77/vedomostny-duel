@@ -1,0 +1,41 @@
+# Hlásky a písmená
+@s | Ktorá hláska patrí medzi {}? | Kam patrí hláska {}? | Ktorá hláska NEPATRÍ medzi {}?
+tvrdé spoluhlásky:h;ch;k;g;d;t;n;l
+mäkké spoluhlásky:c;dz;j;š;č;ž;dž;ť;ď;ň;ľ
+obojaké spoluhlásky:b;m;p;r;s;v;z;f
+krátke samohlásky:a;ä;e;i;o;u;y
+dlhé samohlásky:á;é;í;ó;ú;ý
+dvojhlásky:ia;ie;iu;ô
+@q
+Koľko dvojhlások má slovenčina?|štyri|dve|päť|šesť
+Čo píšeme po tvrdých spoluhláskach v domácich slovách?|y, ý|i, í|e, é|nič
+Čo píšeme po mäkkých spoluhláskach?|i, í|y, ý|ä|ô
+Ktoré slovo obsahuje dvojhlásku?|viera|mama|lopta|kniha
+Ktoré slovo obsahuje hlásku ô?|stôl|stolička|ústa|okno
+Po ktorých hláskach píšeme ä?|po p, b, m, v|po d, t, n, l|po k, g, h|po c, č, š
+Ktoré slovo je napísané správne?|mäso|meso|pesť|vädro
+Ktoré slovo píšeme s ä?|päť|pes|mesto|breza
+Ktoré slovo je správne napísané?|dieťa|dyeťa|ďieťa|dieta
+Ktoré znamienko robí samohlásku dlhou?|dĺžeň|mäkčeň|vokáň|dve bodky
+# Druhy viet
+@s | Ktorá veta je {}? | Aká je veta „{}“? | Ktorá veta NIE JE {}?
+oznamovacia:Dnes svieti slnko.;Peter číta knihu.;Vonku padá sneh.;Mama pečie koláč.;Pes spí v búde.;Zajtra ideme na výlet.
+opytovacia:Kde si bol?;Máš rád čokoládu?;Koľko je hodín?;Kto zvoní?;Prídeš k nám?;Čo budeme obedovať?
+rozkazovacia:Zatvor okno!;Umy si ruky!;Poď sem!;Uprac si izbu!;Podaj mi pero!;Nekrič!
+želacia:Kiež by bolo leto!;Nech sa ti darí!;Bodaj by snežilo!;Keby už bola nedeľa!
+zvolacia:Ten kvet je krásny!;To je ale prekvapenie!;Hurá, máme prázdniny!;Aká veľká ryba!
+# Slová okolo nás
+@t opačný význam | Ktoré slovo má opačný význam ako „{}“? | -
+ľahký=ťažký;ostrý=tupý;smelý=bojazlivý;tichý=hlučný;zdravý=chorý;silný=slabý;široký=úzky;hladný=sýty;pracovitý=lenivý;pravda=lož;začiatok=koniec;kúpiť=predať;dať=vziať;prísť=odísť;zaspať=zobudiť sa;pamätať si=zabudnúť;otvoriť=zatvoriť;nájsť=stratiť;priateľ=nepriateľ;leto=zima
+@t rovnaký alebo podobný význam | Ktoré slovo má podobný význam ako „{}“? | -
+dom=budova;pekný=krásny;utekať=bežať;dievča=deva;pozerať=hľadieť;hovoriť=vravieť;smelý=odvážny;cesta=chodník;múdry=rozumný;veľký=obrovský;malý=drobný;potešiť=rozradostiť;začať=spustiť;poslať=odoslať
+# Čítanie a rozprávky
+@t časť básne alebo príbehu a jej opis | Ako sa volá {}? | -
+jeden riadok básne=verš;skupina veršov=strofa;zhoda hlások na konci veršov=rým;vymyslený príbeh s kúzlami=rozprávka;krátka otázka na uhádnutie=hádanka;človek, ktorý napísal knihu=autor;kniha s významom slov=slovník;názov nad textom=nadpis
+@q
+Kto zozbieral najznámejšie slovenské ľudové rozprávky?|Pavol Dobšinský|Milan Rúfus|Ľudovít Štúr|Mária Ďuríčková
+V ktorej rozprávke vystupuje Maruška, Holena a dvanásť bratov?|O dvanástich mesiačikoch|Soľ nad zlato|Popolvár|Zlatá priadka
+Čo bolo v rozprávke cennejšie než zlato?|soľ|cukor|múka|med
+V ktorej rozprávke musí dievča uhádnuť meno mužíčka?|Zlatá priadka|O troch grošoch|Popolvár|Soľ nad zlato
+Aký kvet pýtala macocha od Marušky v zime?|fialky|ruže|tulipány|sedmokrásky
+Kto rozpráva v divadelnej rozprávke za bábky?|bábkoherec|maliar|spisovateľ|knihovník

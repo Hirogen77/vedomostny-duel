@@ -1,6 +1,8 @@
 // Herné jadro. Beží na serveri (online hra) aj v prehliadači (hra na jednom zariadení).
 // Nepozná sieť ani obrazovku: dostáva akcie hráčov a čas, vracia pohľad na stav pre daného hráča.
 
+import { vyber } from './skola.js';
+
 export const MAX_PLAYERS = 5;
 export const RULES = {
   blitz: { questions: 10, ms: 60000, reward: 30, bonus: 100 },
@@ -19,29 +21,39 @@ const rand = n => Math.floor(Math.random() * n);
 export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 export class Bank {
-  constructor({ cats, q }) {
-    this.cats = cats; this.q = q; this.byCat = cats.map(() => new Map());
-    q.forEach((r, i) => { const m = this.byCat[r[0]]; m.has(r[1]) ? m.get(r[1]).push(i) : m.set(r[1], [i]); });
+  constructor({ cats, q }, subject = null, key = '') {
+    const by = cats.map(() => new Map()); this.size = q.length;
+    for (const r of q) { const m = by[r[0]]; m.has(r[1]) ? m.get(r[1]).push(r) : m.set(r[1], [r]); }
     // Veľké skupiny podobných otázok tlmíme odmocninou, aby hra zostala pestrá.
-    this.groups = this.byCat.map(m => { let sum = 0; return [...m.values()].map(ids => ({ ids, to: sum += Math.sqrt(ids.length) })); });
+    this.cats = cats.map((name, i) => { let sum = 0; return { name, subject, key, groups: [...by[i].values()].map(rows => ({ rows, to: sum += Math.sqrt(rows.length) })) }; });
+  }
+  // Spojí viac bánk (predmetov) do jednej. Otázky sa nekopírujú.
+  static join(banks) { return Object.assign(Object.create(Bank.prototype), { cats: banks.flatMap(b => b.cats), size: banks.reduce((n, b) => n + b.size, 0) }); }
+  // Náhodné témy, striedavo zo všetkých predmetov.
+  pick(n) {
+    const by = new Map(); shuffle(this.cats.map((c, i) => [c.subject, i])).forEach(([s, i]) => by.has(s) ? by.get(s).push(i) : by.set(s, [i]));
+    const out = [], rows = [...by.values()];
+    for (let k = 0; out.length < Math.min(n, this.cats.length); k++) for (const r of rows) if (k < r.length && out.length < n) out.push(r[k]);
+    return shuffle(out);
   }
   draw(cat, used) {
-    const g = this.groups[cat], total = g[g.length - 1].to;
-    let r;
+    const { groups: g, key } = this.cats[cat], total = g[g.length - 1].to;
+    let r, spare; // spare: fakt už zaznel, ale táto otázka nie
     for (let i = 0; i < 60; i++) {
-      const x = Math.random() * total, ids = g.find(e => x < e.to).ids;
-      r = this.q[ids[rand(ids.length)]];
-      if (!used.has(r[2])) break;
+      const x = Math.random() * total, { rows } = g.find(e => x < e.to);
+      r = rows[rand(rows.length)];
+      if (!used.has(key + r[2])) { spare = r; break; }
+      if (!used.has(key + r[3])) spare ??= r;
     }
-    used.add(r[2]);
+    r = spare || r; used.add(key + r[2]).add(key + r[3]);
     const opts = shuffle(r.slice(4));
     return { cat, text: r[3], opts, ok: opts.indexOf(r[4]) };
   }
 }
 
 export class Game {
-  constructor(bank, { code = '', sequential = false, solo = false, now = Date.now } = {}) {
-    Object.assign(this, { bank, code, sequential, solo, now, phase: 'lobby', players: [], hostId: null, length: 'klasik', round: 0, deadline: 0, total: 0, used: new Set(), rev: 0 });
+  constructor(bank, { code = '', sequential = false, solo = false, now = Date.now, load = null, src = null } = {}) {
+    Object.assign(this, { bank, load, src, code, sequential, solo, now, phase: 'lobby', players: [], hostId: null, length: 'klasik', round: 0, deadline: 0, total: 0, used: new Set(), rev: 0 });
   }
 
   // ── Hráči ──
@@ -82,6 +94,10 @@ export class Game {
       } break;
       case 'kick': if (host && this.phase === 'lobby' && a.id !== id) this.leave(a.id); break;
       case 'length': if (host && this.phase === 'lobby' && RULES.turns[a.v]) { this.length = a.v; this.rev++; } break;
+      case 'otazky': if (host && this.phase === 'lobby' && this.load) {
+        const src = vyber(a.v); if (src === undefined) return 'Taký výber otázok neexistuje.';
+        this.bank = this.load(src); this.src = src; this.rev++;
+      } break;
       case 'start': if (host && this.phase === 'lobby') {
         if (this.players.length < 2 && !this.solo) return 'Na hru treba aspoň dvoch hráčov.';
         this.start();
@@ -102,7 +118,7 @@ export class Game {
   toLobby() {
     this.players = this.players.filter(p => !p.left && (p.bot || p.online));
     this.players.forEach(p => { p.score = p.correct = p.asked = 0; p.blitz = null; });
-    if (this.used.size > 4000) this.used.clear();
+    if (this.used.size > 8000) this.used.clear();
     this.round = 0; this.fixHost(); this.set('lobby');
   }
   start() {
@@ -110,16 +126,15 @@ export class Game {
     this.players.forEach(p => { p.score = p.correct = p.asked = 0; p.blitz = null; });
     this.round = 1; this.set('intro', RULES.ms.intro);
   }
-  cats(n) { return shuffle(this.bank.cats.map((_, i) => i)).slice(0, n); }
+  // Najmladší žiaci čítajú pomalšie, preto majú na otázku viac času.
+  get questionMs() { return RULES.ms.question * (this.src?.r <= 4 ? 1.5 : 1); }
   draw(cat) { return this.bank.draw(cat, this.used); }
 
   // 1. kolo
   beginBlitz() {
     this.waiting = [...this.active];
     if (this.sequential) return this.nextBlitz();
-    const same = Array.from({ length: RULES.blitz.questions }, () => 0), cats = this.cats(same.length);
-    const qs = same.map((_, i) => this.draw(cats[i]));
-    this.startBlitz(this.waiting, qs); this.waiting = [];
+    this.startBlitz(this.waiting, this.blitzSet()); this.waiting = [];
   }
   nextBlitz() {
     const p = this.waiting.shift();
@@ -128,11 +143,11 @@ export class Game {
     if (p.bot) return this.startBlitz([p]);
     this.set('ready');
   }
+  blitzSet() { const cats = this.bank.pick(RULES.blitz.questions); return Array.from({ length: RULES.blitz.questions }, (_, i) => this.draw(cats[i % cats.length])); }
   startBlitz(list, qs) {
     this.running = list.map(p => p.id);
     for (const p of list) {
-      const cats = this.cats(RULES.blitz.questions);
-      p.blitz = { qs: qs || cats.map(c => this.draw(c)), i: 0, ok: 0, res: [], bonus: false, botAt: 0 };
+      p.blitz = { qs: qs || this.blitzSet(), i: 0, ok: 0, res: [], bonus: false, botAt: 0 };
     }
     this.set('blitz', RULES.blitz.ms);
   }
@@ -155,7 +170,8 @@ export class Game {
     const n = Math.max(this.solo ? 1 : 2, this.active.length);
     this.turns = RULES.turns[this.length][this.round][n];
     const per = this.round === 2 || this.turns > 10 ? 2 : 1;
-    this.topics = this.cats(10).map(cat => ({ cat, left: per }));
+    const cats = this.bank.pick(10), left = Math.max(per, Math.ceil(this.turns / cats.length)); // pri malom počte tém má každá viac otázok
+    this.topics = cats.map(cat => ({ cat, left }));
     this.order = this.active.map(p => p.id); this.turn = -1; this.nextTurn();
   }
   nextTurn() {
@@ -182,7 +198,7 @@ export class Game {
   }
   chooseStake(v) {
     if (!RULES.stakes[this.round].includes(v)) return 'Neplatný vklad.';
-    this.stake = v; this.q = this.draw(this.topic); this.set('question', RULES.ms.question);
+    this.stake = v; this.q = this.draw(this.topic); this.set('question', this.questionMs);
   }
   answer(v) {
     const p = this.player(this.cur), ok = v === this.q.ok;
@@ -242,8 +258,8 @@ export class Game {
 
   // ── Pohľad pre hráča. Správnu odpoveď prezradí až po zodpovedaní. ──
   view(id) {
-    const me = this.player(id), v = {
-      code: this.code, phase: this.phase, round: this.round, length: this.length, host: this.hostId, me: id, seq: this.sequential,
+    const me = this.player(id), T = c => { const { name, subject } = this.bank.cats[c]; return subject ? { name, p: subject } : { name }; }, v = {
+      code: this.code, phase: this.phase, round: this.round, length: this.length, src: this.src, host: this.hostId, me: id, seq: this.sequential,
       left: this.deadline ? Math.max(0, this.deadline - this.now()) : 0, total: this.total,
       players: this.players.map(p => ({ id: p.id, name: p.name, color: p.color, bot: p.bot, online: p.online, gone: p.left, score: p.score, correct: p.correct, asked: p.asked,
         res: p.blitz && this.round === 1 ? p.blitz.res : undefined, bonus: p.blitz?.bonus })),
@@ -252,13 +268,13 @@ export class Game {
     if (this.phase === 'blitz') {
       v.running = this.running;
       const b = this.running.includes(id) && me?.blitz;
-      if (b) { v.n = b.i; v.last = b.last; if (b.i < b.qs.length) { const { cat, text, opts } = b.qs[b.i]; v.q = { cat: this.bank.cats[cat], text, opts }; } }
+      if (b) { v.n = b.i; v.last = b.last; if (b.i < b.qs.length) { const { cat, text, opts } = b.qs[b.i]; v.q = { cat: T(cat), text, opts }; } }
     }
     if (['topic', 'stake', 'question', 'reveal'].includes(this.phase)) {
       Object.assign(v, { chooser: this.chooser, turn: this.turn + 1, turns: this.turns, stakes: RULES.stakes[this.round], stake: this.stake,
-        topics: this.topics.map(t => ({ name: this.bank.cats[t.cat], left: t.left })), topic: this.topic === null ? null : this.bank.cats[this.topic] });
+        topics: this.topics.map(t => ({ ...T(t.cat), left: t.left })), topic: this.topic === null ? null : T(this.topic) });
       if (this.q) {
-        v.q = { cat: this.bank.cats[this.q.cat], text: this.q.text, opts: this.q.opts };
+        v.q = { cat: T(this.q.cat), text: this.q.text, opts: this.q.opts };
         if (this.phase === 'reveal') Object.assign(v.q, { ok: this.q.ok, pick: this.q.pick, right: this.q.right });
       }
     }

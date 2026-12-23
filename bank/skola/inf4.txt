@@ -1,0 +1,20 @@
+# Text a prezentácie
+@t úprava textu a jej výsledok | Čo spôsobí {}? | Ktorá úprava textu spôsobí toto: {}?
+tučné písmo=písmená budú hrubšie a výraznejšie;kurzíva=písmená budú naklonené;podčiarknutie=pod písmenami bude čiara;zarovnanie na stred=text bude v strede riadka;zarovnanie vpravo=text sa pritlačí k pravému okraju;zväčšenie veľkosti písma=písmená budú vyššie a širšie;zmena farby písma=písmená budú napríklad červené
+@t pojem z práce s textom a príbehom a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+odsek=skupina viet, ktorá sa začína na novom riadku;znak=jedno písmeno, číslica alebo symbol;medzera=prázdne miesto medzi slovami;snímka=jedna obrazovka prezentácie;prezentácia=rad snímok s textom a obrázkami;schránka=miesto, kde počítač dočasne drží skopírovanú časť;nadpis=názov textu napísaný väčším písmom;symbol=znak, ktorý niečo zastupuje;dokument=súbor s textom
+# Internet a súbory
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+webová adresa=text, podľa ktorého nájdeme konkrétnu stránku;vyhľadávač=nástroj, ktorý podľa slov nájde stránky;autorské právo=pravidlo, že dielo patrí svojmu tvorcovi;prihlasovacie meno=meno, pod ktorým nás pozná stránka;videohovor=rozhovor, pri ktorom sa ľudia aj vidia;internetová mapa=pomôcka na hľadanie miest a trás;záložka=uložená adresa obľúbenej stránky;online slovník=stránka na preklad slov;prehrávač=program na spúšťanie zvuku a videa;hlasitosť=vlastnosť zvuku, ktorú nastavujeme potiahnutím;kôš=miesto, kam sa presunú odstránené súbory;sieť=počítače prepojené medzi sebou
+@s | Ktorý súbor je {}? | Čo je súbor {}? | Ktorý súbor NIE JE {}?
+obrázok:pes.png;dovolenka.jpg;kvet.bmp
+text:basen.txt;list.docx;denník.odt
+zvuk:piesen.mp3;hlas.wav;melodia.ogg
+video:vylet.mp4;film.avi;oslava.mov
+@t činnosť a vhodný program | Ktorý program použijeme na {}? | -
+napísanie príbehu=textový editor;nakreslenie obrázka=grafický editor;prezeranie webu=internetový prehliadač;predstavenie projektu triede=program na prezentácie;počúvanie piesní=hudobný prehrávač;hľadanie cesty na výlet=mapová aplikácia
+@q
+Čo robíme, keď použijeme obrázok od iného autora?|uvedieme jeho meno|povieme, že je náš|zmažeme podpis|predáme ho
+Čo má urobiť robot, ak má chybu v poradí príkazov?|nič, treba opraviť program|sám si ho opraví|vypne sa navždy|preskočí všetko
+Ako voláme chybu, keď program robí niečo iné, ako sme chceli?|chyba v programe|odkaz|snímka|schránka
+Ktorý príkaz chýba, ak robot prešel dvere, ale nezavrel ich?|zatvor dvere|otvor dvere|choď dopredu|zastav

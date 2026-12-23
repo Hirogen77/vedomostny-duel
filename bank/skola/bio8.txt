@@ -1,0 +1,71 @@
+# Životné procesy
+@t proces a jeho podstata | Čo je {}? | Ktorý životný proces znamená: {}?
+fotosyntéza=tvorba cukru z vody a oxidu uhličitého pomocou svetla;dýchanie=uvoľňovanie energie z cukrov za prítomnosti kyslíka;trávenie=rozklad potravy na jednoduchšie látky;vstrebávanie=prechod živín z čreva do krvi;vylučovanie=odstraňovanie škodlivých a odpadových látok;dráždivosť=schopnosť reagovať na podnety;rast=zväčšovanie počtu a veľkosti buniek;kvasenie=uvoľňovanie energie bez prístupu kyslíka;vyparovanie=výdaj vody listami;osmóza=prechod vody cez polopriepustnú membránu;nervová regulácia=riadenie pomocou vzruchov;hormonálna regulácia=riadenie pomocou látok rozvádzaných krvou
+@s | Čo je pri fotosyntéze {}? | Akú úlohu má pri fotosyntéze {}? | -
+potrebné:oxid uhličitý;voda;svetlo;chlorofyl
+výsledkom:kyslík;glukóza
+@s | Ktorý organizmus sa vyživuje {}? | Ako sa vyživuje {}? | Ktorý sa NEVYŽIVUJE {}?
+autotrofne (vyrába si živiny):smrek;púpava;riasa;papraď
+heterotrofne (prijíma hotové živiny):líška;muchotrávka;pes;pleseň
+@s | Ktorý organizmus je {}? | Čím je z hľadiska výživy {}? | Ktorý NIE JE {}?
+parazit:pásomnica;imelo;kliešť;kukučina;hrdza trávna
+saprofyt (rozkladá odumreté zvyšky):pečiarka;hnilobné baktérie;pleseň hlavičkatá
+symbiont (vzájomne prospešné spolužitie):lišajník;hľuzkové baktérie;dubák s koreňmi smreka
+predátor:vlk;sokol;šťuka;pavúk
+@t skupina baktérií a jej význam | Aký význam majú {}? | Ktoré baktérie majú tento význam: {}?
+rozkladné baktérie=premieňajú odumreté zvyšky na minerálne látky;mliečne baktérie=výroba jogurtov a kyslej kapusty;octové baktérie=výroba octu;hľuzkové baktérie=viažu vzdušný dusík na koreňoch bôbovitých rastlín;črevné baktérie=pomáhajú tráveniu a tvoria vitamín K;choroboplodné baktérie=vyvolávajú ochorenia
+@t živočích a jeho nervová sústava | Aký typ nervovej sústavy má {}? | -
+nezmar=rozptýlenú;dážďovka=rebríčkovú;slimák=uzlinovú;kapor=rúrkovú
+@s | Ktorý živočích dýcha {}? | Čím dýcha {}? | Ktorý NEDÝCHA {}?
+pľúcami:vrabec;had;delfín;pes
+žiabrami:kapor;rak;žubrienka;škľabka
+vzdušnicami:motýľ;kobylka;mravec
+celým povrchom tela:dážďovka;nezmar;pijavica
+# Dedičnosť
+@t pojem z genetiky a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+genetika=veda o dedičnosti a premenlivosti;gén=úsek DNA pre určitú vlastnosť;DNA=nukleová kyselina nesúca genetickú informáciu;chromozóm=útvar v jadre, v ktorom je uložená DNA;dedičnosť=prenos vlastností z rodičov na potomkov;premenlivosť=rozdiely medzi jedincami toho istého druhu;kríženec (hybrid)=potomok odlišných rodičov;dominantná vlastnosť=vlastnosť, ktorá sa prejaví aj pri jednej vlohe;recesívna vlastnosť=vlastnosť, ktorá sa prejaví len pri dvoch rovnakých vlohách;mutácia=náhla zmena genetickej informácie;klon=geneticky zhodný jedinec;pohlavná bunka=bunka s polovičným počtom chromozómov;telová bunka=bunka s úplným počtom chromozómov;genetické poradenstvo=odhad rizika dedičnej choroby v rodine;alela=konkrétna forma génu;zygota=oplodnené vajíčko;dvojzávitnica=priestorový tvar molekuly DNA;fenotyp=súbor viditeľných vlastností organizmu;genotyp=súbor génov organizmu
+@s | Čo patrí medzi {}? | Kam zaradíme: {}? | -
+dedičné vlastnosti:krvná skupina;farba očí;tvar nosa;farbosleposť;hemofília
+nededičné zmeny:opálená koža;jazva po úraze;znalosť cudzieho jazyka;vypracované svaly
+@q
+Kto je zakladateľom genetiky?|Johann Gregor Mendel|Charles Darwin|Louis Pasteur|Robert Hooke
+S ktorou rastlinou robil Mendel pokusy?|s hrachom|s kukuricou|s pšenicou|s ružou
+Koľko chromozómov má telová bunka človeka?|46|23|44|48
+Koľko chromozómov má pohlavná bunka človeka?|23|46|22|24
+Ktoré pohlavné chromozómy má muž?|XY|XX|YY|X0
+Ktoré pohlavné chromozómy má žena?|XX|XY|YY|XXY
+Akú príčinu má Downov syndróm?|nadbytočný 21. chromozóm|vírus|nedostatok vitamínu|úraz
+Kto objavil štruktúru DNA v roku 1953?|Watson a Crick|Mendel a Darwin|Pasteur a Koch|Curie a Curie
+Ak sa krížia dvaja čistí rodičia s červenou (dominantnou) a bielou farbou kvetu, aká bude prvá generácia?|celá červená|celá biela|napoly biela|žltá
+# Životné prostredie
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+ekológia=veda o vzťahoch organizmov a prostredia;environmentalistika=veda o ochrane životného prostredia človeka;skleníkový efekt=otepľovanie atmosféry zadržaním tepla;ozónová diera=stenčenie vrstvy, ktorá chráni pred UV žiarením;kyslý dážď=zrážky s kyselinami z oxidov síry a dusíka;smog=znečistený vzduch nad mestami;recyklácia=opätovné využitie odpadu;kompostovanie=premena bioodpadu na humus;skládka=miesto na uloženie odpadu;emisie=škodliviny vypúšťané do ovzdušia;erózia pôdy=odnášanie pôdy vodou a vetrom;eutrofizácia=premnoženie rias pre nadbytok živín vo vode;národný park=rozsiahle chránené územie s pôvodnou prírodou;chránená krajinná oblasť=väčšie územie s miernejšou ochranou než národný park;čistička=zariadenie na úpravu odpadových vôd
+@s | Ktorý zdroj energie je {}? | Aký zdroj energie je {}? | Ktorý NIE JE {}?
+obnoviteľný:veterná energia;slnečná energia;vodná energia;geotermálna energia;biomasa
+neobnoviteľný:čierne uhlie;ropa;zemný plyn;urán;hnedé uhlie
+@s | Čo znečisťuje najmä {}? | Čo sa tým znečisťuje: {}? | -
+vzduch:výfukové plyny;dym z komínov;spaľovanie odpadu
+vodu:splašky;ropné havárie;pracie prostriedky
+pôdu:pesticídy;posypová soľ;priemyselné hnojivá;divoké skládky
+@s | Ktorý chránený druh patrí medzi {}? | Medzi ktoré chránené druhy patrí {}? | Ktorý NEPATRÍ medzi {}?
+rastliny:poniklec slovenský;plesnivec alpínsky;črievičník papučkový;tis obyčajný
+vtáky:orol kráľovský;drop fúzatý;sokol sťahovavý;hlucháň hôrny
+cicavce:kamzík vrchovský tatranský;rys ostrovid;vydra riečna;syseľ pasienkový
+@t farba kontajnera a odpad | Aký odpad patrí do kontajnera s farbou: {}? | Akú farbu má kontajner na {}?
+modrá=papier;žltá=plasty;zelená=sklo;červená=kovy;hnedá=biologický odpad
+@q
+Ktorý plyn najviac prispieva k skleníkovému efektu z ľudskej činnosti?|oxid uhličitý|kyslík|dusík|hélium
+Ktoré látky poškodzovali ozónovú vrstvu?|freóny|cukry|kyslík|vodná para
+Ako dlho sa v prírode rozkladá plastová fľaša?|stovky rokov|jeden týždeň|jeden rok|tri dni
+Koľko stupňov ochrany prírody rozlišuje slovenský zákon?|päť|tri|desať|dva
+# Bunka
+@s | Čo patrí {}? | Ktorej bunke patrí {}? | Čo NEPATRÍ {}?
+len rastlinnej bunke:chloroplast;bunková stena z celulózy;veľká vakuola
+rastlinnej aj živočíšnej bunke:jadro;mitochondria;cytoplazma;cytoplazmatická membrána
+# Ohrozenie prírody
+@t problém a jeho príčina | Čo je hlavnou príčinou javu: {}? | Čo spôsobuje: {}?
+kyslé dažde=spaľovanie uhlia so sírou;úbytok dažďových pralesov=ťažba dreva a premena na polia;otepľovanie podnebia=vypúšťanie skleníkových plynov;úhyn rýb v riekach=vypustenie jedovatých látok do vody;vyhynutie druhov=ničenie prirodzeného prostredia;rozširovanie púští=nadmerné spásanie a výrub;tichý smog v uliciach=výfukové plyny áut;hromadenie plastov v oceánoch=vyhadzovanie obalov do prírody
+@t územie a jeho význam | Čím je známe chránené územie {}? | Ktoré chránené územie spoznáme takto: {}?
+Tatranský národný park=najvyššie pohorie s kamzíkmi a plesami;Slovenský raj=rokliny a vodopády s rebríkmi;Slovenský kras=jaskyne a planiny z vápenca;Pieninský národný park=prielom Dunajca;Poloniny=karpatské bukové pralesy a zubry;Muránska planina=polodivoké kone a lykovec muránsky;Veľká Fatra=tis obyčajný v najväčšom počte v Európe
+@t choroba lesa alebo škodca a jeho pôsobenie | Čo spôsobuje {}? | Ktorý činiteľ pôsobí takto: {}?
+lykožrút smrekový=vyžiera chodbičky pod kôrou smreka;mníška veľkohlavá=húsenice ožierajú listy a ihličie;podpňovka obyčajná=napáda korene a drevo stromov;námraza=láme konáre ťarchou ľadu;víchrica=vyvracia stromy s koreňmi

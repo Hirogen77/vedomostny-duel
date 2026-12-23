@@ -1,0 +1,30 @@
+# Premeny skupenstva a šírenie tepla
+@t premena skupenstva a jej opis | Čo je {}? | Ako sa volá {}?
+topenie=premena tuhej látky na kvapalinu;tuhnutie=premena kvapaliny na tuhú látku;vyparovanie=premena kvapaliny na plyn z jej povrchu;var=premena kvapaliny na plyn v celom objeme;kondenzácia=premena plynu na kvapalinu;sublimácia=premena tuhej látky priamo na plyn;desublimácia=premena plynu priamo na tuhú látku
+@t javy v prírode a príslušná premena skupenstva | Ktorá premena skupenstva spôsobuje {}? | -
+rosu na tráve=kondenzácia;námrazu na oknách=desublimácia;schnutie bielizne=vyparovanie;roztápanie snehu=topenie;zamrznutie rybníka=tuhnutie;zmenšovanie suchého ľadu=sublimácia
+@t látka a jej teplota topenia | Pri akej približnej teplote sa topí {}? | Ktorá látka sa topí pri teplote približne {}?
+ľad=0 °C;olovo=327 °C;železo=1538 °C;hliník=660 °C;cín=232 °C;meď=1085 °C;ortuť=−39 °C;zlato=1064 °C;volfrám=3422 °C
+@s | V ktorom prípade sa šíri teplo {}? | Ako sa šíri teplo v prípade „{}“? | -
+vedením:horúca lyžička v čaji;žehlička na látke;rukoväť panvice
+prúdením:teplý vzduch nad radiátorom;voda ohrievaná v hrnci;vietor od mora
+žiarením:teplo zo Slnka;hriatie pri ohni zboku;infražiarič
+@s | Čo je {}? | Čo je {}? | Čo NIE JE {}?
+tepelný vodič:meď;hliník;železo;striebro
+tepelný izolant:polystyrén;vlna;drevo;korok;vzduch
+@t veličina a jej značka alebo jednotka | Čo patrí k pojmu {}? | -
+teplo=značka Q, jednotka joule;teplota=značka t, jednotka °C;čas=značka t, jednotka sekunda;hmotnostná tepelná kapacita=značka c;hmotnosť=značka m, jednotka kilogram
+@t prístroj a jeho použitie | Čo zisťujeme prístrojom {}? | Ktorým prístrojom zisťujeme {}?
+teplomer=teplotu;vlhkomer=vlhkosť vzduchu;kalorimeter=teplo prijaté alebo odovzdané telesami;zrážkomer=množstvo zrážok;anemometer=rýchlosť vetra;barometer=tlak vzduchu;stopky=uplynutý čas
+@t faktor a jeho vplyv | Čo spôsobí {}? | -
+vyššia teplota kvapaliny=rýchlejšie vyparovanie;nižší tlak vzduchu na horách=nižšiu teplotu varu vody;tlakový hrniec=vyššiu teplotu varu vody;ochladenie vzduchu pod rosný bod=vznik kvapiek vody;posolenie ľadu=topenie pri nižšej teplote;hrubšia vrstva izolácie=menší únik tepla
+@q
+Kto zaviedol teplotnú stupnicu s bodmi 0 a 100 pre vodu?|Anders Celsius|Blaise Pascal|James Watt|Isaac Newton
+Aká staršia jednotka tepla sa používa pri potravinách?|kalória|newton|watt|volt
+Pri akej teplote vrie voda pri normálnom tlaku?|100 °C|90 °C|0 °C|120 °C
+Mení sa teplota ľadu počas topenia?|nie, ostáva 0 °C|áno, stále rastie|áno, klesá|áno, skáče
+Ktorá látka má z uvedených najväčšiu hmotnostnú tepelnú kapacitu?|voda|železo|meď|olovo
+Čo sa deje s časticami látky pri zohrievaní?|pohybujú sa rýchlejšie|zastavia sa|zväčšia sa|zmiznú
+Čo nastane po zmiešaní horúcej a studenej vody?|tepelná rovnováha|sublimácia|destilácia|elektrický prúd
+Ako sa volá látka bez pevnej teploty topenia, napríklad sklo?|amorfná|kryštalická|magnetická|plynná
+Prečo majú okná dve sklá?|vzduch medzi nimi zle vedie teplo|aby boli ťažšie|aby lepšie viedli teplo|aby prepúšťali zvuk

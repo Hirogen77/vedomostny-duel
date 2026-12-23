@@ -1,0 +1,28 @@
+# Slovné druhy na úvod
+@s | Ktoré slovo je {}? | Ktorým slovným druhom je slovo „{}“? | Ktoré slovo NIE JE {}?
+podstatné meno:strom;učiteľ;radosť;škola;mesto;pes;jeseň;kniha;kamarát;slnko
+prídavné meno:zelený;veselý;otcov;vysoký;drevený;sladký;malý;letný;mamin;ostrý
+zámeno:ja;ty;my;vy;ona;oni;ono
+číslovka:päť;tretí;desať;prvý;dvadsať;siedmy;sto
+sloveso:čítať;beží;spieva;plávame;napísal;skáče;varí;kreslíš;rástla;sedí
+@s | Ktoré slovo je {}? | - | Ktoré slovo NIE JE {}?
+vlastné podstatné meno (píšeme ho s veľkým písmenom):Dunaj;Košice;Zuzana;Slovensko;Kriváň;Orava;Dunčo;Novákovci
+všeobecné podstatné meno:rieka;mesto;dievča;krajina;vrch;sused;pes;ulica
+# Príbuzné slová
+@t slovo a jeho príbuzné slovo | Ktoré slovo je príbuzné so slovom „{}“? | -
+les=horár;ryba=rybník;učiť=učebnica;voda=vodník;hora=horský;chlieb=chlebník;škola=školník;snehuliak=snežiť;písať=pisár;kniha=knižnica;zub=zubár;hrad=hradný;stôl=stolár;liek=lekáreň;med=medovník;zima=zimník;deň=denník;ruka=rukavica;noha=nohavice;hlava=hlavička;svet=svetový;more=morský;ovca=ovčiar;kvet=kvetináč;mlyn=mlynár;farba=farbička;letieť=lietadlo;hrať=hračka
+@t vybrané slovo a jeho význam | Čo znamená slovo „{}“? | Ktoré slovo znamená „{}“?
+pytliak=človek, ktorý nedovolene loví zver;pýcha=namyslenosť;strýko=otcov brat;kryha=veľký kus ľadu;sypký=taký, čo sa ľahko sype;vyžla=plemeno poľovného psa;vydra=vodná šelma s hustou srsťou;žmýkať=vytláčať vodu z bielizne;šmykľavka=hladký ľad na šmýkanie;syseľ=malý hlodavec žijúci v poli;sychravý=vlhký a chladný;bylina=rastlina s mäkkou stonkou;prezývka=vymyslené meno človeka;bryndza=slovenský ovčí syr;rýľ=náradie na kopanie zeme;korýtko=nádoba na kŕmenie zvierat;dobytok=kravy, voly a teľatá;kopyto=tvrdý koniec nohy koňa;výr=veľká sova;pýr=burina s dlhým podzemkom;trysk=najrýchlejší beh koňa;sýkorka=malý spevavý vták;osýpky=nákazlivá choroba s vyrážkami;rytier=jazdec v brnení;mýto=poplatok za použitie cesty;býk=samec kravy;bystrý=rýchlo chápajúci;pysk=ústa zvieraťa;kobyla=samica koňa
+# Ľudová slovesnosť
+@t začiatok a koniec príslovia | Doplňte príslovie: {} … | Ako sa začína príslovie, ktoré sa končí: … {}?
+Bez práce=nie sú koláče;Kto druhému jamu kope=sám do nej padá;Ranné vtáča=ďalej doskáče;Dobrá rada=nad zlato;Jablko nepadá=ďaleko od stromu;Tichá voda=brehy myje;Aký otec=taký syn;Komu sa nelení=tomu sa zelení;Lepší vrabec v hrsti=ako holub na streche;Lož má=krátke nohy;Darovanému koňovi=na zuby nepozeraj;Kto hľadá=nájde;Trpezlivosť=ruže prináša;Čo sa za mladi naučíš=na starosť akoby si našiel;Dvakrát meraj=raz strihaj;Kde sa dvaja bijú=tretí víťazí;V núdzi=poznáš priateľa;Kto neskoro chodí=sám sebe škodí;Všade dobre=doma najlepšie;Remeslo má=zlaté dno
+@t začiatok a koniec pranostiky | Doplňte pranostiku: {} … | -
+Katarína na ľade=Vianoce na blate;Marec=poberaj sa, starec;Lucia=noci upíja;Na Gregora=idú ľady do mora;Medardova kvapka=štyridsať dní kvapká;Studený máj=v stodole raj;Na Nový rok=o slepačí krok;Na Tri krále=o krok ďalej;Na Hromnice=o hodinu viacej;Svätý Martin=na bielom koni prichádza
+@q
+Ako sa volá krátky ľudový výrok, ktorý predpovedá počasie?|pranostika|hádanka|bájka|rým
+Ako sa volá ľudové ponaučenie „Bez práce nie sú koláče“?|príslovie|pranostika|vyčítanka|povesť
+Čo je próza?|text písaný súvisle v odsekoch|text písaný vo veršoch|text písaný v notách|text bez viet
+Čo je poézia?|text písaný vo veršoch|text písaný v odsekoch|návod na použitie|zoznam slov
+Čím sa začína nová časť prozaického textu?|odsekom|rýmom|obrázkom|číslom
+Kde hľadáme telefónne čísla podľa abecedy?|v telefónnom zozname|v atlase|v šlabikári|v spevníku
+Ako je usporiadaný slovník?|podľa abecedy|podľa farby|podľa dĺžky slov|podľa roka

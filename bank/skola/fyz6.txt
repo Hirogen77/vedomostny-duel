@@ -1,0 +1,29 @@
+# Vlastnosti látok a telies
+@t veličina a jej značka | Akou značkou označujeme veličinu {}? | Ktorú veličinu označujeme značkou {}?
+hmotnosť=m;objem=V;hustota=ρ;dĺžka=d
+@t veličina a jej jednotka | V akej jednotke udávame veličinu {}? | -
+hmotnosť=kilogram;objem=liter;dĺžka=meter;hustota=gram na centimeter kubický
+@t meradlo a čo ním meriame | Čo meriame pomôckou {}? | Čím odmeriame {}?
+odmerný valec=objem kvapaliny;rovnoramenné váhy=hmotnosť telesa;zvinovací meter=dĺžku stola;posuvné meradlo=presnú hrúbku súčiastky;hustomer=hustotu kvapaliny;kuchynské váhy=hmotnosť múky;stopky=trvanie behu;teplomer=teplotu vzduchu
+@s | Ktorá vlastnosť patrí {}? | Komu patrí vlastnosť: {}? | -
+len plynom:rozpínavosť;stlačiteľnosť
+len kvapalinám:vytvárajú vodorovnú voľnú hladinu;majú stály objem a menia tvar podľa nádoby
+pevným telesám:majú stály tvar;môžu byť krehké alebo pružné
+kvapalinám aj plynom:tekutosť;prúdia potrubím
+@s | Čo je {}? | Čo je {}? | Čo NIE JE {}?
+látka:železo;voda;vzduch;drevo;sklo;guma
+teleso:klinec;kvapka;bublina;stolička;pohár;lopta
+@t zariadenie alebo jav a využitá vlastnosť látky | Ktorú vlastnosť využíva {}? | -
+hydraulický zdvihák=nestlačiteľnosť kvapaliny;nafúknutá pneumatika=stlačiteľnosť plynu;vodováha=vodorovnosť hladiny;vodovod=tekutosť kvapaliny;trampolína=pružnosť;rozprašovač voňavky=deliteľnosť kvapaliny;brúsenie skla diamantom=tvrdosť
+@t látka a jej približná hustota | Akú približnú hustotu má {}? | Ktorá látka má hustotu približne {}?
+voda=1 g/cm³;zlato=19,3 g/cm³;železo=7,9 g/cm³;hliník=2,7 g/cm³;olovo=11,3 g/cm³;ľad=0,92 g/cm³;ortuť=13,6 g/cm³;korok=0,2 g/cm³;meď=8,9 g/cm³;striebro=10,5 g/cm³;benzín=0,7 g/cm³;med=1,4 g/cm³;platina=21,5 g/cm³
+@q
+Kto objavil, že tlak v uzavretej kvapaline sa prenáša rovnako všetkými smermi?|Blaise Pascal|Isaac Newton|Archimedes|Galileo Galilei
+Ako vypočítame hustotu?|hmotnosť delíme objemom|objem delíme hmotnosťou|hmotnosť násobíme objemom|hmotnosť sčítame s objemom
+Ktoré teleso vo vode pláva?|s hustotou menšou ako voda|s hustotou väčšou ako voda|každé ťažké|každé kovové
+Prečo ľad pláva na vode?|má menšiu hustotu|je studený|je biely|má väčšiu hmotnosť
+Prečo sa balón plnený héliom vznáša?|hélium má menšiu hustotu ako vzduch|hélium je ťažšie|balón nemá hmotnosť|vzduch ho priťahuje
+Koľko cm³ je 1 ml?|1|10|100|1000
+Ako sa volá nastavenie stupnice meradla podľa známych hodnôt?|kalibrácia|destilácia|kondenzácia|filtrácia
+Kedy sa teleso vo vode vznáša?|keď má rovnakú hustotu ako voda|keď je z kovu|keď je duté|keď má väčšiu hustotu
+Kto podľa legendy zvolal Heuréka pri skúmaní plávania telies?|Archimedes|Pascal|Kopernik|Celsius

@@ -1,0 +1,142 @@
+@kat Zemepis
+@t capital | Ktoré mesto je hlavným mestom štátu {}? | Ktorého štátu je hlavným mestom {}?
+@s
+Albánsko=Tirana;Andorra=Andorra la Vella;Belgicko=Brusel;Bielorusko=Minsk;Bosna a Hercegovina=Sarajevo;Bulharsko=Sofia;Čierna Hora=Podgorica;Česko=Praha;Dánsko=Kodaň;Estónsko=Tallinn;Fínsko=Helsinki;Francúzsko=Paríž;Grécko=Atény;Holandsko=Amsterdam;Chorvátsko=Záhreb;Írsko=Dublin;Island=Reykjavík;Kosovo=Priština;Lichtenštajnsko=Vaduz;Litva=Vilnius;Lotyšsko=Riga;Luxembursko=Luxemburg;Maďarsko=Budapešť;Malta=Valletta;Moldavsko=Kišiňov;Nemecko=Berlín;Nórsko=Oslo;Poľsko=Varšava;Portugalsko=Lisabon;Rakúsko=Viedeň;Rumunsko=Bukurešť;Rusko=Moskva;Severné Macedónsko=Skopje;Slovinsko=Ľubľana;Spojené kráľovstvo=Londýn;Srbsko=Belehrad;Španielsko=Madrid;Švajčiarsko=Bern;Švédsko=Štokholm;Taliansko=Rím;Ukrajina=Kyjev;Cyprus=Nikózia
+@s
+Afganistan=Kábul;Arménsko=Jerevan;Azerbajdžan=Baku;Bahrajn=Manáma;Bangladéš=Dháka;Bhután=Thimphu;Brunej=Bandar Seri Begawan;Čína=Peking;Filipíny=Manila;Gruzínsko=Tbilisi;India=Naí Dillí;Indonézia=Jakarta;Irak=Bagdad;Irán=Teherán;Japonsko=Tokio;Jemen=Saná;Jordánsko=Ammán;Južná Kórea=Soul;Kambodža=Phnompenh;Katar=Dauha;Kazachstan=Astana;Kirgizsko=Biškek;Kuvajt=Kuvajt;Laos=Vientiane;Libanon=Bejrút;Malajzia=Kuala Lumpur;Maldivy=Male;Mjanmarsko=Neipyijto;Mongolsko=Ulanbátar;Nepál=Káthmandu;Omán=Maskat;Pakistan=Islamabad;Saudská Arábia=Rijád;Severná Kórea=Pchjongjang;Spojené arabské emiráty=Abú Zabí;Sýria=Damask;Tadžikistan=Dušanbe;Thajsko=Bangkok;Turecko=Ankara;Turkménsko=Ašchabad;Uzbekistan=Taškent;Vietnam=Hanoj;Východný Timor=Dili
+@s
+Alžírsko=Alžír;Angola=Luanda;Benin=Porto-Novo;Botswana=Gaborone;Burkina Faso=Ouagadougou;Burundi=Gitega;Čad=N’Djamena;Demokratická republika Kongo=Kinshasa;Džibutsko=Džibuti;Egypt=Káhira;Eritrea=Asmara;Eswatini=Mbabane;Etiópia=Addis Abeba;Gabon=Libreville;Gambia=Banjul;Ghana=Akkra;Guinea=Conakry;Guinea-Bissau=Bissau;Kamerun=Yaoundé;Kapverdy=Praia;Keňa=Nairobi;Komory=Moroni;Konžská republika=Brazzaville;Lesotho=Maseru;Libéria=Monrovia;Líbya=Tripolis;Madagaskar=Antananarivo;Malawi=Lilongwe;Mali=Bamako;Maroko=Rabat;Maurícius=Port Louis;Mauritánia=Nouakchott;Mozambik=Maputo;Namíbia=Windhoek;Niger=Niamey;Nigéria=Abuja;Pobrežie Slonoviny=Yamoussoukro;Rovníková Guinea=Malabo;Rwanda=Kigali;Senegal=Dakar;Seychely=Victoria;Sierra Leone=Freetown;Somálsko=Mogadišo;Stredoafrická republika=Bangui;Sudán=Chartúm;Južný Sudán=Juba;Tanzánia=Dodoma;Togo=Lomé;Tunisko=Tunis;Uganda=Kampala;Zambia=Lusaka;Zimbabwe=Harare
+@s
+Antigua a Barbuda=Saint John’s;Argentína=Buenos Aires;Bahamy=Nassau;Barbados=Bridgetown;Belize=Belmopan;Bolívia=Sucre;Brazília=Brazília;Čile=Santiago;Dominikánska republika=Santo Domingo;Ekvádor=Quito;Grenada=Saint George’s;Guatemala=Guatemala;Guyana=Georgetown;Haiti=Port-au-Prince;Honduras=Tegucigalpa;Jamajka=Kingston;Kanada=Ottawa;Kolumbia=Bogotá;Kostarika=San José;Kuba=Havana;Mexiko=Mexiko;Nikaragua=Managua;Panama=Panama;Paraguaj=Asunción;Peru=Lima;Salvádor=San Salvador;Spojené štáty americké=Washington;Surinam=Paramaribo;Svätá Lucia=Castries;Trinidad a Tobago=Port of Spain;Uruguaj=Montevideo;Venezuela=Caracas
+@s
+Austrália=Canberra;Fidži=Suva;Nový Zéland=Wellington;Papua-Nová Guinea=Port Moresby;Samoa=Apia;Šalamúnove ostrovy=Honiara;Tonga=Nuku’alofa;Vanuatu=Port Vila;Tuvalu=Funafuti;Palau=Ngerulmud
+@t city | V ktorom štáte leží mesto {}? | -
+@s
+Barcelona=Španielsko;Sevilla=Španielsko;Valencia=Španielsko;Zaragoza=Španielsko;Málaga=Španielsko;Bilbao=Španielsko;Granada=Španielsko;Toledo=Španielsko;Porto=Portugalsko;Coimbra=Portugalsko;Braga=Portugalsko;Faro=Portugalsko;Lyon=Francúzsko;Marseille=Francúzsko;Bordeaux=Francúzsko;Toulouse=Francúzsko;Nice=Francúzsko;Štrasburg=Francúzsko;Nantes=Francúzsko;Lille=Francúzsko;Avignon=Francúzsko;Antverpy=Belgicko;Gent=Belgicko;Bruggy=Belgicko;Liège=Belgicko;Rotterdam=Holandsko;Haag=Holandsko;Utrecht=Holandsko;Eindhoven=Holandsko;Maastricht=Holandsko;Mníchov=Nemecko;Hamburg=Nemecko;Kolín nad Rýnom=Nemecko;Frankfurt nad Mohanom=Nemecko;Stuttgart=Nemecko;Drážďany=Nemecko;Lipsko=Nemecko;Norimberg=Nemecko;Brémy=Nemecko;Hannover=Nemecko;Dortmund=Nemecko;Salzburg=Rakúsko;Innsbruck=Rakúsko;Graz=Rakúsko;Linz=Rakúsko;Klagenfurt=Rakúsko;Ženeva=Švajčiarsko;Zürich=Švajčiarsko;Bazilej=Švajčiarsko;Lausanne=Švajčiarsko;Lugano=Švajčiarsko;Miláno=Taliansko;Neapol=Taliansko;Turín=Taliansko;Benátky=Taliansko;Florencia=Taliansko;Janov=Taliansko;Bologna=Taliansko;Palermo=Taliansko;Verona=Taliansko;Pisa=Taliansko;Bari=Taliansko;Terst=Taliansko;Split=Chorvátsko;Dubrovník=Chorvátsko;Rijeka=Chorvátsko;Zadar=Chorvátsko;Pula=Chorvátsko;Osijek=Chorvátsko;Maribor=Slovinsko;Koper=Slovinsko;Mostar=Bosna a Hercegovina;Banja Luka=Bosna a Hercegovina;Novi Sad=Srbsko;Niš=Srbsko;Budva=Čierna Hora;Kotor=Čierna Hora;Drač=Albánsko;Ochrid=Severné Macedónsko;Solún=Grécko;Patras=Grécko;Pireus=Grécko;Varna=Bulharsko;Burgas=Bulharsko;Plovdiv=Bulharsko;Kluž=Rumunsko;Brašov=Rumunsko;Temešvár=Rumunsko;Konstanca=Rumunsko;Sibiu=Rumunsko;Segedín=Maďarsko;Debrecín=Maďarsko;Miškovec=Maďarsko;Pécs=Maďarsko;Eger=Maďarsko;Győr=Maďarsko;Krakov=Poľsko;Gdansk=Poľsko;Vroclav=Poľsko;Poznaň=Poľsko;Lodž=Poľsko;Katovice=Poľsko;Štetín=Poľsko;Ľvov=Ukrajina;Odesa=Ukrajina;Charkov=Ukrajina;Dnipro=Ukrajina;Užhorod=Ukrajina;Petrohrad=Rusko;Novosibirsk=Rusko;Vladivostok=Rusko;Kazaň=Rusko;Soči=Rusko;Murmansk=Rusko;Brest=Bielorusko;Homeľ=Bielorusko;Kaunas=Litva;Klaipėda=Litva;Daugavpils=Lotyšsko;Tartu=Estónsko;Turku=Fínsko;Tampere=Fínsko;Rovaniemi=Fínsko;Göteborg=Švédsko;Malmö=Švédsko;Uppsala=Švédsko;Bergen=Nórsko;Trondheim=Nórsko;Tromsø=Nórsko;Stavanger=Nórsko;Aarhus=Dánsko;Odense=Dánsko;Aalborg=Dánsko;Cork=Írsko;Galway=Írsko;Limerick=Írsko;Manchester=Spojené kráľovstvo;Liverpool=Spojené kráľovstvo;Edinburgh=Spojené kráľovstvo;Glasgow=Spojené kráľovstvo;Cardiff=Spojené kráľovstvo;Belfast=Spojené kráľovstvo;Limassol=Cyprus;Brno=Česko;Ostrava=Česko;Plzeň=Česko;Olomouc=Česko
+@s
+Istanbul=Turecko;Izmir=Turecko;Antalya=Turecko;Haifa=Izrael;Tel Aviv=Izrael;Ejlat=Izrael;Aleppo=Sýria;Homs=Sýria;Basra=Irak;Mosul=Irak;Isfahán=Irán;Širáz=Irán;Mašhad=Irán;Džidda=Saudská Arábia;Mekka=Saudská Arábia;Medina=Saudská Arábia;Dubaj=Spojené arabské emiráty;Šárdža=Spojené arabské emiráty;Aden=Jemen;Karáčí=Pakistan;Láhaur=Pakistan;Péšávar=Pakistan;Bombaj=India;Kalkata=India;Bengalúru=India;Čennaí=India;Haidarábád=India;Džajpur=India;Čattagám=Bangladéš;Kandahár=Afganistan;Herát=Afganistan;Almaty=Kazachstan;Samarkand=Uzbekistan;Buchara=Uzbekistan;Batumi=Gruzínsko;Kutaisi=Gruzínsko;Šanghaj=Čína;Kanton=Čína;Šen-čen=Čína;Wu-chan=Čína;Nanking=Čína;Osaka=Japonsko;Kjóto=Japonsko;Hirošima=Japonsko;Nagasaki=Japonsko;Sapporo=Japonsko;Nagoja=Japonsko;Jokohama=Japonsko;Kobe=Japonsko;Pusan=Južná Kórea;Inčchon=Južná Kórea;Čiang Mai=Thajsko;Pattaya=Thajsko;Hočiminovo Mesto=Vietnam;Da Nang=Vietnam;Haiphong=Vietnam;Rangún=Mjanmarsko;Mandalaj=Mjanmarsko;Surabaja=Indonézia;Bandung=Indonézia;Denpasar=Indonézia;Cebu=Filipíny;Davao=Filipíny;Pokhara=Nepál;Akaba=Jordánsko;Luang Prabang=Laos;Siem Reap=Kambodža;George Town (Penang)=Malajzia
+@s
+Alexandria=Egypt;Luxor=Egypt;Asuán=Egypt;Hurghada=Egypt;Casablanca=Maroko;Marrákeš=Maroko;Fez=Maroko;Agadir=Maroko;Tanger=Maroko;Oran=Alžírsko;Constantine=Alžírsko;Benghází=Líbya;Sfax=Tunisko;Sousse=Tunisko;Lagos=Nigéria;Kano=Nigéria;Ibadan=Nigéria;Abidžan=Pobrežie Slonoviny;Kumasi=Ghana;Timbuktu=Mali;Douala=Kamerun;Lubumbashi=Demokratická republika Kongo;Goma=Demokratická republika Kongo;Mombasa=Keňa;Kisumu=Keňa;Dar es Salaam=Tanzánia;Arusha=Tanzánia;Zanzibar=Tanzánia;Entebbe=Uganda;Kapské Mesto=Južná Afrika;Johannesburg=Južná Afrika;Durban=Južná Afrika;Pretória=Južná Afrika;Bulawayo=Zimbabwe;Livingstone=Zambia;Swakopmund=Namíbia;Omdurman=Sudán;Port Sudan=Sudán;Beira=Mozambik
+@s
+New York=USA;Los Angeles=USA;Chicago=USA;Houston=USA;Miami=USA;Seattle=USA;Boston=USA;Toronto=Kanada;Montreal=Kanada;Vancouver=Kanada;Calgary=Kanada;Edmonton=Kanada;Winnipeg=Kanada;Quebec=Kanada;Guadalajara=Mexiko;Monterrey=Mexiko;Cancún=Mexiko;Tijuana=Mexiko;Acapulco=Mexiko;São Paulo=Brazília;Rio de Janeiro=Brazília;Salvador=Brazília;Recife=Brazília;Manaus=Brazília;Porto Alegre=Brazília;Curitiba=Brazília;Fortaleza=Brazília;Belo Horizonte=Brazília;Rosario=Argentína;Córdoba (Južná Amerika)=Argentína;Mendoza=Argentína;Ushuaia=Argentína;Mar del Plata=Argentína;Valparaíso=Čile;Punta Arenas=Čile;Antofagasta=Čile;Medellín=Kolumbia;Cali=Kolumbia;Cartagena (Amerika)=Kolumbia;Barranquilla=Kolumbia;Maracaibo=Venezuela;Guayaquil=Ekvádor;Cuenca (Amerika)=Ekvádor;Arequipa=Peru;Cusco=Peru;La Paz=Bolívia;Santa Cruz de la Sierra=Bolívia;Santiago de Cuba=Kuba;Varadero=Kuba;Montego Bay=Jamajka;Punta Cana=Dominikánska republika;Ciudad del Este=Paraguaj
+@s
+Sydney=Austrália;Melbourne=Austrália;Perth=Austrália;Brisbane=Austrália;Adelaide=Austrália;Darwin=Austrália;Cairns=Austrália;Hobart=Austrália;Auckland=Nový Zéland;Christchurch=Nový Zéland;Dunedin=Nový Zéland;Queenstown=Nový Zéland;Nadi=Fidži;Lae=Papua-Nová Guinea
+@t usstate | Ktoré mesto je hlavným mestom amerického štátu {}? | Ktorého štátu USA je hlavným mestom {}?
+Alabama=Montgomery;Aljaška=Juneau;Arizona=Phoenix;Arkansas=Little Rock;Colorado=Denver;Connecticut=Hartford;Delaware=Dover;Florida=Tallahassee;Georgia=Atlanta;Havaj=Honolulu;Idaho=Boise;Illinois=Springfield;Indiana=Indianapolis;Iowa=Des Moines;Kalifornia=Sacramento;Kansas=Topeka;Kentucky=Frankfort;Louisiana=Baton Rouge;Maine=Augusta;Maryland=Annapolis;Massachusetts=Boston;Michigan=Lansing;Minnesota=Saint Paul;Mississippi=Jackson;Missouri=Jefferson City;Montana=Helena;Nebraska=Lincoln;Nevada=Carson City;New Hampshire=Concord;New Jersey=Trenton;New York=Albany;Nové Mexiko=Santa Fe;Ohio=Columbus;Oklahoma=Oklahoma City;Oregon=Salem;Pensylvánia=Harrisburg;Rhode Island=Providence;Severná Dakota=Bismarck;Severná Karolína=Raleigh;Tennessee=Nashville;Texas=Austin;Utah=Salt Lake City;Vermont=Montpelier;Virgínia=Richmond;Washington=Olympia;Wisconsin=Madison;Wyoming=Cheyenne;Západná Virgínia=Charleston
+@t uscity | V ktorom štáte USA leží mesto {}? | -
+Los Angeles=Kalifornia;San Francisco=Kalifornia;San Diego=Kalifornia;Las Vegas=Nevada;Reno=Nevada;Chicago=Illinois;Houston=Texas;Dallas=Texas;San Antonio=Texas;El Paso=Texas;Miami=Florida;Orlando=Florida;Tampa=Florida;Detroit=Michigan;Philadelphia=Pensylvánia;Pittsburgh=Pensylvánia;Seattle=Washington;New Orleans=Louisiana;Milwaukee=Wisconsin;Minneapolis=Minnesota;Memphis=Tennessee;Baltimore=Maryland;Cleveland=Ohio;Cincinnati=Ohio;Omaha=Nebraska;Buffalo=New York;Anchorage=Aljaška;Tucson=Arizona;Albuquerque=Nové Mexiko;Tulsa=Oklahoma;Wichita=Kansas;Savannah=Georgia;Charlotte=Severná Karolína;Birmingham=Alabama;Fargo=Severná Dakota;Portland (na západnom pobreží)=Oregon;Louisville=Kentucky;St. Louis=Missouri;Newark=New Jersey;Burlington=Vermont
+@t currency | Akou menou sa platí v štáte {}? | V ktorom štáte sa platí menou {}?
+Maďarsko=forint;Poľsko=zlotý;Rumunsko=leu;Ukrajina=hrivna;Rusko=rubeľ;Turecko=líra;Albánsko=lek;Severné Macedónsko=denár;Japonsko=jen;Čína=jüan;Južná Kórea=won;India=rupia;Thajsko=baht;Vietnam=dong;Izrael=šekel;Gruzínsko=lari;Arménsko=dram;Azerbajdžan=manat;Kazachstan=tenge;Mongolsko=tugrik;Bangladéš=taka;Laos=kip;Kambodža=riel;Mjanmarsko=kjat;Malajzia=ringgit;Irán=rial;Saudská Arábia=rijál;Uzbekistan=sum;Južná Afrika=rand;Nigéria=naira;Ghana=cedi;Etiópia=birr;Zambia=kwacha;Botswana=pula;Angola=kwanza;Mozambik=metical;Maroko=dirham;Alžírsko=dinár;Egypt=egyptská libra;Mauritánia=ukíja;Gambia=dalasi;Brazília=real;Peru=sol;Venezuela=bolívar;Bolívia=boliviano;Paraguaj=guaraní;Kostarika=colón;Guatemala=quetzal;Honduras=lempira;Haiti=gourde;Panama=balboa;Švajčiarsko=frank;Mexiko=peso;Tonga=paʻanga;Samoa=tala;Vanuatu=vatu;Bhután=ngultrum;Afganistan=afgani;Tadžikistan=somoni;Maldivy=rufia;Lesotho=loti
+@t oldcur | Akou menou sa platilo v štáte {} pred zavedením eura? | V ktorom štáte sa pred eurom platilo menou {}?
+Nemecko=marka;Rakúsko=šiling;Taliansko=líra;Grécko=drachma;Španielsko=peseta;Portugalsko=escudo;Holandsko=gulden;Slovinsko=toliar;Lotyšsko=lat;Litva=litas;Chorvátsko=kuna;Slovensko=koruna;Írsko=libra;Bulharsko=lev
+@t river | Do ktorého mora, oceánu alebo jazera ústi rieka {}? | -
+Dunaj=Čierne more;Dneper=Čierne more;Dnester=Čierne more;Volga=Kaspické more;Ural=Kaspické more;Don=Azovské more;Rýn=Severné more;Labe=Severné more;Temža=Severné more;Visla=Baltské more;Odra=Baltské more;Neva=Baltské more;Níl=Stredozemné more;Ebro=Stredozemné more;Rhôna=Stredozemné more;Pád=Jadranské more;Neretva=Jadranské more;Seina=Lamanšský prieliv;Tajo=Atlantický oceán;Loira=Atlantický oceán;Amazonka=Atlantický oceán;Kongo=Atlantický oceán;Ob=Severný ľadový oceán;Jenisej=Severný ľadový oceán;Lena=Severný ľadový oceán;Mississippi=Mexický záliv;Rio Grande=Mexický záliv;Zambezi=Indický oceán;Ganga=Bengálsky záliv;Indus=Arabské more;Mekong=Juhočínske more;Jordán=Mŕtve more;Jang-c’-ťiang=Východočínske more;Murray=Indický oceán;Eufrat=Perzský záliv
+@t rivercity | Cez ktoré z týchto miest preteká rieka {}? | Ktorá rieka preteká mestom {}?
+Seina=Paríž;Temža=Londýn;Tiber=Rím;Vltava=Praha;Spréva=Berlín;Visla=Varšava;Labe=Drážďany;Isar=Mníchov;Neva=Petrohrad;Tajo=Lisabon;Guadalquivir=Sevilla;Arno=Florencia;Rýn=Kolín nad Rýnom;Mohan=Frankfurt;Dneper=Kyjev;Níl=Káhira;Tigris=Bagdad;Čao Phraya=Bangkok;Hudson=New York;Potomac=Washington;Moskva=Moskva;Dunaj=Budapešť;Miljacka=Sarajevo;Ľubľanica=Ľubľana;Liffey=Dublin;Manzanares=Madrid;Svratka=Brno;Salzach=Salzburg;Inn=Innsbruck;Mur=Graz;Garonna=Bordeaux;Avon=Bristol;Neretva=Mostar;Jarra=Melbourne;Mersey=Liverpool;Clyde=Glasgow;Adiža=Verona
+@t peak | V ktorom štáte sa nachádza vrch {}? | Ktorý vrch je najvyšším vrchom štátu {}?
+Mont Blanc=Francúzsko;Grossglockner=Rakúsko;Zugspitze=Nemecko;Sněžka=Česko;Triglav=Slovinsko;Rysy=Poľsko;Kékes=Maďarsko;Moldoveanu=Rumunsko;Musala=Bulharsko;Olymp=Grécko;Hoverla=Ukrajina;Elbrus=Rusko;Teide=Španielsko;Dufourspitze=Švajčiarsko;Galdhøpiggen=Nórsko;Kebnekaise=Švédsko;Ben Nevis=Spojené kráľovstvo;Carrauntoohil=Írsko;Dinara=Chorvátsko;Ararat=Turecko;Damavand=Irán;Fudži=Japonsko;K2=Pakistan;Kilimandžáro=Tanzánia;Mount Kenya=Keňa;Džabal Tubkal=Maroko;Ras Dašen=Etiópia;Aconcagua=Argentína;Huascarán=Peru;Ojos del Salado=Čile;Chimborazo=Ekvádor;Citlaltépetl=Mexiko;Denali=USA;Mount Logan=Kanada;Aoraki (Mount Cook)=Nový Zéland;Mount Kosciuszko=Austrália;Hvannadalshnúkur=Island;Kinabalu=Malajzia;Doi Inthanon=Thajsko;Phan Si Pan=Vietnam;Troodos (Olympos)=Cyprus
+@t island | Ktorému štátu patrí ostrov {}? | Ktorý z týchto ostrovov patrí štátu {}?
+Sicília=Taliansko;Sardínia=Taliansko;Capri=Taliansko;Korzika=Francúzsko;Réunion=Francúzsko;Martinik=Francúzsko;Kréta=Grécko;Rodos=Grécko;Korfu=Grécko;Santorini=Grécko;Malorka=Španielsko;Ibiza=Španielsko;Tenerife=Španielsko;Fuerteventura=Španielsko;Madeira=Portugalsko;Grónsko=Dánsko;Bornholm=Dánsko;Gotland=Švédsko;Öland=Švédsko;Rujana=Nemecko;Sylt=Nemecko;Krk=Chorvátsko;Hvar=Chorvátsko;Brač=Chorvátsko;Saaremaa=Estónsko;Honšú=Japonsko;Hokkaidó=Japonsko;Okinawa=Japonsko;Bali=Indonézia;Jáva=Indonézia;Sumatra=Indonézia;Phuket=Thajsko;Koh Samui=Thajsko;Tasmánia=Austrália;Luzon=Filipíny;Mindanao=Filipíny;Veľkonočný ostrov=Čile;Galapágy=Ekvádor;Baffinov ostrov=Kanada;Newfoundland=Kanada;Oahu=USA;Maui=USA;Sachalin=Rusko;Nová zem=Rusko;Džerba=Tunisko;Zanzibar=Tanzánia;Špicbergy=Nórsko;Lofoty=Nórsko;Alandy=Fínsko;Čedžu=Južná Kórea;Chaj-nan=Čína
+@t strait | Čo oddeľuje {}? | -
+Gibraltársky prieliv=Európu a Afriku;Beringov prieliv=Áziu a Severnú Ameriku;Lamanšský prieliv=Veľkú Britániu a Francúzsko;Bospor=európsku a ázijskú časť Istanbulu;Messinský prieliv=Sicíliu a pevninské Taliansko;Cookov prieliv=Severný a Južný ostrov Nového Zélandu;Bassov prieliv=Tasmániu a pevninskú Austráliu;Malacký prieliv=Sumatru a Malajský polostrov;Magalhãesov prieliv=Ohňovú zem a juhoamerickú pevninu;Mozambický prieliv=Madagaskar a africkú pevninu;Øresund=Dánsko a Švédsko;Bonifácky prieliv=Korziku a Sardíniu;Otrantský prieliv=Taliansko a Albánsko;Suezský prieplav=Afriku a Sinajský polostrov
+@t lake | V ktorom štáte leží jazero {}? | Ktoré z týchto jazier leží v štáte {}?
+Balaton=Maďarsko;Bajkal=Rusko;Ladožské jazero=Rusko;Lago di Garda=Taliansko;Lago di Como=Taliansko;Bled=Slovinsko;Bohinj=Slovinsko;Loch Ness=Spojené kráľovstvo;Windermere=Spojené kráľovstvo;Vänern=Švédsko;Saimaa=Fínsko;Inari=Fínsko;Plitvické jazerá=Chorvátsko;Hallstattské jazero=Rakúsko;Wörthersee=Rakúsko;Chiemsee=Nemecko;Mývatn=Island;Van=Turecko;Tana=Etiópia;Great Salt Lake=USA;Tahoe=USA;Crater Lake=USA;Eyrovo jazero=Austrália;Taupo=Nový Zéland;Issyk-kuľ=Kirgizsko;Nikaragujské jazero=Nikaragua;Maracaibo=Venezuela;Balchaš=Kazachstan;Lago Trasimeno=Taliansko;Śniardwy=Poľsko;Máchovo jazero=Česko;Toba=Indonézia;Louise=Kanada;Veľké medvedie jazero=Kanada
+@t waterfall | V ktorom štáte sa nachádza {}? | -
+Angelov vodopád=Venezuela;vodopád Gullfoss=Island;vodopád Skógafoss=Island;vodopád Tugela=Južná Afrika;vodopády Krka=Chorvátsko;Yosemitský vodopád=USA;Rýnsky vodopád=Švajčiarsko;vodopády Krimml=Rakúsko;vodopád Kaieteur=Guyana;Sutherlandov vodopád=Nový Zéland;vodopád Savica=Slovinsko;púšť Atacama=Čile;púšť Mojave=USA;púšť Negev=Izrael;púšť Taklamakan=Čína;púšť Karakum=Turkménsko;Gibsonova púšť=Austrália;Simpsonova púšť=Austrália;púšť Namib=Namíbia;Yellowstonský národný park=USA;národný park Banff=Kanada;národný park Serengeti=Tanzánia;Krugerov národný park=Južná Afrika;národný park Kakadu=Austrália;národný park Triglav=Slovinsko;národný park Torres del Paine=Čile;národný park Doñana=Španielsko;národný park Chobe=Botswana;národný park Etosha=Namíbia;národný park Masai Mara=Keňa;národný park Komodo=Indonézia;národný park Sagarmatha=Nepál;národný park Durmitor=Čierna Hora;národný park České Švajčiarsko=Česko
+@t volcano | V ktorom štáte sa nachádza sopka {}? | -
+Etna=Taliansko;Vezuv=Taliansko;Stromboli=Taliansko;Hekla=Island;Eyjafjallajökull=Island;Katla=Island;Krakatoa=Indonézia;Tambora=Indonézia;Merapi=Indonézia;Pinatubo=Filipíny;Mayon=Filipíny;Mauna Loa=USA;Kilauea=USA;Mount St. Helens=USA;Popocatépetl=Mexiko;Paricutín=Mexiko;Cotopaxi=Ekvádor;Nevado del Ruiz=Kolumbia;Nyiragongo=Demokratická republika Kongo;Erta Ale=Etiópia;Kľučevskaja sopka=Rusko;Arenal=Kostarika;Villarrica=Čile;Mount Erebus=Antarktída;Ruapehu=Nový Zéland;Sakuradžima=Japonsko;El Misti=Peru
+@t language | Aký je najpoužívanejší úradný jazyk v štáte {}? | -
+Brazília=portugalčina;Mexiko=španielčina;Angola=portugalčina;Mozambik=portugalčina;Rakúsko=nemčina;Lichtenštajnsko=nemčina;Egypt=arabčina;Maroko=arabčina;Irán=perzština;Izrael=hebrejčina;Senegal=francúzština;Haiti=haitská kreolčina;Surinam=holandčina;Filipíny=filipínčina (tagalog);Kambodža=khmérčina;Etiópia=amharčina;Pakistan=urdčina;Srí Lanka=sinhalčina;Andorra=katalánčina;San Maríno=taliančina;Monako=francúzština;Moldavsko=rumunčina;Kosovo=albánčina;Jamajka=angličtina;Belize=angličtina;Argentína=španielčina;Čile=španielčina;Nepál=nepálčina;Bangladéš=bengálčina;Bhután=dzongkä;Laos=laoština;Čad=francúzština a arabčina;Tadžikistan=tadžičtina;Rovníková Guinea=španielčina;Kapverdy=portugalčina;Austrália=angličtina;Cyprus=gréčtina;Mjanmarsko=barmčina;Malajzia=malajčina;Grónsko=grónčina
+@t nick | Ktoré mesto sa označuje prívlastkom „{}“? | Akým prívlastkom sa označuje mesto {}?
+Večné mesto=Rím;Mesto svetiel=Paríž;Zlaté mesto=Praha;Veľké jablko=New York;Mesto anjelov=Los Angeles;Veterné mesto=Chicago;Mesto hriechu=Las Vegas;Perla Jadranu=Dubrovník;Kráľovná Jadranu=Benátky;Perla Dunaja=Budapešť;Benátky severu=Štokholm
+@t oldname | Ako sa dnes volá mesto kedysi známe ako {}? | Aký bol historický názov mesta {}?
+Konštantínopol=Istanbul;Leningrad=Petrohrad;Stalingrad=Volgograd;Saigon=Hočiminovo Mesto;Nový Amsterdam=New York;Edo=Tokio;Vindobona=Viedeň;Lutetia=Paríž;Londinium=Londýn;Kristiania=Oslo;Karl-Marx-Stadt=Chemnitz;Singidunum=Belehrad;Königsberg=Kaliningrad;Batávia=Jakarta;Léopoldville=Kinshasa;Salisbury=Harare;Titograd=Podgorica;Aquincum=Budapešť;Danzig=Gdansk;Breslau=Vroclav;Tiflis=Tbilisi;Smyrna=Izmir;Lourenço Marques=Maputo
+@t oldstate | Ako sa dnes volá štát, ktorý sa predtým nazýval {}? | Aký bol starší názov štátu {}?
+Barma=Mjanmarsko;Cejlón=Srí Lanka;Perzia=Irán;Siam=Thajsko;Habeš=Etiópia;Horná Volta=Burkina Faso;Zair=Demokratická republika Kongo;Južná Rodézia=Zimbabwe;Severná Rodézia=Zambia;Ňasko=Malawi;Dahome=Benin;Zlaté pobrežie=Ghana;Bečuánsko=Botswana;Basutsko=Lesotho;Svazijsko=Eswatini;Východný Pakistan=Bangladéš;Britský Honduras=Belize;Nové Hebridy=Vanuatu;Mezopotámia=Irak
+@t sight | V ktorom meste nájdete {}? | Čo z uvedeného nájdete v meste {}?
+Eiffelovu vežu=Paríž;Big Ben=Londýn;Koloseum=Rím;Sagradu Famíliu=Barcelona;Brandenburskú bránu=Berlín;Karlov most=Praha;Akropolu=Atény;Prado=Madrid;Ermitáž=Petrohrad;Sochu malej morskej víly=Kodaň;Schönbrunn=Viedeň;Hagiu Sofiu=Istanbul;Rialto=Benátky;Ponte Vecchio=Florencia;Alhambru=Granada;Atómium=Brusel;Wawel=Krakov;Halászbástyu (Rybársku baštu)=Budapešť;Rijksmuseum=Amsterdam;Šikmú vežu=Pisa;La Scalu=Miláno;Zwinger=Drážďany;Burdž Chalífu=Dubaj;Petronas Towers=Kuala Lumpur;Sochu slobody=New York;Golden Gate Bridge=San Francisco;Kapitol a Biely dom=Washington;Zakázané mesto=Peking;sochu Krista Spasiteľa=Rio de Janeiro;Bielu vežu a grécky prístav Thermaikos=Solún;Belémsku vežu=Lisabon;palác Dioklecián=Split;Chrám Vasilija Blaženého=Moskva;Porta Nigra=Trevír;Gatewayský oblúk=St. Louis;CN Tower=Toronto;Merlion=Singapur;Marina Bay Sands=Singapur;Chrám svätého Štefana=Viedeň
+@set continent | Ktorý z týchto štátov leží na kontinente {}?
+Afrika:Čad;Gabon;Malawi;Togo;Lesotho;Eritrea;Burundi;Benin;Niger;Gambia;Komory;Rwanda
+Ázia:Bhután;Laos;Omán;Brunej;Nepál;Jemen;Tadžikistan;Katar;Maldivy;Kambodža
+Južná Amerika:Surinam;Guyana;Paraguaj;Ekvádor;Uruguaj;Bolívia;Peru
+Európa:Andorra;Moldavsko;Lichtenštajnsko;San Maríno;Malta;Albánsko;Monako
+Severná Amerika:Belize;Honduras;Kostarika;Salvádor;Barbados;Haiti;Grenada;Nikaragua
+@q geo
+Ktorý je najdlhší pohorský systém na svete (na pevnine)?|Andy|Himaláje|Skalnaté vrchy|Ural
+Ktorá púšť je najväčšou horúcou púšťou sveta?|Sahara|Gobi|Kalahari|Arabská púšť
+Ktorý oceán je najväčší?|Tichý oceán|Atlantický oceán|Indický oceán|Severný ľadový oceán
+Ktorý štát má najväčšiu rozlohu na svete?|Rusko|Kanada|Čína|USA
+Ktorý štát je najmenší na svete?|Vatikán|Monako|San Maríno|Nauru
+Ktorý ostrov je najväčší na svete?|Grónsko|Nová Guinea|Borneo|Madagaskar
+Ktoré jazero je najhlbšie na svete?|Bajkal|Tanganika|Kaspické more|Viktóriino jazero
+Ktorý štát má najviac obyvateľov v Afrike?|Nigéria|Egypt|Etiópia|Južná Afrika
+Ktorý štát má tvar pripomínajúci čižmu?|Taliansko|Grécko|Portugalsko|Chorvátsko
+Ako sa volá najhlbšie miesto oceánov?|Mariánska priekopa|Tonžská priekopa|Portorická priekopa|Jávska priekopa
+Ktorá rieka preteká najväčším počtom štátov na svete?|Dunaj|Níl|Rýn|Amazonka
+Ktorá rieka je najdlhšia v Európe?|Volga|Dunaj|Dneper|Rýn
+Ktorý rovnobežkový kruh má zemepisnú šírku 0°?|rovník|obratník Raka|obratník Kozorožca|polárny kruh
+Cez ktorú londýnsku štvrť prechádza nultý poludník?|Greenwich|Westminster|Camden|Soho
+Ktorý štát úplne obklopuje Lesotho?|Južná Afrika|Namíbia|Mozambik|Botswana
+Ktorý štát obklopuje San Maríno?|Taliansko|Francúzsko|Švajčiarsko|Španielsko
+Medzi ktorými dvoma štátmi leží Andorra?|Francúzsko a Španielsko|Francúzsko a Taliansko|Španielsko a Portugalsko|Švajčiarsko a Rakúsko
+Ktoré moria spája Suezský prieplav?|Stredozemné a Červené|Čierne a Egejské|Červené a Arabské|Stredozemné a Čierne
+Ktoré oceány spája Panamský prieplav?|Atlantický a Tichý|Indický a Tichý|Atlantický a Indický|Tichý a Severný ľadový
+Ktorá krajina má najviac časových pásiem vrátane zámorských území?|Francúzsko|Rusko|USA|Čína
+Ako sa volá najsuchšia púšť sveta mimo polárnych oblastí?|Atacama|Gobi|Kalahari|Namib
+Na akom polostrove leží Portugalsko?|Pyrenejskom|Apeninskom|Balkánskom|Škandinávskom
+Na akom polostrove leží Grécko?|Balkánskom|Apeninskom|Pyrenejskom|Krymskom
+Ktoré pohorie tvorí hranicu medzi Francúzskom a Španielskom?|Pyreneje|Alpy|Apeniny|Vogézy
+Ktoré pohorie tradične oddeľuje Európu od Ázie?|Ural|Kaukaz|Karpaty|Altaj
+Ktorý štát má na vlajke javorový list?|Kanada|Libanon|Cyprus|Austrália
+Ktorý štát má na vlajke céder?|Libanon|Sýria|Kanada|Izrael
+Ktorý štát má na vlajke obrys vlastného územia?|Cyprus|Malta|Island|Kuba
+Ktorý štát má na vlajke chrám Angkor Vat?|Kambodža|Thajsko|Laos|Vietnam
+Ktorý štát má na vlajke dvojhlavého orla na červenom poli?|Albánsko|Srbsko|Čierna Hora|Rusko
+Ktorý štát má na vlajke draka?|Bhután|Čína|Vietnam|Mongolsko
+Ktorý štát má ako jediný neobdĺžnikovú vlajku?|Nepál|Bhután|Švajčiarsko|Vatikán
+Ktoré dva štáty majú štvorcovú vlajku?|Švajčiarsko a Vatikán|Monako a Malta|Nepál a Bhután|San Maríno a Andorra
+Akú farbu má kríž na švajčiarskej vlajke?|biela|červená|modrá|žltá
+Koľko hviezd je na vlajke USA?|50|48|52|13
+Koľko pruhov je na vlajke USA?|13|11|15|12
+Koľko hviezd je na vlajke Európskej únie?|12|15|27|10
+Vlajka ktorého štátu má červený kruh na bielom poli?|Japonsko|Bangladéš|Južná Kórea|Palau
+Vlajka ktorého štátu má modrý kríž na bielom poli?|Fínsko|Švédsko|Nórsko|Island
+Vlajka ktorého štátu má žltý kríž na modrom poli?|Švédsko|Fínsko|Dánsko|Nórsko
+Vlajka ktorého štátu má biely kríž na červenom poli siahajúci po okraje?|Dánsko|Švajčiarsko|Nórsko|Anglicko
+Ktorá rieka tvorí časť hranice medzi USA a Mexikom?|Rio Grande|Colorado|Mississippi|Missouri
+Ktoré z Veľkých jazier je najväčšie?|Horné jazero|Michiganské jazero|Hurónske jazero|Ontárijské jazero
+Medzi ktorými jazerami ležia Niagarské vodopády?|Erijské a Ontárijské|Horné a Michiganské|Hurónske a Erijské|Michiganské a Hurónske
+Na hraniciach ktorých štátov ležia Viktóriine vodopády?|Zambia a Zimbabwe|Keňa a Uganda|Angola a Namíbia|Tanzánia a Mozambik
+Na hraniciach ktorých štátov ležia vodopády Iguaçu?|Brazília a Argentína|Peru a Bolívia|Paraguaj a Bolívia|Venezuela a Kolumbia
+Ktoré jazero leží na hraniciach Peru a Bolívie?|Titicaca|Maracaibo|Poopó|Nikaragujské jazero
+Ktoré more je najslanšie z uvedených?|Mŕtve more|Baltské more|Čierne more|Severné more
+Ktorá krajina má najviac ostrovov na svete?|Švédsko|Indonézia|Grécko|Filipíny
+V ktorom oceáne leží Madagaskar?|v Indickom|v Atlantickom|v Tichom|v Južnom
+V ktorom oceáne ležia Azory?|v Atlantickom|v Tichom|v Indickom|v Severnom ľadovom
+Ktoré mesto leží na dvoch kontinentoch?|Istanbul|Káhira|Moskva|Atény
+Ktorý mys je najjužnejším bodom Afriky?|Strelkový mys|Mys Dobrej nádeje|Zelený mys|Hornov mys
+Ako sa volá mys na južnom cípe Južnej Ameriky?|Hornov mys|Mys Dobrej nádeje|Strelkový mys|Severný mys
+Ktoré je najľudnatejšie mesto Austrálie z uvedených?|Sydney|Canberra|Perth|Adelaide
+Ktorá krajina sa označuje ako Krajina vychádzajúceho slnka?|Japonsko|Čína|Južná Kórea|Thajsko
+Ktorá krajina sa označuje ako Krajina tisícich jazier?|Fínsko|Švédsko|Kanada|Poľsko
+Ktorá krajina sa označuje ako Zelený ostrov?|Írsko|Island|Grónsko|Nový Zéland
+Ktorý európsky štát má najviac aktívnych sopiek z uvedených?|Island|Grécko|Španielsko|Francúzsko
+Ako sa volá najvyššia hora sveta?|Mount Everest|K2|Kančendžonga|Lhotse
+Ako sa volá druhá najvyššia hora sveta?|K2|Lhotse|Makalu|Annapurna
+Ktorá hora je najvyššia v Afrike?|Kilimandžáro|Mount Kenya|Ras Dašen|Džabal Tubkal
+Ktorá hora je najvyššia v Južnej Amerike?|Aconcagua|Huascarán|Chimborazo|Cotopaxi
+Ktorá hora je najvyššia v Severnej Amerike?|Denali|Mount Logan|Mount Whitney|Citlaltépetl
+Ktorý záliv je najväčší na svete?|Bengálsky záliv|Mexický záliv|Perzský záliv|Hudsonov záliv
+Koľko spolkových krajín má Nemecko?|16|14|12|18
+Koľko spolkových krajín má Rakúsko?|9|8|7|10
+Koľko štátov má USA?|50|48|51|52
+Koľko členských štátov má Európska únia od roku 2020?|27|28|26|25
+Ktorý štát opustil Európsku úniu v roku 2020?|Spojené kráľovstvo|Nórsko|Švajčiarsko|Dánsko
+Ktorý z týchto štátov nie je členom EÚ?|Švajčiarsko|Malta|Cyprus|Írsko
+Ktorý z týchto štátov nie je členom Európskej únie?|Nórsko|Fínsko|Švédsko|Dánsko
+Ktorá z týchto krajín nepatrí medzi pobaltské štáty?|Fínsko|Litva|Lotyšsko|Estónsko
+Ktorá z týchto krajín nepatrí do Vyšehradskej štvorky?|Rakúsko|Česko|Poľsko|Maďarsko
+Ktorý vietor fúka z hôr na pobrežie Chorvátska ako studený a nárazový?|bóra|jugo|scirocco|pasát
+Ako sa volá teplý suchý vietor v Alpách?|föhn|bóra|mistrál|monzún
+Ako sa volá studený vietor v údolí Rhôny?|mistrál|föhn|jugo|pasát
+Ako sa volá teplý morský prúd ohrievajúci západnú Európu?|Golfský prúd|Labradorský prúd|Humboldtov prúd|Benguelský prúd

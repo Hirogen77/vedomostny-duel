@@ -1,0 +1,70 @@
+@kat Ľudské telo a zdravie
+@t anat | Kde v tele sa nachádza {}? | -
+stehenná kosť=v nohe;kľúčna kosť=v ramennom pletenci;panva=v bedrovej oblasti;kladivko=v uchu;strmienok=v uchu;rohovka=v oku;sietnica=v oku;dúhovka=v oku;lakťová kosť=v predlaktí;vretenná kosť=v predlaktí;ihlica=v predkolení;píšťala=v predkolení;meniskus=v kolene;jabĺčko (patela)=v kolene;hipokampus=v mozgu;aorta=pri srdci;alveoly=v pľúcach;Langerhansove ostrovčeky=v pankrease;achilovka=nad pätou;biceps=na ramene;štvorhlavý sval=na stehne;trapézový sval=na chrbte a šiji;atlas (prvý stavec)=v krku;sánka=v tvári
+@t organ | Aká je hlavná funkcia orgánu: {}? | Ktorý orgán zabezpečuje {}?
+srdce=pumpovanie krvi;pľúca=výmena kyslíka a oxidu uhličitého;obličky=filtrácia krvi a tvorba moču;pečeň=tvorba žlče a odbúravanie toxínov;slinivka brušná (pankreas)=tvorba inzulínu;tenké črevo=vstrebávanie živín;hrubé črevo=vstrebávanie vody zo zvyškov potravy;žalúdok=trávenie potravy kyselinou;štítna žľaza=tvorba tyroxínu;močový mechúr=zhromažďovanie moču;žlčník=skladovanie žlče;bránica=hlavný dýchací pohyb;mozoček=koordinácia pohybu a rovnováha;kostná dreň=tvorba krviniek;slezina=odstraňovanie starých červených krviniek
+@t phob | Čoho sa bojí človek s diagnózou {}? | Ako sa nazýva chorobný strach, ktorého predmetom sú (je): {}?
+arachnofóbia=pavúky;klaustrofóbia=uzavreté priestory;akrofóbia=výšky;agorafóbia=otvorené priestranstvá;hydrofóbia=voda;kynofóbia=psy;ofidiofóbia=hady;aviofóbia=lietanie;nyktofóbia=tma;xenofóbia=cudzinci;triskaidekafóbia=číslo trinásť;koulrofóbia=klauni;hemofóbia=krv;mysofóbia=špina a baktérie;ailurofóbia=mačky;astrafóbia=búrka a blesky;pyrofóbia=oheň;tanatofóbia=smrť;dentofóbia=zubár;sociofóbia=spoločenské situácie;ornitofóbia=vtáky;nomofóbia=byť bez mobilného telefónu;trypofóbia=zhluky malých dier;talasofóbia=more
+@t doc | Čím sa zaoberá {}? | Ktorý lekár či odbor sa zaoberá oblasťou: {}?
+kardiológ=srdce;neurológ=nervová sústava;dermatológ=koža;oftalmológ=oči;pediater=deti;ortopéd=kosti a kĺby;nefrológ=obličky;gastroenterológ=tráviaca sústava;hepatológ=pečeň;pneumológ=pľúca;endokrinológ=hormóny a žľazy;hematológ=krv;gynekológ=ženské pohlavné orgány;urológ=močové cesty;otorinolaryngológ=ucho, nos a krk;psychiater=duševné choroby;reumatológ=reumatické choroby;geriater=starší ľudia;alergológ=alergie;infektológ=infekčné choroby;stomatológ=zuby;rádiológ=zobrazovacie vyšetrenia;patológ=príčiny smrti a tkanivá;anestéziológ=uspávanie pri operáciách;diabetológ=cukrovka;flebológ=žily;logopéd=reč;ortoptista=škúlenie;fyzioterapeut=pohybová rehabilitácia
+@t vitdef | Nedostatok ktorého vitamínu či minerálu spôsobuje {}? | Čo spôsobuje nedostatok: {}?
+skorbut=vitamín C;rachitída (krivica)=vitamín D;šeroslepota=vitamín A;beri-beri=vitamín B1;pelagra=vitamín B3 (niacín);poruchy zrážania krvi=vitamín K;struma=jód;chudokrvnosť z nedostatku kovu=železo;perniciózna anémia=vitamín B12
+@t vitname | Ako sa chemicky nazýva {}? | Ktorý vitamín sa nazýva {}?
+vitamín C=kyselina askorbová;vitamín B1=tiamín;vitamín B2=riboflavín;vitamín B9=kyselina listová;vitamín A=retinol;vitamín E=tokoferol;vitamín D=kalciferol;vitamín B7=biotín;vitamín B12=kobalamín;vitamín B6=pyridoxín
+@t sick | Ktorý orgán alebo časť tela postihuje {}? | -
+hepatitída=pečeň;nefritída=obličky;gastritída=žalúdok;pneumónia=pľúca;encefalitída=mozog;konjunktivitída=očná spojovka;otitída=ucho;artritída=kĺby;dermatitída=koža;myokarditída=srdcový sval;cystitída=močový mechúr;glaukóm=oko;tonzilitída=mandle;osteoporóza=kosti;gingivitída=ďasná;apendicitída=slepé črevo;pankreatitída=slinivka brušná;rinitída=nosová sliznica;laryngitída=hrtan;flebitída=žily;meningitída=mozgové blany;skolióza=chrbtica;karpálny tunel=zápästie;tenisový lakeť=lakeť
+@t hygie | Čím je spôsobená choroba {}? | -
+chrípka=vírusom;osýpky=vírusom;covid-19=vírusom;AIDS=vírusom;besnota=vírusom;detská obrna=vírusom;ovčie kiahne=vírusom;tuberkulóza=baktériou;mor=baktériou;cholera=baktériou;tetanus=baktériou;borelióza=baktériou;šarlach=baktériou;salmonelóza=baktériou;syfilis=baktériou;malária=prvokom;toxoplazmóza=prvokom;spavá choroba=prvokom;kandidóza=hubou (kvasinkou);atletická noha=hubou (kvasinkou);askarióza=červom;svrab=roztočom
+@t horm | Ktorý hormón {}? | -
+znižuje hladinu cukru v krvi=inzulín;zvyšuje hladinu cukru v krvi z pečene=glukagón;sa vyplavuje pri strachu a boji=adrenalín;riadi spánkový rytmus=melatonín;je hlavným mužským pohlavným hormónom=testosterón;spúšťa tvorbu mlieka=prolaktín;podporuje rast tela=somatotropín;sa označuje ako stresový hormón z nadobličiek=kortizol;sa spája s materskou väzbou a sťahmi maternice=oxytocín;podporuje tvorbu červených krviniek=erytropoetín
+@q telo
+Koľko kostí má dospelý človek?|206|186|226|250
+Koľko zubov má dospelý človek s úplným chrupom?|32|28|30|36
+Koľko mliečnych zubov má dieťa?|20|24|28|18
+Koľko párov rebier má človek?|12|10|14|11
+Koľko chromozómov má ľudská bunka?|46|44|48|23
+Koľko komôr a predsiení má spolu ľudské srdce?|4|2|3|5
+Ktorý orgán je najväčší?|koža|pečeň|pľúca|mozog
+Ktorý vnútorný orgán je najťažší?|pečeň|mozog|srdce|pľúca
+Ktorá kosť je najdlhšia v tele?|stehenná kosť|píšťala|ramenná kosť|chrbtica
+Ktorá kosť je najmenšia v tele?|strmienok|kladivko|nákovka|kostrč
+Aká je normálna telesná teplota človeka?|okolo 36,6 °C|okolo 35 °C|okolo 38 °C|okolo 34 °C
+Koľko litrov krvi má približne dospelý človek?|5|2|8|10
+Ktorá krvná skupina je univerzálnym darcom?|0 Rh−|AB Rh+|A Rh+|B Rh−
+Ktorá krvná skupina je univerzálnym príjemcom?|AB Rh+|0 Rh−|A Rh−|B Rh+
+Ktoré krvné bunky prenášajú kyslík?|červené krvinky|biele krvinky|krvné doštičky|lymfocyty
+Ktoré krvné bunky bojujú s infekciami?|biele krvinky|červené krvinky|krvné doštičky|erytrocyty
+Čo zabezpečuje zrážanie krvi?|krvné doštičky|červené krvinky|biele krvinky|hemoglobín
+Ktorý kov obsahuje hemoglobín?|železo|meď|zinok|horčík
+Ktoré farbivo určuje farbu pokožky?|melanín|hemoglobín|karotén|bilirubín
+Ktorý vitamín si telo tvorí na slnku?|vitamín D|vitamín C|vitamín B12|vitamín K
+Ako dlho trvá priemerné tehotenstvo?|približne 40 týždňov|približne 36 týždňov|približne 44 týždňov|približne 30 týždňov
+Ako sa volá tekutá časť krvi?|plazma|lymfa|sliny|žlč
+Ako sa volajú cievy, ktoré vedú krv do srdca?|žily|tepny|vlásočnice|lymfatické cievy
+Ako sa volajú cievy, ktoré vedú krv zo srdca?|tepny|žily|vlásočnice|lymfatické cievy
+Ako sa volá najväčšia tepna v tele?|aorta|krčnica|pľúcnica|stehenná tepna
+Ktorý zub sa nazýva zub múdrosti?|tretia stolička|prvá stolička|očný zub|rezák
+Ktorá látka tvorí povrch zuba?|sklovina|zubovina|cement|chrupavka
+Z čoho sú vlasy a nechty?|z keratínu|z kolagénu|z elastínu|z vápnika
+Ktorý nerv vedie signál zo sietnice do mozgu?|zrakový|blúdivý|sedací|trojklanný
+Ktorý nerv je najhrubší v tele?|sedací|blúdivý|lakťový|zrakový
+Ktorá časť oka určuje jeho farbu?|dúhovka|rohovka|sietnica|šošovka
+Ako sa odborne volá ďalekozrakosť?|hypermetropia|myopia|astigmatizmus|presbyopia
+Ako sa odborne volá krátkozrakosť?|myopia|hypermetropia|astigmatizmus|katarakta
+Ako sa odborne volá sivý zákal?|katarakta|glaukóm|myopia|strabizmus
+Ako sa odborne volá zelený zákal?|glaukóm|katarakta|strabizmus|konjunktivitída
+Ako sa odborne volá farbosleposť?|daltonizmus|astigmatizmus|dyslexia|albinizmus
+Čoho sa týka dyslexia?|čítania|počítania|písania rukou|reči
+Čoho sa týka dyskalkulia?|počítania|čítania|kreslenia|reči
+Ktorý lekár vykonal prvú transplantáciu srdca človeka?|Christiaan Barnard|Karol Šiška|Alexis Carrel|Joseph Lister
+Ako sa volá prísaha lekárov?|Hippokratova|Galénova|Paracelsova|Aesculapova
+Aké číslo má európska tiesňová linka?|112|911|999|155
+Aké číslo má na Slovensku záchranná zdravotná služba?|155|150|158|159
+Aké číslo majú na Slovensku hasiči?|150|155|158|159
+Aké číslo má na Slovensku polícia?|158|150|155|159
+V akom pomere sa odporúčajú pri resuscitácii dospelého stlačenia a vdychy?|30 : 2|15 : 2|10 : 1|50 : 5
+Koľko chutí rozlišuje jazyk vrátane umami?|5|4|6|3
+Aká chuť je umami?|mäsová, slaná plnosť|sladká|kyslá|horká
+Ktorý cukor je v mlieku?|laktóza|fruktóza|sacharóza|maltóza
+Ktorý cukor je najmä v ovocí?|fruktóza|laktóza|maltóza|galaktóza
+Ktorá bielkovina v pšenici vadí celiatikom?|lepok|kazeín|albumín|kolagén

@@ -1,0 +1,14 @@
+{
+  "name": "vedomostny-duel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vedomostný duel – online kvíz pre 2 až 5 hráčov",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "build": "node tools/build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": { "qrcode": "^1.5.4", "ws": "^8.18.0" }
+}

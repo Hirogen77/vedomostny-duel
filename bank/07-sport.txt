@@ -1,0 +1,94 @@
+@kat Šport
+@t oh | Ktoré mesto hostilo letné olympijské hry v roku {}? | V ktorom roku sa konali letné olympijské hry v meste {}?
+1896=Atény;1900=Paríž;1904=St. Louis;1912=Štokholm;1920=Antverpy;1928=Amsterdam;1936=Berlín;1952=Helsinki;1956=Melbourne;1960=Rím;1964=Tokio;1968=Mexiko;1972=Mníchov;1976=Montreal;1980=Moskva;1984=Los Angeles;1988=Soul;1992=Barcelona;1996=Atlanta;2000=Sydney;2008=Peking;2012=Londýn;2016=Rio de Janeiro
+@t zoh | Ktoré mesto hostilo zimné olympijské hry v roku {}? | V ktorom roku sa konali zimné olympijské hry v meste {}?
+1924=Chamonix;1932=Lake Placid;1936=Garmisch-Partenkirchen;1952=Oslo;1956=Cortina d’Ampezzo;1960=Squaw Valley;1968=Grenoble;1972=Sapporo;1984=Sarajevo;1988=Calgary;1992=Albertville;1994=Lillehammer;1998=Nagano;2002=Salt Lake City;2006=Turín;2010=Vancouver;2014=Soči;2018=Pjongčang;2022=Peking
+@t ms | Kto sa stal majstrom sveta vo futbale v roku {}? | -
+1930=Uruguaj;1934=Taliansko;1938=Taliansko;1950=Uruguaj;1954=Západné Nemecko;1958=Brazília;1962=Brazília;1966=Anglicko;1970=Brazília;1974=Západné Nemecko;1978=Argentína;1982=Taliansko;1986=Argentína;1990=Západné Nemecko;1994=Brazília;1998=Francúzsko;2002=Brazília;2006=Taliansko;2010=Španielsko;2014=Nemecko;2018=Francúzsko;2022=Argentína;2026=Španielsko
+@t mshost | Ktorá krajina hostila majstrovstvá sveta vo futbale v roku {}? | -
+1930=Uruguaj;1934=Taliansko;1938=Francúzsko;1950=Brazília;1954=Švajčiarsko;1958=Švédsko;1962=Čile;1966=Anglicko;1970=Mexiko;1974=Západné Nemecko;1978=Argentína;1982=Španielsko;1986=Mexiko;1990=Taliansko;1994=USA;1998=Francúzsko;2006=Nemecko;2010=Južná Afrika;2014=Brazília;2018=Rusko;2022=Katar
+@t me | Kto sa stal majstrom Európy vo futbale v roku {}? | -
+1960=Sovietsky zväz;1964=Španielsko;1968=Taliansko;1972=Západné Nemecko;1976=Československo;1980=Západné Nemecko;1984=Francúzsko;1988=Holandsko;1992=Dánsko;1996=Nemecko;2000=Francúzsko;2004=Grécko;2008=Španielsko;2012=Španielsko;2016=Portugalsko;2020 (hralo sa 2021)=Taliansko;2024=Španielsko
+@t hms | Kto sa stal majstrom sveta v hokeji v roku {}? | -
+1998=Švédsko;1999=Česko;2000=Česko;2001=Česko;2002=Slovensko;2003=Kanada;2004=Kanada;2005=Česko;2006=Švédsko;2007=Kanada;2008=Rusko;2009=Rusko;2010=Česko;2011=Fínsko;2012=Rusko;2013=Švédsko;2014=Rusko;2015=Kanada;2016=Kanada;2017=Švédsko;2018=Švédsko;2019=Fínsko;2021=Kanada;2022=Fínsko;2023=Kanada;2024=Česko;2025=USA;2026=Fínsko
+@t f1 | Kto sa stal majstrom sveta Formuly 1 v sezóne {}? | -
+1975=Niki Lauda;1976=James Hunt;1977=Niki Lauda;1980=Alan Jones;1982=Keke Rosberg;1984=Niki Lauda;1985=Alain Prost;1986=Alain Prost;1987=Nelson Piquet;1988=Ayrton Senna;1989=Alain Prost;1990=Ayrton Senna;1991=Ayrton Senna;1992=Nigel Mansell;1993=Alain Prost;1994=Michael Schumacher;1995=Michael Schumacher;1996=Damon Hill;1997=Jacques Villeneuve;1998=Mika Häkkinen;1999=Mika Häkkinen;2000=Michael Schumacher;2004=Michael Schumacher;2005=Fernando Alonso;2006=Fernando Alonso;2007=Kimi Räikkönen;2008=Lewis Hamilton;2009=Jenson Button;2010=Sebastian Vettel;2011=Sebastian Vettel;2013=Sebastian Vettel;2014=Lewis Hamilton;2016=Nico Rosberg;2019=Lewis Hamilton;2021=Max Verstappen;2023=Max Verstappen
+@t club | Z ktorého mesta pochádza futbalový klub {}? | Ktorý futbalový klub sídli v meste {}?
+Real=Madrid;FC Barcelona=Barcelona;Juventus=Turín;Bayern=Mníchov;Borussia=Dortmund;Ajax=Amsterdam;Feyenoord=Rotterdam;Arsenal=Londýn;Everton=Liverpool;Paris Saint-Germain=Paríž;Benfica=Lisabon;Celtic=Glasgow;Galatasaray=Istanbul;Olympiakos=Pireus;Dinamo (chorvátske)=Záhreb;Hajduk=Split;Crvena zvezda=Belehrad;Sparta=Praha;Baník=Ostrava;Šachtar=Doneck;Lazio=Rím;AC Fiorentina=Florencia;Atalanta=Bergamo;Betis=Sevilla;Athletic=Bilbao;Aston Villa=Birmingham;Slovan=Bratislava;Spartak (slovenský)=Trnava;Rapid=Viedeň;Sturm=Graz;Ferencváros=Budapešť;Boca Juniors=Buenos Aires;Santos (Pelého klub)=Santos;Boavista=Porto;PSV=Eindhoven;Schalke 04=Gelsenkirchen;Bayer=Leverkusen;Anderlecht=Brusel;Legia=Varšava;Lech=Poznaň;Zenit=Petrohrad;Sampdoria=Janov;Olympique (OM)=Marseille
+@t stad | Ktorý futbalový klub hráva alebo tradične hrával na štadióne {}? | Na ktorom štadióne hráva alebo tradične hrával {}?
+Santiago Bernabéu=Real Madrid;Camp Nou=FC Barcelona;Old Trafford=Manchester United;Anfield=FC Liverpool;Stamford Bridge=FC Chelsea;Etihad Stadium=Manchester City;Emirates Stadium=FC Arsenal;Allianz Arena=Bayern Mníchov;Signal Iduna Park=Borussia Dortmund;Parc des Princes=Paríž Saint-Germain;Estádio da Luz=Benfica Lisabon;Estádio do Dragão=FC Porto;Celtic Park=Celtic Glasgow;Ibrox=Glasgow Rangers;Vélodrome=Olympique Marseille;Goodison Park=FC Everton;Villa Park=Aston Villa;Mestalla=FC Valencia;San Mamés=Athletic Bilbao;La Bombonera=Boca Juniors;Tehelné pole=Slovan Bratislava;St James’ Park=Newcastle United;Letná=Sparta Praha;Eden=Slavia Praha
+@t nhl | Kde sídli tím NHL s názvom {}? | Ako sa volá tím NHL zo sídla {}?
+Bruins=Boston;Rangers=New York;Penguins=Pittsburgh;Red Wings=Detroit;Blackhawks=Chicago;Maple Leafs=Toronto;Canadiens=Montreal;Oilers=Edmonton;Flames=Calgary;Canucks=Vancouver;Kings=Los Angeles;Ducks=Anaheim;Sharks=San Jose;Capitals=Washington;Flyers=Philadelphia;Lightning=Tampa Bay;Panthers=Florida;Predators=Nashville;Blues=St. Louis;Stars=Dallas;Avalanche=Colorado;Golden Knights=Vegas;Kraken=Seattle;Jets=Winnipeg;Senators=Ottawa;Sabres=Buffalo;Hurricanes=Carolina;Devils=New Jersey;Wild=Minnesota;Blue Jackets=Columbus
+@t nba | Kde sídli tím NBA s názvom {}? | Ako sa volá tím NBA zo sídla {}?
+Lakers=Los Angeles;Bulls=Chicago;Celtics=Boston;Heat=Miami;Knicks=New York;Spurs=San Antonio;Rockets=Houston;Mavericks=Dallas;Raptors=Toronto;Warriors=Golden State;76ers=Philadelphia;Bucks=Milwaukee;Nuggets=Denver;Suns=Phoenix;Jazz=Utah;Magic=Orlando;Hawks=Atlanta;Pistons=Detroit;Cavaliers=Cleveland;Pacers=Indiana;Kings=Sacramento;Grizzlies=Memphis;Hornets=Charlotte;Wizards=Washington;Thunder=Oklahoma City;Timberwolves=Minnesota
+@t ath | V ktorom športe sa preslávil(a) {}? | -
+@s
+Peter Sagan=cyklistika;Petra Vlhová=zjazdové lyžovanie;Anastasia Kuzminová=biatlon;Paulína Fialková=biatlon;Matej Tóth=chôdza;Marián Hossa=ľadový hokej;Zdeno Chára=ľadový hokej;Peter Šťastný=ľadový hokej;Pavol Demitra=ľadový hokej;Juraj Slafkovský=ľadový hokej;Miroslav Šatan=ľadový hokej;Marek Hamšík=futbal;Martin Škrtel=futbal;Ján Popluhár=futbal;Jozef Adamec=futbal;Michal Martikán=vodný slalom;Pavol a Peter Hochschornerovci=vodný slalom;Elena Kaliská=vodný slalom;Dominika Cibulková=tenis;Daniela Hantuchová=tenis;Miloslav Mečíř=tenis;Karol Kučera=tenis;Zuzana Rehák Štefečeková=športová streľba;Jozef Gönci=športová streľba;Martina Moravcová=plávanie;Ondrej Nepela=krasokorčuľovanie;Anton Tkáč=dráhová cyklistika;Jozef Pribilinec=chôdza;Ján Volko=atletický šprint;Erik Vlček=rýchlostná kanoistika;Attila Végh=MMA;Radoslav Židek=snoubordkros;Barbora Balážová=stolný tenis;Ján Zachara=box
+@s
+Usain Bolt=atletický šprint;Michael Phelps=plávanie;Katie Ledeckyová=plávanie;Roger Federer=tenis;Rafael Nadal=tenis;Novak Djoković=tenis;Serena Williamsová=tenis;Martina Navrátilová=tenis;Iga Świąteková=tenis;Muhammad Ali=box;Mike Tyson=box;Michael Jordan=basketbal;LeBron James=basketbal;Kobe Bryant=basketbal;Tiger Woods=golf;Michael Schumacher=Formula 1;Lewis Hamilton=Formula 1;Valentino Rossi=motocyklové preteky;Wayne Gretzky=ľadový hokej;Jaromír Jágr=ľadový hokej;Dominik Hašek=ľadový hokej;Pelé=futbal;Diego Maradona=futbal;Lionel Messi=futbal;Zinédine Zidane=futbal;Johan Cruyff=futbal;Lance Armstrong=cyklistika;Eddy Merckx=cyklistika;Tadej Pogačar=cyklistika;Emil Zátopek=vytrvalostný beh;Jan Železný=hod oštepom;Barbora Špotáková=hod oštepom;Sergej Bubka=skok o žrdi;Armand Duplantis=skok o žrdi;Nadia Comăneciová=gymnastika;Simone Bilesová=gymnastika;Magnus Carlsen=šach;Garri Kasparov=šach;Bobby Fischer=šach;Ole Einar Bjørndalen=biatlon;Marit Bjørgenová=beh na lyžiach;Johannes Høsflot Klæbo=beh na lyžiach;Mikaela Shiffrinová=zjazdové lyžovanie;Alberto Tomba=zjazdové lyžovanie;Lindsey Vonnová=zjazdové lyžovanie;Adam Małysz=skoky na lyžiach;Matti Nykänen=skoky na lyžiach;Ester Ledecká=snoubording a lyžovanie;Martina Sáblíková=rýchlokorčuľovanie;Babe Ruth=bejzbal;Tom Brady=americký futbal;Shaun White=snoubording;Tony Hawk=skejtbording;Ronnie O’Sullivan=snooker;Sébastien Loeb=rely;Conor McGregor=MMA;Yulimar Rojasová=trojskok;Kelly Slater=surfing
+@t foot | Ktorú krajinu reprezentoval futbalista {}? | -
+Pelé=Brazília;Ronaldinho=Brazília;Neymar=Brazília;Romário=Brazília;Maradona=Argentína;Lionel Messi=Argentína;Cristiano Ronaldo=Portugalsko;Luís Figo=Portugalsko;Eusébio=Portugalsko;Zinédine Zidane=Francúzsko;Michel Platini=Francúzsko;Kylian Mbappé=Francúzsko;Thierry Henry=Francúzsko;Franz Beckenbauer=Nemecko;Miroslav Klose=Nemecko;Manuel Neuer=Nemecko;Paolo Maldini=Taliansko;Gianluigi Buffon=Taliansko;Francesco Totti=Taliansko;Andrés Iniesta=Španielsko;Xavi=Španielsko;Lamine Yamal=Španielsko;Iker Casillas=Španielsko;David Beckham=Anglicko;Wayne Rooney=Anglicko;Harry Kane=Anglicko;Johan Cruyff=Holandsko;Marco van Basten=Holandsko;Virgil van Dijk=Holandsko;Luka Modrić=Chorvátsko;Davor Šuker=Chorvátsko;Robert Lewandowski=Poľsko;Zlatan Ibrahimović=Švédsko;Erling Haaland=Nórsko;Mohamed Salah=Egypt;George Weah=Libéria;Samuel Eto’o=Kamerun;Didier Drogba=Pobrežie Slonoviny;Luis Suárez=Uruguaj;Diego Forlán=Uruguaj;Pavel Nedvěd=Česko;Petr Čech=Česko;Christo Stoičkov=Bulharsko;Gheorghe Hagi=Rumunsko;Ferenc Puskás=Maďarsko;Andrij Ševčenko=Ukrajina;Kevin De Bruyne=Belgicko;Eden Hazard=Belgicko;Gareth Bale=Wales;Ryan Giggs=Wales;George Best=Severné Írsko;James Rodríguez=Kolumbia;Son Hung-min=Južná Kórea;David Alaba=Rakúsko;Jan Oblak=Slovinsko;Marek Hamšík=Slovensko;Sadio Mané=Senegal;Robert Mak=Slovensko
+@t skill | V ktorom športe sa používa pojem {}? | -
+puk=ľadový hokej;smeč a eso=tenis;ippon=džudo;birdie=golf;strike a kolky=bowling;touchdown=americký futbal;homerun=bejzbal;knokaut=box;šach-mat=šach;trojka a doskočisko=basketbal;aut a ofsajd=futbal;peloton=cyklistika;box pre pneumatiky (pit stop)=Formula 1;libero a blok=volejbal;fleret a kord=šerm;scrum (mlyn)=rugby;košík (bedmintonový)=bedminton;telemark pri doskoku=skoky na lyžiach;axel a rittberger=krasokorčuľovanie;metla a kameň=curling;sedmička (sedemmetrový hod)=házená;čukker=pólo na koňoch;eskimácky obrat=kajak;snatch (trh) a nadhod=vzpieranie;kumite a kata=karate;tágo=biliard;wicket=kriket;trestný okruh=biatlon;half-pipe=snoubording
+@t count | Koľko hráčov jedného tímu je naraz v hre: {}? | -
+futbal=11;hokej (vrátane brankára)=6;basketbal=5;volejbal=6;plážový volejbal=2;hádzaná=7;rugby union=15;bejzbal=9;vodné pólo=7;americký futbal=11;florbal (vrátane brankára)=6;curling=4;futsal=5;kriket=11
+@y spy | V ktorom roku {}? | Ktorá športová udalosť sa odohrala v roku {}?
+získalo Česko zlato na „olympiáde storočia“ v Nagane=1998;stal sa Peter Sagan prvýkrát majstrom sveta v cyklistike=2015;získala Petra Vlhová olympijské zlato v slalome=2022;stalo sa Československo majstrom Európy vo futbale (Panenkova penalta)=1976;sa Slovensko prvýkrát predstavilo na futbalových MS v Južnej Afrike=2010;získali slovenskí hokejisti olympijský bronz v Pekingu=2022;vyhral Emil Zátopek tri zlaté na jednej olympiáde=1952;skočil Bob Beamon legendárnych 8,90 m=1968;zabehol Usain Bolt 9,58 s na 100 m=2009;zahynul Ayrton Senna=1994;prvýkrát sa hrali MS vo futbale=1930;získal Ondrej Nepela olympijské zlato v Sappore=1972;získal Michal Martikán prvé olympijské zlato pre samostatné Slovensko=1996
+@q spo
+Ako dlho trvá riadny hrací čas futbalového zápasu?|90 minút|80 minút|100 minút|60 minút
+Koľko tretín má hokejový zápas?|3|2|4|5
+Koľko trvá jedna tretina v hokeji?|20 minút|15 minút|25 minút|30 minút
+Aká dlhá je maratónska trať?|42,195 km|40 km|41,195 km|45 km
+Koľko kruhov je na olympijskej vlajke?|5|6|4|7
+Ktorá farba sa nenachádza medzi olympijskými kruhmi?|oranžová|žltá|čierna|zelená
+Kto obnovil novoveké olympijské hry?|Pierre de Coubertin|Avery Brundage|Juan Antonio Samaranch|Jules Rimet
+Čo znamená olympijské heslo Citius, altius, fortius?|rýchlejšie, vyššie, silnejšie|česť, sláva, víťazstvo|spolu, navždy, silno|zdravie, sila, krása
+Koľko bodov sa udeľuje za výhru vo futbalovej lige?|3|2|1|4
+Koľko bodov má hod spoza trojkového oblúka?|3|2|4|1
+Koľko jamiek má štandardné golfové ihrisko?|18|9|16|20
+Koľko polí má šachovnica?|64|81|100|49
+Koľko figúrok má na začiatku jeden šachista?|16|12|20|18
+Ktorá šachová figúrka sa pohybuje do tvaru písmena L?|jazdec|strelec|veža|dáma
+Ktorá šachová figúrka sa pohybuje iba po diagonále?|strelec|veža|jazdec|kráľ
+Na akom povrchu sa hrá Wimbledon?|na tráve|na antuke|na betóne|na koberci
+Na akom povrchu sa hrá Roland Garros?|na antuke|na tráve|na betóne|na koberci
+V ktorom meste sa hrá grandslam US Open v tenise?|v New Yorku|v Miami|v Los Angeles|v Chicagu
+V ktorom meste sa hrá Australian Open?|v Melbourne|v Sydney|v Brisbane|v Perthe
+Akej farby je dres lídra Tour de France?|žltý|zelený|ružový|biely
+Akej farby je dres lídra Giro d’Italia?|ružový|žltý|červený|zelený
+Akej farby je dres najlepšieho šprintéra Tour de France?|zelený|žltý|biely|modrý
+Koľko zelených dresov získal Peter Sagan na Tour de France?|7|6|5|8
+Koľkokrát bol Peter Sagan majstrom sveta v pretekoch s hromadným štartom?|3|2|4|1
+Kde získali slovenskí hokejisti titul majstrov sveta v roku 2002?|v Göteborgu|v Petrohrade|v Prahe|v Helsinkách
+Kto strelil víťazný gól vo finále hokejových MS 2002 proti Rusku?|Peter Bondra|Miroslav Šatan|Žigmund Pálffy|Ľubomír Višňovský
+Ktorý hokejista mal prezývku The Great One?|Wayne Gretzky|Mario Lemieux|Gordie Howe|Bobby Orr
+S akým číslom hral Jaromír Jágr?|68|99|66|88
+Ako sa volá trofej pre víťaza NHL?|Stanleyho pohár|Hartova trofej|Calderov pohár|Gagarinov pohár
+Ktorý slovenský hokejista bol ako prvý draftovaný na 1. mieste draftu NHL (2022)?|Juraj Slafkovský|Šimon Nemec|Marián Gáborík|Marián Hossa
+Ktorý slovenský obranca vyhral s Bostonom Stanleyho pohár ako kapitán?|Zdeno Chára|Andrej Sekera|Andrej Meszároš|Ľubomír Višňovský
+Ako sa volá technika penalty kopnutej jemne do stredu brány?|panenka|rabona|nožničky|rogalo
+Koľko minút trvá predĺženie vo futbale spolu?|30|20|15|45
+Ako sa volá trofej pre najlepšieho futbalistu sveta od France Football?|Zlatá lopta|Zlatá kopačka|Zlatá rukavica|Zlatý glóbus
+Ktorý futbalový klub vyhral Ligu majstrov najviackrát?|Real Madrid|AC Miláno|Bayern Mníchov|FC Liverpool
+Ktorá krajina má najviac titulov majstrov sveta vo futbale?|Brazília|Nemecko|Taliansko|Argentína
+Ako sa volal prvý šachový počítač, ktorý porazil Garriho Kasparova?|Deep Blue|AlphaZero|Stockfish|Watson
+Z ktorej krajiny pochádza sumo?|z Japonska|z Číny|z Kórey|z Mongolska
+Z ktorej krajiny pochádza taekwondo?|z Kórey|z Japonska|z Číny|z Thajska
+Z ktorej krajiny pochádza karate?|z Japonska|z Kórey|z Číny|z Vietnamu
+Ktorá krajina je považovaná za kolísku moderného golfu?|Škótsko|Anglicko|USA|Írsko
+Koľko disciplín má desaťboj?|10|7|12|5
+Koľko disciplín má moderný päťboj?|5|7|3|10
+Z koľkých disciplín pozostáva triatlon?|3|2|4|5
+Aké je správne poradie disciplín triatlonu?|plávanie, bicykel, beh|beh, bicykel, plávanie|bicykel, plávanie, beh|plávanie, beh, bicykel
+Ktoré dva športy spája biatlon?|beh na lyžiach a streľbu|skoky a beh|zjazd a streľbu|beh a plávanie
+Koľko terčov je v biatlone na jednej streľbe?|5|4|6|10
+Aký dlhý je olympijský bazén?|50 m|25 m|100 m|33 m
+Aký dlhý je atletický ovál v prvej dráhe?|400 m|500 m|300 m|440 m
+Aká vysoká je obruč basketbalového koša?|3,05 m|2,95 m|3,20 m|2,80 m
+Akú vzdialenosť má pokutový kop od bránky?|11 m|10 m|12 m|9 m
+Koľko setov treba vyhrať v mužskom grandslamovom zápase?|3|2|4|5
+Čo znamená v tenise výraz „love“?|nula|zhoda|výhoda|loptička
+Koľko bodov má v tenise hráč po treťom získanom bode v geme?|40|30|45|50
+Ktorý plavecký spôsob je najrýchlejší?|kraul|prsia|motýlik|znak
+Ktorý plavecký spôsob je najpomalší?|prsia|kraul|motýlik|znak
+Aká karta znamená vo futbale vylúčenie?|červená|žltá|modrá|čierna

@@ -1,0 +1,50 @@
+@kat Jedlo a nápoje
+@t dish | Z ktorej krajiny pochádza {}? | -
+pizza=Taliansko;lasagne=Taliansko;tiramisu=Taliansko;rizoto=Taliansko;panna cotta=Taliansko;carpaccio=Taliansko;sushi=Japonsko;ramen=Japonsko;tempura=Japonsko;miso polievka=Japonsko;kimči=Kórea;bibimbap=Kórea;paella=Španielsko;gazpacho=Španielsko;tortilla de patatas=Španielsko;churros=Španielsko;croissant=Francúzsko;ratatouille=Francúzsko;quiche lorraine=Francúzsko;crème brûlée=Francúzsko;coq au vin=Francúzsko;bujabéza=Francúzsko;musaka=Grécko;tzatziki=Grécko;souvlaki=Grécko;guláš=Maďarsko;langoš=Maďarsko;halászlé=Maďarsko;lečo=Maďarsko;Sacherova torta=Rakúsko;viedenský rezeň=Rakúsko;Kaiserschmarrn=Rakúsko;pho=Vietnam;bánh mì=Vietnam;pad thai=Thajsko;tom yum=Thajsko;tacos=Mexiko;guacamole=Mexiko;burrito=Mexiko;feijoada=Brazília;ceviche=Peru;asado=Argentína;boršč=Ukrajina;pierogi=Poľsko;bigos=Poľsko;žurek=Poľsko;pelmene=Rusko;chačapuri=Gruzínsko;chinkali=Gruzínsko;fondue=Švajčiarsko;rösti=Švajčiarsko;haggis=Škótsko;fish and chips=Anglicko;Yorkshirský puding=Anglicko;smørrebrød=Dánsko;surströmming=Švédsko;köttbullar=Švédsko;hákarl (fermentovaný žralok)=Island;döner kebab=Turecko;tandoori kura=India;samosa=India;biryani=India;naan=India;tagine=Maroko;poutine=Kanada;pavlova=Nový Zéland a Austrália;ćevapčići=Balkán (Bosna);bacalhau=Portugalsko;pastel de nata=Portugalsko;bryndzové halušky=Slovensko;svíčková=Česko;Eisbein (varené koleno)=Nemecko;pumpernickel=Nemecko;nasi goreng=Indonézia;injera=Etiópia;pekinská kačica=Čína;dim sum=Čína;clam chowder=USA;cepelinai=Litva
+@t cheese | Z ktorej krajiny pochádza syr {}? | -
+gouda=Holandsko;eidam=Holandsko;brie=Francúzsko;camembert=Francúzsko;roquefort=Francúzsko;comté=Francúzsko;parmezán=Taliansko;mozzarella=Taliansko;gorgonzola=Taliansko;pecorino=Taliansko;mascarpone=Taliansko;ricotta=Taliansko;čedar=Anglicko;stilton=Anglicko;feta=Grécko;halloumi=Cyprus;manchego=Španielsko;ementál=Švajčiarsko;gruyère=Švajčiarsko;oštiepok=Slovensko;olomoucké tvarôžky=Česko;oscypek=Poľsko;brunost=Nórsko
+@t drink | Z ktorej krajiny pochádza nápoj {}? | -
+tequila=Mexiko;mezcal=Mexiko;saké=Japonsko;ouzo=Grécko;retsina=Grécko;grappa=Taliansko;limoncello=Taliansko;prosecco=Taliansko;šampanské=Francúzsko;koňak=Francúzsko;calvados=Francúzsko;pastis=Francúzsko;sangria=Španielsko;sherry=Španielsko;cava=Španielsko;portské víno=Portugalsko;vinho verde=Portugalsko;becherovka=Česko;pálinka=Maďarsko;Unicum=Maďarsko;rakija=Balkán;guinness=Írsko;baileys=Írsko;caipirinha=Brazília;mojito=Kuba;pisco=Peru;raki=Turecko;ajran=Turecko;kvas=Rusko;aquavit=Škandinávia;bourbon=USA;Jägermeister=Nemecko;maté=Argentína;Red Bull=Rakúsko;žinčica=Slovensko;Kofola (pôvodom)=Česko;Demänovka=Slovensko;Vinea=Slovensko
+@t ingr | Čo je základnou surovinou pre {}? | Čo sa tradične vyrába zo suroviny: {}?
+tofu=sója;hummus=cícer;marcipán=mandle;guacamole=avokádo;tequila=agáve;vodka tradičná poľská=raž;saké=ryža;rum=cukrová trstina;čokoláda=kakaové bôby;polenta=kukurica;krupica a kuskus=pšenica;bryndza=ovčí syr;tahini=sezam;kaviár=ikry jesetera;foie gras=husacia pečeň;tapioka=maniok;calamari=kalmar;medovina=med;calvados=jablká;slivovica=slivky;borovička=borievka;pivo=jačmenný slad;tzatziki=jogurt a uhorka;baba ganuš=baklažán;kyslá kapusta=biela kapusta;cvikla s chrenom=červená repa;paprika mletá=sušená paprika;falafel=cícer
+@t spice | Čo je {}? | -
+šafran=korenie z piestikov krokusu;kurkuma=korenie zo žltého podzemku;škorica=korenie zo sušenej kôry;klinčeky=sušené púčiky stromu;vanilka=plody orchidey;zázvor=pikantný podzemok;wasabi=pálivý zelený japonský chren;sójová omáčka=fermentovaná slaná omáčka;pesto=omáčka z bazalky a píniových orieškov;bešamel=omáčka z masla, múky a mlieka;kari=zmes korenia;ghí=prepustené maslo;kaša quinoa=semená mrlíka čílskeho;agar=želatína z morských rias;želatína=látka zo zvieracích kostí a kože;aioli=cesnaková majonéza;chorizo=pikantná španielska klobása;prosciutto=sušená talianska šunka
+@t pasta | Aký tvar majú cestoviny {}? | Ako sa volajú cestoviny, ktoré majú tvar: {}?
+spaghetti=dlhé tenké niťovky;penne=šikmo zrezané rúrky;farfalle=motýliky;fusilli=vrtuľky;tagliatelle=dlhé ploché stužky;lasagne=široké pláty;ravioli=plnené štvorčeky;conchiglie=mušličky;cannelloni=veľké rúry na plnenie;orecchiette=malé ušká;gnocchi=zemiakové halušky so zárezmi;tortellini=plnené krúžky
+@q jedlo
+Z ktorého mlieka sa tradične vyrába bryndza?|z ovčieho|z kravského|z kozieho|z byvolieho
+Z ktorého mlieka sa tradične vyrába mozzarella di bufala?|z byvolieho|z ovčieho|z kozieho|z oslieho
+Čo je hlavnou zložkou majonézy popri oleji?|vajcový žĺtok|múka|smotana|škrob
+Ktoré korenie je najdrahšie na svete?|šafran|vanilka|kardamón|škorica
+Ktorý orech sa používa v Nutelle?|lieskový|vlašský|mandľový|kešu
+Ktorý plod sa skrýva v hranolčekoch?|zemiak|batat|kukurica|tekvica
+Z ktorého kontinentu pochádzajú zemiaky?|z Južnej Ameriky|z Európy|z Afriky|z Ázie
+Z ktorej krajiny podľa legendy pochádza káva?|z Etiópie|z Brazílie|z Kolumbie|z Jemenu
+Ktorá krajina je najväčším producentom kávy?|Brazília|Vietnam|Kolumbia|Etiópia
+Ktorá krajina je najväčším producentom čaju?|Čína|India|Srí Lanka|Keňa
+Ktorá krajina je najväčším producentom vína spolu s Francúzskom?|Taliansko|Portugalsko|Čile|Nemecko
+Ako sa volá káva s mliečnou penou v rovnakých tretinách?|cappuccino|espresso|ristretto|lungo
+Ako sa volá malá silná káva pripravená tlakom?|espresso|americano|latte|filtrovaná káva
+Ktorá látka v káve povzbudzuje?|kofeín|teín|nikotín|taurín
+Čo spôsobuje pálivosť čili papričiek?|kapsaicín|kofeín|tanín|pektín
+Akou stupnicou sa meria pálivosť papričiek?|Scovilleovou|Richterovou|Mohsovou|Beaufortovou
+Čo spôsobuje kysnutie cesta?|kvasinky|enzýmy v soli|cukor|vajcia
+Ktorý šéfkuchár je známy krikom v relácii Hell’s Kitchen?|Gordon Ramsay|Jamie Oliver|Paul Bocuse|Anthony Bourdain
+Čo hodnotí Michelinov sprievodca hviezdami?|reštaurácie|hotely|vinárstva|pláže
+Koľko hviezd Michelin je maximum pre reštauráciu?|3|5|4|7
+Aká tepelná úprava je „al dente“?|mierne tvrdé cestoviny na skus|úplne rozvarené|surové mäso|prepečené mäso
+Čo znamená úprava steaku „rare“?|krvavý|prepečený|stredne prepečený|dusený
+Čo znamená úprava steaku „well done“?|prepečený|krvavý|surový|údený
+Ktorý alkohol je základom koktailu mojito?|biely rum|vodka|gin|tequila
+Ktorý alkohol je základom koktailu margarita?|tequila|rum|vodka|gin
+Ktorý alkohol je základom koktailu Cuba Libre?|rum|gin|vodka|whisky
+Čo sa mieša v koktaile gin a tonik okrem ginu?|tonik|cola|sóda s cukrom|zázvorové pivo
+Čo patrí do Bloody Mary?|vodka a paradajkový džús|gin a cola|rum a mlieko|tequila a ananás
+Ktorý vinohradnícky región Slovenska vyrába výber so samorodným vínom a putňami?|Tokaj|Malokarpatský|Južnoslovenský|Nitriansky
+Ktorá odroda je biela?|Rizling rýnsky|Cabernet Sauvignon|Frankovka modrá|Merlot
+Ktorá odroda je červená?|Frankovka modrá|Veltlínske zelené|Rulandské biele|Müller-Thurgau
+Ako sa volá sušené hrozno?|hrozienko|slivka|datľa|figa
+Čím sa tradične plnia parené buchty na Slovensku?|lekvárom|mäsom|kapustou|ryžou
+Čo sa pečie v Skalici na otáčavom valci?|trdelník|štrúdľa|koláčiky|pagáč
+Ktorá polievka sa na Slovensku tradične varí na Vianoce?|kapustnica|paradajková|cibuľačka|gulášová
+Ktorá ryba sa na Slovensku tradične jedáva na Vianoce?|kapor|losos|treska|tuniak

@@ -1,0 +1,73 @@
+@kat Veda a technika
+@t elsym | Ktorý chemický prvok má značku {}? | Akú chemickú značku má {}?
+H=vodík;He=hélium;Li=lítium;Be=berýlium;B=bór;C=uhlík;N=dusík;O=kyslík;F=fluór;Ne=neón;Na=sodík;Mg=horčík;Al=hliník;Si=kremík;P=fosfor;S=síra;Cl=chlór;Ar=argón;K=draslík;Ca=vápnik;Sc=skandium;Ti=titán;V=vanád;Cr=chróm;Mn=mangán;Fe=železo;Co=kobalt;Ni=nikel;Cu=meď;Zn=zinok;Ga=gálium;Ge=germánium;As=arzén;Se=selén;Br=bróm;Kr=kryptón;Rb=rubídium;Sr=stroncium;Y=ytrium;Zr=zirkónium;Nb=niób;Mo=molybdén;Tc=technécium;Ru=ruténium;Rh=ródium;Pd=paládium;Ag=striebro;Cd=kadmium;In=indium;Sn=cín;Sb=antimón;Te=telúr;I=jód;Xe=xenón;Cs=cézium;Ba=bárium;La=lantán;Ce=cér;Nd=neodým;Eu=európium;Gd=gadolínium;Hf=hafnium;Ta=tantal;W=volfrám;Re=rénium;Os=osmium;Ir=irídium;Pt=platina;Au=zlato;Hg=ortuť;Tl=tálium;Pb=olovo;Bi=bizmut;Po=polónium;At=astát;Rn=radón;Fr=francium;Ra=rádium;Ac=aktínium;Th=tórium;U=urán;Np=neptúnium;Pu=plutónium;Am=amerícium;Cm=curium;Cf=kalifornium;Es=einsteinium;Fm=fermium;Md=mendelevium;No=nobelium;Lr=lawrencium
+@y elnum | Aké protónové číslo má {}? | Ktorý prvok má protónové číslo {}?
+vodík=1;hélium=2;lítium=3;berýlium=4;bór=5;uhlík=6;dusík=7;kyslík=8;fluór=9;neón=10;sodík=11;horčík=12;hliník=13;kremík=14;fosfor=15;síra=16;chlór=17;argón=18;draslík=19;vápnik=20;titán=22;chróm=24;železo=26;kobalt=27;nikel=28;meď=29;zinok=30;bróm=35;striebro=47;cín=50;jód=53;xenón=54;platina=78;zlato=79;ortuť=80;olovo=82;urán=92
+@t ellat | Ktorý prvok má latinský názov {}? | Aký je latinský názov prvku {}?
+Hydrogenium=vodík;Oxygenium=kyslík;Nitrogenium=dusík;Carboneum=uhlík;Natrium=sodík;Kalium=draslík;Ferrum=železo;Cuprum=meď;Argentum=striebro;Aurum=zlato;Hydrargyrum=ortuť;Plumbum=olovo;Stannum=cín;Stibium=antimón;Silicium=kremík;Sulphur=síra;Magnesium=horčík;Aluminium=hliník;Wolframium=volfrám;Bismuthum=bizmut
+@t chem | Aký je bežný názov alebo zloženie látky so vzorcom {}? | Aký vzorec má {}?
+H₂O=voda;NaCl=kuchynská soľ;CO₂=oxid uhličitý;CO=oxid uhoľnatý;NH₃=amoniak;CH₄=metán;H₂SO₄=kyselina sírová;HCl=kyselina chlorovodíková;HNO₃=kyselina dusičná;NaOH=hydroxid sodný;CaCO₃=uhličitan vápenatý (vápenec);C₂H₅OH=etanol;C₆H₁₂O₆=glukóza;H₂O₂=peroxid vodíka;NaHCO₃=sóda bikarbóna;O₃=ozón;N₂O=rajský plyn;Fe₂O₃=oxid železitý (hrdza);SiO₂=oxid kremičitý (kremeň);CaO=pálené vápno;C₆H₆=benzén;CH₃OH=metanol;C₃H₈=propán;H₃PO₄=kyselina fosforečná;H₂S=sírovodík;C₂H₂=acetylén;KNO₃=dusičnan draselný (liadok)
+@t inv | Kto vynašiel alebo zostrojil {}? | Čo vynašiel alebo zostrojil {}?
+telefón (patent 1876)=Alexander Graham Bell;dynamit=Alfred Nobel;parný stroj s kondenzátorom=James Watt;parnú lokomotívu Rocket=George Stephenson;kníhtlač s pohyblivými literami v Európe=Johannes Gutenberg;hromozvod v Amerike=Benjamin Franklin;fonograf=Thomas Alva Edison;striedavý indukčný motor=Nikola Tesla;padák s patentom v USA 1914=Štefan Banič;lodnú skrutku (rakúsky lesník)=Jozef Ressel;elektrickú batériu (stĺp)=Alessandro Volta;dieselový motor=Rudolf Diesel;teplovzdušný balón=bratia Montgolfierovci;prvé motorové lietadlo=bratia Wrightovci;World Wide Web=Tim Berners-Lee;Rubikovu kocku=Ernő Rubik;guľôčkové pero=László Bíró;slepecké písmo=Louis Braille;kontaktné šošovky z hydrogélu=Otto Wichterle;revolver=Samuel Colt;samopal AK-47=Michail Kalašnikov;šijací stroj s patentom 1846=Elias Howe;telegrafnú abecedu=Samuel Morse;bezdrôtový telegraf ocenený Nobelovou cenou=Guglielmo Marconi;ortuťový barometer=Evangelista Torricelli;mechanickú kalkulačku Pascalinu=Blaise Pascal;analytický stroj – predchodcu počítača=Charles Babbage;stierače skla auta=Mary Andersonová;televízny prenos (škótsky priekopník)=John Logie Baird;vulkanizáciu kaučuku=Charles Goodyear;automobil s benzínovým motorom (patent 1886)=Karl Benz;pásovú výrobu Fordu T=Henry Ford;kinematograf=bratia Lumièrovci;bezpečnostný výťah=Elisha Otis;dagerotypiu=Louis Daguerre;moderný vrtuľník VS-300=Igor Sikorskij;zrkadlový ďalekohľad=Isaac Newton;holografiu=Dennis Gabor;očkovanie proti kiahňam=Edward Jenner;očkovanie proti besnote=Louis Pasteur;suchý zips=George de Mestral;počítačovú myš=Douglas Engelbart
+@t sci | Čo je hlavným prínosom vedca menom {}? | Ktorý vedec sa preslávil týmto: {}?
+Albert Einstein=teória relativity;Alexander Fleming=objav penicilínu;Wilhelm Conrad Röntgen=objav lúčov X;Charles Darwin=teória evolúcie prírodným výberom;Isaac Newton=gravitačný zákon a tri pohybové zákony;Mikuláš Koperník=heliocentrický model;Johannes Kepler=zákony pohybu planét;Galileo Galilei=pozorovanie mesiacov Jupitera ďalekohľadom;Dmitrij Mendelejev=periodická tabuľka prvkov;Gregor Mendel=zákony dedičnosti;Mária Curie-Skłodowská=objav polónia a rádia;Niels Bohr=model atómu s energetickými hladinami;Ernest Rutherford=objav atómového jadra;J. J. Thomson=objav elektrónu;James Chadwick=objav neutrónu;Max Planck=kvantová hypotéza;Werner Heisenberg=princíp neurčitosti;Erwin Schrödinger=vlnová rovnica a myšlienkový pokus s mačkou;Michael Faraday=elektromagnetická indukcia;James Clerk Maxwell=rovnice elektromagnetického poľa;Archimedes=zákon o vztlaku;Pytagoras=veta o pravouhlom trojuholníku;Euklides=Základy geometrie;Alfred Wegener=teória kontinentálneho driftu;James Watson a Francis Crick=dvojitá špirála DNA;Edwin Hubble=dôkaz rozpínania vesmíru;Stephen Hawking=žiarenie čiernych dier;Peter Higgs=predpoveď bozónu dávajúceho časticiam hmotnosť;Alan Turing=prelomenie Enigmy a základy informatiky;Antoine Lavoisier=zákon zachovania hmotnosti;Carl Linné=dvojmenná nomenklatúra druhov;Robert Koch=objav pôvodcu tuberkulózy;Sigmund Freud=psychoanalýza;Ivan Pavlov=podmienené reflexy;Karl Landsteiner=objav krvných skupín;Enrico Fermi=prvý jadrový reaktor;Robert Oppenheimer=vedenie laboratória projektu Manhattan;Georg Ohm=vzťah napätia, prúdu a odporu;André-Marie Ampère=základy elektrodynamiky prúdov;Christian Doppler=zmena frekvencie pri pohybe zdroja;Ada Lovelaceová=prvý algoritmus pre Babbageov stroj;Jane Goodallová=výskum šimpanzov;Konrad Lorenz=vtlačenie (imprinting) u húsat;Jan Evangelista Purkyně=objav buniek v mozočku;Kurt Gödel=vety o neúplnosti;Carl Friedrich Gauss=„knieža matematikov“ a normálne rozdelenie;Leonhard Euler=úloha o mostoch Königsbergu;Pierre de Fermat=veľká veta dokázaná až v roku 1994
+@t unit | Ktorá veličina sa meria v jednotke {}? | V akej jednotke sa meria {}?
+newton=sila;pascal=tlak;joule=energia a práca;watt=výkon;volt=elektrické napätie;ampér=elektrický prúd;ohm=elektrický odpor;hertz=frekvencia;kelvin=termodynamická teplota;kandela=svietivosť;lumen=svetelný tok;lux=osvetlenie;coulomb=elektrický náboj;farad=elektrická kapacita;henry=indukčnosť;tesla=magnetická indukcia;becquerel=rádioaktivita;mol=látkové množstvo;decibel=hladina hluku;dioptria=optická mohutnosť šošovky;karát=hmotnosť drahokamov;námorná míľa=vzdialenosť na mori;uzol=rýchlosť lode;hektár=plocha pozemkov;bit=množstvo informácie;sievert=dávka ožiarenia;parsek=vzdialenosť vo vesmíre;meter za sekundu na druhú=zrýchlenie
+@t branch | Čo skúma {}? | Ako sa nazýva veda, ktorá skúma {}?
+ornitológia=vtáky;ichtyológia=ryby;entomológia=hmyz;herpetológia=plazy a obojživelníky;mykológia=huby;botanika=rastliny;zoológia=živočíchy;geológia=stavbu Zeme a horniny;seizmológia=zemetrasenia;vulkanológia=sopky;meteorológia=počasie;hydrológia=vody na Zemi;speleológia=jaskyne;paleontológia=skameneliny a vyhynutý život;archeológia=minulosť podľa hmotných pamiatok;numizmatika=mince a platidlá;heraldika=erby;etymológia=pôvod slov;grafológia=rukopis;genealógia=rodokmene;kryptológia=šifry;demografia=obyvateľstvo;etnografia=ľudovú kultúru národov;etológia=správanie zvierat;gerontológia=starnutie;onkológia=nádory;kardiológia=srdce;dendrológia=stromy a dreviny;kynológia=psy;genetika=dedičnosť;ekológia=vzťahy organizmov a prostredia;astronómia=vesmírne telesá;vexikológia=vlajky;toxikológia=jedy;kinetika=rýchlosť dejov;optika=svetlo;akustika=zvuk;pedológia=pôdu;virológia=vírusy;glaciológia=ľadovce;lingvistika=jazyk
+@t prefix | Aký násobok vyjadruje predpona {}? | Ktorá predpona vyjadruje {}?
+kilo=tisíc;mega=milión;giga=miliarda;tera=bilión;peta=biliarda;hekto=sto;deka=desať;deci=desatina;centi=stotina;mili=tisícina;mikro=milióntina;nano=miliardtina;piko=bilióntina
+@t comp2 | Kto založil alebo spoluzaložil spoločnosť {}? | Ktorú spoločnosť založil(i) alebo spoluzaložil(i) {}?
+Microsoft=Bill Gates;Apple=Steve Jobs;Amazon=Jeff Bezos;Facebook=Mark Zuckerberg;Google=Larry Page a Sergey Brin;SpaceX=Elon Musk;Wikipedia=Jimmy Wales;Twitter=Jack Dorsey;Alibaba=Jack Ma;IKEA=Ingvar Kamprad;Dell=Michael Dell;Oracle=Larry Ellison;Netflix=Reed Hastings;ESET=Miroslav Trnka a Peter Paško;Virgin=Richard Branson;Sygic=Michal Štencl;Linux (jadro)=Linus Torvalds;Telegram=Pavel Durov;Nvidia=Jensen Huang;Baťa=Tomáš Baťa;Dyson=James Dyson;Walmart=Sam Walton
+@t compctry | Z ktorej krajiny pochádza značka {}? | -
+Samsung=Južná Kórea;Hyundai=Južná Kórea;LG=Južná Kórea;Sony=Japonsko;Toyota=Japonsko;Nintendo=Japonsko;Honda=Japonsko;Canon=Japonsko;Mazda=Japonsko;Huawei=Čína;Xiaomi=Čína;Lenovo=Čína;BYD=Čína;Nokia=Fínsko;Ericsson=Švédsko;Volvo=Švédsko;IKEA=Švédsko;H&M=Švédsko;LEGO=Dánsko;Carlsberg=Dánsko;Philips=Holandsko;Heineken=Holandsko;Siemens=Nemecko;BMW=Nemecko;Adidas=Nemecko;Bosch=Nemecko;SAP=Nemecko;Renault=Francúzsko;Michelin=Francúzsko;L’Oréal=Francúzsko;Citroën=Francúzsko;Ferrari=Taliansko;Fiat=Taliansko;Ferrero=Taliansko;Gucci=Taliansko;Zara=Španielsko;SEAT=Španielsko;Nestlé=Švajčiarsko;Rolex=Švajčiarsko;Red Bull=Rakúsko;Swarovski=Rakúsko;Škoda=Česko;Jawa=Česko;Dacia=Rumunsko;Rolls-Royce=Spojené kráľovstvo;Jaguar=Spojené kráľovstvo;Tata=India;Tesla=USA;Harley-Davidson=USA;Nike=USA;Ford=USA;Acer=Taiwan;ESET=Slovensko;Spotify=Švédsko;Skype (vývojári)=Estónsko;Embraer=Brazília;Allegro=Poľsko
+@t abbr | Čo znamená skratka {}? | -
+WWW=World Wide Web;USB=Universal Serial Bus;CPU=Central Processing Unit;RAM=Random Access Memory;PDF=Portable Document Format;GPS=Global Positioning System;HTML=HyperText Markup Language;HTTP=HyperText Transfer Protocol;LED=Light-Emitting Diode;GPU=Graphics Processing Unit;SMS=Short Message Service;DNS=Domain Name System;VPN=Virtual Private Network;AI=Artificial Intelligence;IP=Internet Protocol;SSD=Solid-State Drive;BIOS=Basic Input/Output System;LAN=Local Area Network;URL=Uniform Resource Locator;LCD=Liquid Crystal Display
+@t mineral | Aká je tvrdosť nerastu {} na Mohsovej stupnici? | Ktorý nerast má na Mohsovej stupnici tvrdosť {}?
+mastenec=1;sadrovec=2;kalcit=3;fluorit=4;apatit=5;ortoklas=6;kremeň=7;topás=8;korund=9;diamant=10
+@q ved
+Ktorý plyn tvorí najväčšiu časť zemskej atmosféry?|dusík|kyslík|argón|oxid uhličitý
+Koľko percent atmosféry tvorí približne kyslík?|21 %|78 %|50 %|10 %
+Aká je približná rýchlosť svetla vo vákuu?|300 000 km/s|150 000 km/s|30 000 km/s|3 000 km/s
+Aká je približná rýchlosť zvuku vo vzduchu?|340 m/s|150 m/s|1 000 m/s|3 400 m/s
+Pri akej teplote voda vrie pri normálnom tlaku?|100 °C|90 °C|110 °C|120 °C
+Koľko stupňov Celzia je absolútna nula?|−273,15 °C|−100 °C|−459,67 °C|0 °C
+Koľko stupňov Celzia je 32 °F?|0 °C|10 °C|32 °C|−18 °C
+Ktorý kov je pri izbovej teplote kvapalný?|ortuť|cín|olovo|zinok
+Ktorý prvok je najľahší?|vodík|hélium|lítium|kyslík
+Ktorý prírodný materiál je najtvrdší?|diamant|korund|kremeň|topás
+Z akých dvoch kovov sa skladá bronz?|z medi a cínu|z medi a zinku|zo železa a niklu|z olova a cínu
+Z akých dvoch kovov sa skladá mosadz?|z medi a zinku|z medi a cínu|z hliníka a medi|zo striebra a zlata
+Čo vzniká zliatinou železa a uhlíka?|oceľ|bronz|mosadz|dural
+Aké pH má čistá voda?|7|5|9|1
+Ako sa volá látka s pH nižším ako 7?|kyselina|zásada|soľ|oxid
+Ktorý plyn spôsobuje bublinky v minerálke?|oxid uhličitý|kyslík|dusík|vodík
+Ktorý plyn sa používa v balónoch, lebo je ľahší ako vzduch a nehorí?|hélium|vodík|argón|propán
+Ako sa volá prechod látky z pevného skupenstva priamo do plynného?|sublimácia|kondenzácia|tuhnutie|destilácia
+Ako sa volá premena plynu na kvapalinu?|kondenzácia|sublimácia|vyparovanie|topenie
+Aký náboj má elektrón?|záporný|kladný|nijaký|premenlivý
+Ktorá častica nemá elektrický náboj?|neutrón|protón|elektrón|pozitrón
+Ktoré škodlivé žiarenie zachytáva ozónová vrstva?|ultrafialové|infračervené|rádiové|mikrovlnné
+Aká farba má v dúhe najväčšiu vlnovú dĺžku?|červená|fialová|modrá|zelená
+Koľko bitov má jeden bajt?|8|4|16|10
+Ktorá číselná sústava používa iba 0 a 1?|dvojková|desiatková|osmičková|šestnástková
+Kto je považovaný za tvorcu jazyka Python?|Guido van Rossum|James Gosling|Bjarne Stroustrup|Dennis Ritchie
+Ktorý programovací jazyk vytvoril James Gosling?|Java|Python|C++|Pascal
+Ako sa volal počítač, ktorý vyhral v súťaži Jeopardy!?|Watson|Deep Blue|HAL 9000|Eliza
+Ako sa volal prvý telefón Apple uvedený v roku 2007?|iPhone|iPod touch|Newton|iPad
+Čo meria seizmograf?|otrasy zeme|tlak vzduchu|vlhkosť|rýchlosť vetra
+Čo meria barometer?|tlak vzduchu|teplotu|vlhkosť|rýchlosť vetra
+Čo meria anemometer?|rýchlosť vetra|tlak vzduchu|zrážky|hĺbku mora
+Čo meria hygrometer?|vlhkosť vzduchu|tlak vzduchu|teplotu|zrážky
+Čo meria tachometer?|rýchlosť|vzdialenosť|teplotu|hmotnosť
+Čo meria výškomer (altimeter)?|nadmorskú výšku|hĺbku|rýchlosť|sklon
+Aký prístroj meria hĺbku mora zvukom?|sonar|radar|sextant|teodolit
+Ako sa volá prvá naklonovaná ovca?|Dolly|Molly|Polly|Lolly
+Ako sa volal projekt vývoja prvej atómovej bomby?|Manhattan|Apollo|Overlord|Barbarossa
+V ktorom meste sídli CERN?|pri Ženeve|pri Paríži|pri Mníchove|pri Bruseli
+Koľko chemických prvkov obsahuje dnešná periodická tabuľka?|118|108|112|126
+Do ktorej skupiny patria hélium, neón a argón?|vzácne plyny|halogény|alkalické kovy|aktinoidy
+Do ktorej skupiny patria fluór, chlór a jód?|halogény|vzácne plyny|alkalické kovy|lantanoidy
+Do ktorej skupiny patria sodík, draslík a lítium?|alkalické kovy|halogény|vzácne plyny|drahé kovy
+Ktorá zložka vzduchu je nevyhnutná pre horenie?|kyslík|dusík|argón|oxid uhličitý
+Akú silu opisuje jablko v známej historke o Newtonovi?|gravitáciu|trenie|odstredivú silu|vztlak

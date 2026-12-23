@@ -1,0 +1,54 @@
+@kat Mytológia a náboženstvo
+@t gr | Čomu vládlo v gréckej mytológii božstvo {}? | Ktoré grécke božstvo vládlo tejto oblasti: {}?
+Zeus=obloha a blesky, vládca bohov;Poseidón=more;Hádes=podsvetie;Afrodita=láska a krása;Aténa=múdrosť a remeslá;Ares=vojna;Apolón=slnko, hudba a veštby;Artemis=lov a mesiac;Hermes=obchod, cestovatelia a posol bohov;Dionýzos=víno a zábava;Héfaistos=oheň a kováčstvo;Héra=manželstvo;Demeter=úroda;Hestia=rodinný kozub;Eros=zamilovanosť;Niké=víťazstvo;Hypnos=spánok;Morfeus=sny;Thanatos=smrť;Asklépios=lekárstvo;Nemesis=pomsta;Eós=ranné zore;Iris=dúha;Pan=pastieri a príroda;Tyché=šťastná náhoda;Aiolos=vetry;Themis=spravodlivosť
+@t rom | Ktorý rímsky boh zodpovedá gréckemu božstvu {}? | Ktorému gréckemu božstvu zodpovedá rímske božstvo {}?
+Zeus=Jupiter;Héra=Juno;Poseidón=Neptún;Hádes=Pluto;Afrodita=Venuša;Aténa=Minerva;Ares=Mars;Artemis=Diana;Hermes=Merkúr;Dionýzos=Bakchus;Héfaistos=Vulkán;Demeter=Ceres;Hestia=Vesta;Eros=Amor;Niké=Viktória;Kronos=Saturn;Hélios=Sol;Eós=Aurora;Herakles=Herkules;Odyseus=Ulixes
+@t myth | Kým alebo čím bol(a) {}? | O kom hovoria mýty: {}?
+Minotaurus=netvor s telom človeka a býčou hlavou;Medúza=žena s hadmi namiesto vlasov;Pegas=okrídlený kôň;Kerberos=trojhlavý pes strážiaci podsvetie;Sizyfos=muž odsúdený večne tlačiť balvan;Tantalos=muž trpiaci večným hladom a smädom;Prometeus=titán, ktorý dal ľuďom oheň;Atlas=titán nesúci oblohu;Ikaros=mladík, ktorý vzlietol príliš blízko k slnku;Daidalos=staviteľ labyrintu;Narcis=mladík zamilovaný do vlastného odrazu;Pandora=žena, ktorá otvorila skrinku plnú pohrôm;Ariadna=kráľovská dcéra, ktorá dala Téseovi niť;Téseus=hrdina, ktorý zabil Minotaura;Perzeus=hrdina, ktorý zabil Medúzu;Iáson=vodca Argonautov za zlatým rúnom;Achilles=bojovník zraniteľný len na päte;Paris=trójsky princ, ktorý uniesol Helenu;Orfeus=spevák, ktorý šiel do podsvetia za Eurydikou;Cháron=prievozník duší cez rieku;Polyfémos=jednooký kyklop oslepený Odyseom;Sfinga=tvor kladúci pocestným hádanku;Kassandra=veštkyňa, ktorej nikto neveril;Midas=kráľ, ktorý menil všetko na zlato;Oidipus=kráľ, ktorý nevedomky zabil otca a oženil sa s matkou;Hydra=had s dorastajúcimi hlavami;Kentaur=bytosť napoly človek a napoly kôň;Fénix=vták vstávajúci z popola;Romulus=legendárny zakladateľ Ríma;Sirény=bytosti lákajúce námorníkov spevom;Laokoón=kňaz, ktorý varoval pred trójskym koňom
+@t other | Do ktorej mytológie patrí {}? | -
+Odin=severská;Thor=severská;Loki=severská;Freya=severská;Valhalla=severská;Fenrir=severská;Ra=egyptská;Anubis=egyptská;Osiris=egyptská;Isis=egyptská;Hórus=egyptská;Tovt=egyptská;Bastet=egyptská;Perún=slovanská;Veles=slovanská;Morena=slovanská;Svarog=slovanská;Mokoš=slovanská;Višnu=hinduistická;Šiva=hinduistická;Ganéša=hinduistická;Kálí=hinduistická;Brahma=hinduistická;Quetzalcóatl=aztécka;Huitzilopochtli=aztécka;Amaterasu=japonská (šintoistická);Gilgameš=mezopotámska;Ištar=mezopotámska;Marduk=mezopotámska;Cernunnos=keltská;Viracocha=incká;Väinämöinen=fínska
+@t egypt | Aký vzhľad alebo úlohu mal boh {}? | Ktorý boh starého sveta je opísaný takto: {}?
+Anubis=boh so šakalou hlavou, sprievodca mŕtvych;Hórus=boh so sokolou hlavou;Bastet=bohyňa v podobe mačky;Tovt=boh písma s hlavou ibisa;Osiris=vládca egyptského podsvetia;Ra=boh slnka v Egypte;Sobek=boh s krokodílou hlavou;Thor=severský boh hromu s kladivom;Odin=jednooký vládca severských bohov;Loki=severský boh ľsti;Perún=slovanský boh hromu a blesku;Veles=slovanský boh dobytka a podsvetia;Morena=slovanská bohyňa zimy a smrti;Ganéša=hinduistický boh so slonou hlavou;Šiva=hinduistický boh ničiteľ;Višnu=hinduistický boh udržiavateľ sveta;Brahma=hinduistický boh stvoriteľ;Quetzalcóatl=aztécky operený had
+@t rel | S ktorým náboženstvom sa spája {}? | -
+synagóga=judaizmus;Tóra=judaizmus;rabín=judaizmus;menora=judaizmus;chanuka=judaizmus;jom kipur=judaizmus;mešita=islam;Korán=islam;ramadán=islam;imám=islam;Kaaba=islam;muezín=islam;evanjelium=kresťanstvo;Vianoce=kresťanstvo;krst=kresťanstvo;Turíce=kresťanstvo;dalajláma=budhizmus;nirvána a osemdielna cesta=budhizmus;stúpa=budhizmus;Diwali=hinduizmus;Védy=hinduizmus;posvätná Ganga=hinduizmus;chrám s bránou torii=šintoizmus;zlatý chrám v Amritsare=sikhizmus;turban a päť symbolov K=sikhizmus;Tao te ťing=taoizmus;jin a jang=taoizmus
+@t patron | Patrónom koho alebo čoho je {}? | Ktorý svätec je patrónom: {}?
+svätý Florián=hasiči;svätý Hubert=poľovníci;svätý Krištof=vodiči a cestujúci;svätá Barbora=baníci;svätá Cecília=hudobníci;svätý Václav=České krajiny;svätý Patrik=Írsko;svätý Juraj=Anglicko a skauti;svätý Urban=vinohradníci;svätý Mikuláš=deti a námorníci;svätý František z Assisi=zvieratá a ekológia;svätý Valentín=zaľúbení;svätý Cyril a svätý Metod=Európa a slovanské národy;svätý Lukáš=lekári;svätý Jozef=robotníci a tesári;svätý Peter=rybári;svätá Apolónia=zubári;svätý Ján Nepomucký=mosty a spovedné tajomstvo;svätý Ondrej=Škótsko
+@t bible | Čo sa v Biblii spája s postavou: {}? | Ktorá biblická postava sa spája s príbehom: {}?
+Noe=archa a potopa;Mojžiš=desať prikázaní;Dávid=víťazstvo nad Goliášom;Samson=sila ukrytá vo vlasoch;Jonáš=tri dni v útrobách veľkej ryby;Daniel=jama levová;Šalamún=múdry rozsudok o dieťati;Judáš=zrada za tridsať strieborných;Kain=vražda vlastného brata;Abrahám=ochota obetovať syna Izáka;Jób=trpezlivosť v utrpení;Lazár=vzkriesenie z mŕtvych;Tomáš=neveriaci apoštol;Peter=trojité zapretie pred zaspievaním kohúta;Pavol=obrátenie na ceste do Damasku;Eva=ochutnanie zakázaného ovocia;Pilát=umytie rúk pri odsúdení;Salome=žiadosť o hlavu Jána Krstiteľa;Jozef Egyptský=výklad faraónových snov;Herodes=vraždenie neviniatok;Lótova žena=premena na soľný stĺp
+@q nab
+Koľko apoštolov mal Ježiš?|12|10|7|14
+Koľko je smrteľných (hlavných) hriechov?|7|10|5|12
+Koľko je Božích prikázaní?|10|12|7|9
+V ktorom meste sa podľa Biblie narodil Ježiš?|v Betleheme|v Nazarete|v Jeruzaleme|v Jerichu
+Koľko dní trval podľa Biblie pôst Ježiša na púšti?|40|30|12|7
+Kto napísal Knihu žalmov podľa tradície?|Dávid|Mojžiš|Izaiáš|Daniel
+Ako sa volá prvá kniha Biblie?|Genezis|Exodus|Levitikus|Numeri
+Ako sa volá posledná kniha Biblie?|Zjavenie (Apokalypsa)|Skutky apoštolov|Malachiáš|List Hebrejom
+Ktorí traja mudrci priniesli Ježiškovi dary?|Gašpar, Melichar, Baltazár|Peter, Pavol, Ján|Matúš, Marek, Lukáš|Šem, Cham, Jafet
+Aké dary priniesli traja mudrci?|zlato, kadidlo, myrhu|zlato, striebro, bronz|chlieb, víno, soľ|med, mlieko, olej
+Ako sa volal archanjel, ktorý zvestoval Márii narodenie Ježiša?|Gabriel|Michal|Rafael|Uriel
+Na ktorom vrchu dostal Mojžiš desatoro?|na Sinaji|na Golgote|na Ararate|na Tábore
+Na ktorom vrchu pristála Noemova archa po potope podľa tradície?|na Ararate|na Sinaji|na Olympe|na Sione
+Do ktorého mesta putujú moslimovia na hadždž?|do Mekky|do Mediny|do Jeruzalema|do Káhiry
+Koľkokrát denne sa majú moslimovia modliť?|5|3|7|2
+Koľko pilierov má islam?|5|3|7|10
+Ako sa volal prvý pápež podľa tradície?|svätý Peter|svätý Pavol|svätý Linus|svätý Klement
+Z ktorej krajiny pochádzal pápež František?|z Argentíny|z Brazílie|zo Španielska|z Talianska
+Z ktorej krajiny pochádzal pápež Benedikt XVI.?|z Nemecka|z Rakúska|z Poľska|z Talianska
+Ako sa volal občianskym menom pápež Ján Pavol II.?|Karol Wojtyła|Joseph Ratzinger|Jorge Bergoglio|Albino Luciani
+Aké meno prijal pápež zvolený v máji 2025?|Lev XIV.|Pius XIII.|František II.|Ján XXIV.
+Čo pripomína Veľký piatok?|ukrižovanie Ježiša|vzkriesenie Ježiša|poslednú večeru|zoslanie Ducha Svätého
+Ktorá rieka v gréckom podsvetí spôsobovala zabudnutie?|Léthé|Styx|Acherón|Kokytos
+Na ktorej hore sídlili grécki bohovia?|Olymp|Parnas|Ossa|Ída
+Koľko úloh musel splniť Herakles?|12|10|7|9
+Koľko bolo múz v gréckej mytológii?|9|7|12|3
+Akú podobu na seba vzal Zeus, keď uniesol Európu?|býka|labute|orla|hada
+V podobe akého zvieraťa prišiel Zeus za Lédou?|labute|býka|orla|koňa
+Čo hodila bohyňa sváru na svadobnú hostinu?|zlaté jablko|zlatý prsteň|krvavý meč|čiernu ružu
+Ako sa volá severský koniec sveta?|ragnarök|valhalla|yggdrasil|midgard
+Ako sa volá svetový strom v severskej mytológii?|Yggdrasil|Mjölnir|Bifröst|Asgard
+Koľko nôh mal Odinov kôň Sleipnir?|8|6|4|3
+Ako sa volá kladivo boha Thora v severskej mytológii?|Mjölnir|Gungnir|Excalibur|Durandal
+Ktorý legendárny kráľ mal meč Excalibur?|Artuš|Lear|Richard|Alfréd
+Ako sa volal čarodejník pri dvore kráľa Artuša?|Merlin|Gandalf|Prospero|Mordred
+Ktorú slovanskú bohyňu vynášajú na jar a hádžu do vody?|Morenu|Mokoš|Ladu|Vesnu

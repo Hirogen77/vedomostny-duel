@@ -1,0 +1,98 @@
+@kat Príroda
+@t latin | Ktorý živočích má vedecký názov {}? | Aký vedecký názov má {}?
+@s
+Canis lupus=vlk dravý;Vulpes vulpes=líška hrdzavá;Ursus arctos=medveď hnedý;Lynx lynx=rys ostrovid;Felis silvestris=mačka divá;Cervus elaphus=jeleň lesný;Capreolus capreolus=srnec lesný;Sus scrofa=diviak lesný;Lepus europaeus=zajac poľný;Sciurus vulgaris=veverica stromová;Castor fiber=bobor vodný;Lutra lutra=vydra riečna;Meles meles=jazvec lesný;Marmota marmota=svišť vrchovský;Panthera leo=lev;Panthera tigris=tiger;Panthera pardus=leopard;Acinonyx jubatus=gepard;Equus caballus=kôň domáci;Bos taurus=tur domáci;Ovis aries=ovca domáca;Capra hircus=koza domáca;Loxodonta africana=slon africký;Ailuropoda melanoleuca=panda veľká;Rupicapra rupicapra=kamzík vrchovský;Homo sapiens=človek rozumný;Pan troglodytes=šimpanz;Gorilla gorilla=gorila;Balaenoptera musculus=vráskavec obrovský (modrá veľryba);Orcinus orca=kosatka dravá;Bison bonasus=zubor hrivnatý;Alces alces=los
+@s
+Aquila chrysaetos=orol skalný;Bubo bubo=výr skalný;Ciconia ciconia=bocian biely;Hirundo rustica=lastovička obyčajná;Passer domesticus=vrabec domový;Turdus merula=drozd čierny;Parus major=sýkorka veľká;Corvus corax=krkavec čierny;Pica pica=straka čiernozobá;Cuculus canorus=kukučka obyčajná;Tetrao urogallus=hlucháň hôrny;Falco peregrinus=sokol sťahovavý;Anas platyrhynchos=kačica divá;Cygnus olor=labuť hrbozobá;Struthio camelus=pštros;Upupa epops=dudok chochlatý;Alcedo atthis=rybárik riečny
+@s
+Salamandra salamandra=salamandra škvrnitá;Bufo bufo=ropucha bradavičnatá;Vipera berus=vretenica severná;Natrix natrix=užovka obojková;Anguis fragilis=slepúch lámavý;Salmo trutta=pstruh potočný;Cyprinus carpio=kapor rybničný;Esox lucius=šťuka severná;Hucho hucho=hlavátka podunajská;Apis mellifera=včela medonosná;Lucanus cervus=roháč obyčajný;Lumbricus terrestris=dážďovka zemná;Helix pomatia=slimák záhradný;Sander lucioperca=zubáč veľkoústy;Silurus glanis=sumec veľký;Papilio machaon=vidlochvost feniklový
+@t plant | Ktorá rastlina má vedecký názov {}? | Aký vedecký názov má {}?
+Taraxacum officinale=púpava lekárska;Matricaria chamomilla=rumanček kamilkový;Bellis perennis=sedmokráska obyčajná;Urtica dioica=pŕhľava dvojdomá;Quercus robur=dub letný;Fagus sylvatica=buk lesný;Picea abies=smrek obyčajný;Abies alba=jedľa biela;Pinus sylvestris=borovica lesná;Betula pendula=breza previsnutá;Larix decidua=smrekovec opadavý;Taxus baccata=tis obyčajný;Acer platanoides=javor mliečny;Tilia cordata=lipa malolistá;Helianthus annuus=slnečnica ročná;Solanum tuberosum=ľuľok zemiakový;Solanum lycopersicum=rajčiak jedlý;Triticum aestivum=pšenica letná;Zea mays=kukurica siata;Leontopodium alpinum=plesnivec alpínsky;Atropa bella-donna=ľuľkovec zlomocný;Convallaria majalis=konvalinka voňavá;Galanthus nivalis=snežienka jarná;Papaver somniferum=mak siaty;Allium sativum=cesnak kuchynský;Allium cepa=cibuľa kuchynská;Malus domestica=jabloň domáca;Vitis vinifera=vinič hroznorodý;Hypericum perforatum=ľubovník bodkovaný;Boletus edulis=hríb smrekový;Amanita phalloides=muchotrávka zelená;Amanita muscaria=muchotrávka červená;Cantharellus cibarius=kuriatko jedlé
+@set grp | Čo z uvedeného patrí medzi {}?
+cicavce:delfín;netopier;vtákopysk;tuleň;ježko;krtko;kosatka;mravčiar;lenochod;pásavec;kapybara;koala
+plazy:krokodíl;gekón;leguán;chameleón;kobra;pytón;korytnačka;varan;mamba;aligátor;haterka
+vtáky:tučniak;pštros;emu;kivi;plameniak;kondor;tukan;kolibrík;pelikán;albatros;papuchalk;kakadu
+obojživelníky:mlok;ropucha;rosnička;skokan;salamandra;axolotl;kunka
+ryby:tuniak;treska;morský koník;piraňa;sumec;úhor;žralok;raja;losos;mečiar;šťuka
+hmyz:mravec;vážka;kobylka;lienka;šváb;motýľ;komár;termit;chrobák roháč;bzdocha;cikáda
+pavúkovce:škorpión;kliešť;tarantula;kosec;snovačka;roztoč;križiak
+kôrovce:krab;kreveta;homár;rak;langusta;krill
+mäkkýše:chobotnica;sépia;slimák;ustrica;kalmar;slávka
+@set tree | Ktorý z týchto stromov či krov patrí medzi {}?
+ihličnaté dreviny:smrek;jedľa;borovica;smrekovec;tis;borievka;céder;cyprus;sekvoja;tuja
+listnaté dreviny:dub;buk;breza;lipa;javor;jaseň;topoľ;brest;hrab;jelša;agát;vŕba
+@set fruit | Čo z uvedeného patrí medzi {}?
+cibuľové zeleniny:cesnak;pór;cibuľa;šalotka;pažítka
+koreňové zeleniny:mrkva;petržlen;cvikla;reďkovka;zeler;paštrnák
+hlúbové zeleniny:kapusta;karfiol;brokolica;kel;kaleráb;ružičkový kel
+strukoviny:šošovica;cícer;fazuľa;hrach;sója;bôb
+citrusové ovocie:pomaranč;grapefruit;citrón;limetka;mandarínka;pomelo
+obilniny:pšenica;raž;jačmeň;ovos;kukurica;ryža
+@t young | Ako sa nazýva mláďa, ktorého rodičom je {}? | Mláďaťom ktorého zvieraťa je {}?
+krava=teľa;kôň=žriebä;ovca=jahňa;koza=kozľa;prasa=prasiatko;sliepka=kurča;kačica=káčatko;hus=húsa;pes=šteňa;mačka=mačiatko;medveď=medvieďa;jeleň=jelenča;srna=srnča;somár=osliatko;žaba=žubrienka;motýľ=húsenica;orol=orlíča;lev=levíča
+@t male | Ako sa nazýva samec zvieraťa: {}? | Ku ktorej samici patrí samec {}?
+krava=býk;ovca=baran;koza=cap;prasa=kanec;sliepka=kohút;kačica=káčer;hus=gunár;kobyla=žrebec;mačka=kocúr;včela=trúd;sučka=pes
+@t breed | Z ktorej krajiny pochádza psie plemeno {}? | -
+slovenský čuvač=Slovensko;nemecký ovčiak=Nemecko;rotvajler=Nemecko;dobrman=Nemecko;boxer=Nemecko;čivava=Mexiko;sibírsky husky=Rusko;samojed=Rusko;barzoj=Rusko;akita inu=Japonsko;šiba inu=Japonsko;šarpej=Čína;čau-čau=Čína;pekinský palácový psík=Čína;shih-tzu=Čína;komondor=Maďarsko;puli=Maďarsko;vyžla (maďarský stavač)=Maďarsko;bernardín=Švajčiarsko;bernský salašnícky pes=Švajčiarsko;dalmatín=Chorvátsko;border kólia=Veľká Británia;jorkšírsky teriér=Veľká Británia;bígl=Veľká Británia;írsky seter=Írsko;kráľovský pudel=Francúzsko;francúzsky buldoček=Francúzsko;papillon=Francúzsko;belgický ovčiak malinois=Belgicko;rodézsky ridgeback=južná Afrika;český teriér=Česko;alopekis=Grécko;saluki=Blízky východ;basenji=Kongo
+@t home | Na ktorom kontinente (alebo ostrove) žije vo voľnej prírode {}? | -
+kengura=Austrália;koala=Austrália;vombat=Austrália;emu=Austrália;vtákopysk=Austrália;tasmánsky čert=Austrália;dingo=Austrália;lemur=Madagaskar;fosa=Madagaskar;kivi=Nový Zéland;kakapo=Nový Zéland;tučniak cisársky=Antarktída;panda veľká=Ázia;orangutan=Ázia;tiger=Ázia;komodský varan=Ázia;ťava dvojhrbá=Ázia;jak=Ázia;gorila=Afrika;žirafa=Afrika;zebra=Afrika;hroch=Afrika;okapi=Afrika;surikata=Afrika;šimpanz=Afrika;pakôň=Afrika;lama=Južná Amerika;anakonda=Južná Amerika;lenochod=Južná Amerika;kapybara=Južná Amerika;kondor andský=Južná Amerika;piraňa=Južná Amerika;ara=Južná Amerika;grizly=Severná Amerika;skunk=Severná Amerika;bizón=Severná Amerika;medvedík čistotný (pôvodne)=Severná Amerika;kojot=Severná Amerika;štrkáč=Severná Amerika
+@t food1 | Čím sa živí najmä {}? | -
+koala=listami eukalyptu;panda veľká=bambusom;mravčiar=mravcami a termitmi;kolibrík=nektárom kvetov;žirafa=listami akácií;vráskavec obrovský=krilom;tučniak=rybami a krilom;netopier (európsky)=hmyzom;bobor=kôrou a drevinami;upír (netopier)=krvou;sup=zdochlinami;včela=nektárom a peľom;húsenica priadky morušovej=listami moruše;orlovec riečny=rybami
+@t dino | Čím bol známy {}? | -
+Tyrannosaurus rex=obrovskými čeľusťami a krátkymi prednými končatinami;Triceratops=tromi rohmi a kosteným golierom;Stegosaurus=doskami na chrbte;Brachiosaurus=mimoriadne dlhým krkom;Ankylosaurus=pancierom a kyjakom na chvoste;Pteranodon=schopnosťou lietať;Spinosaurus=vysokým chrbtovým hrebeňom;Velociraptor=kosákovitým pazúrom na nohe
+@q pri
+Ktoré zviera je najrýchlejšie na súši?|gepard|lev|antilopa|kôň
+Ktorý vták je najrýchlejší pri strmhlavom lete?|sokol sťahovavý|orol skalný|albatros|dážďovník
+Ktoré zviera je najväčšie na svete?|vráskavec obrovský|slon africký|žralok veľrybí|kosatka
+Ktorý vták je najväčší na svete?|pštros|emu|kondor|albatros
+Ktorý vták je najmenší na svete?|kolibrík včelí|králik|oriešok|vrabec
+Ktoré zviera je najvyššie na svete?|žirafa|slon|ťava|pštros
+Ktorá ryba je najväčšia na svete?|žralok veľrybí|žralok biely|manta|mesačník
+Ktorá šelma je najväčšia na súši?|medveď biely|tiger|lev|medveď hnedý
+Ktoré cicavce dokážu aktívne lietať?|netopiere|poletuchy|lemury|veverice
+Ktoré dva cicavce kladú vajcia?|vtákopysk a ježura|kengura a koala|netopier a krt|delfín a tuleň
+Koľko nôh má pavúk?|8|6|10|12
+Koľko nôh má hmyz?|6|8|4|10
+Koľko ramien má chobotnica?|8|10|6|12
+Koľko sŕdc má chobotnica?|3|1|2|4
+Koľko žalúdkových častí má krava?|4|3|2|5
+Akú farbu má krv chobotnice?|modrú|červenú|zelenú|bezfarebnú
+Akú farbu má srsť medveďa bieleho v skutočnosti?|priesvitnú|bielu|žltú|sivú
+Akú farbu má koža medveďa bieleho?|čiernu|ružovú|bielu|sivú
+Ako sa volá proces, ktorým rastliny vyrábajú cukor zo svetla?|fotosyntéza|dýchanie|osmóza|kvasenie
+Ktoré farbivo dáva listom zelenú farbu?|chlorofyl|karotén|antokyán|melanín
+Ktorý plyn rastliny pri fotosyntéze uvoľňujú?|kyslík|dusík|oxid uhličitý|metán
+Ktorý strom je najvyšší na svete?|sekvoja vždyzelená|eukalyptus|baobab|jedľa
+Z ktorého stromu sa získava korok?|z duba korkového|z borovice|z brezy|z baobabu
+Z ktorého stromu sa vyrába sirup zobrazený na kanadských suveníroch?|z javora|z brezy|z duba|z lipy
+Ktorý ihličnatý strom na zimu zhadzuje ihličie?|smrekovec|smrek|jedľa|tis
+Ktorá huba je najjedovatejšia na Slovensku?|muchotrávka zelená|muchotrávka červená|hríb satanský|hodvábnica
+Čo je plodom duba?|žaluď|bukvica|šiška|oriešok
+Čo je plodom buka?|bukvica|žaluď|nažka|bobuľa
+Plodom ktorej rastliny je šípka?|ruže|hlohu|bazy|drieňa
+Ako dlho trvá gravidita slona približne?|22 mesiacov|9 mesiacov|12 mesiacov|36 mesiacov
+Koľko dní sedí sliepka na vajciach?|21|14|28|35
+Ako sa volá skupina levov?|svorka|črieda|kŕdeľ|roj
+Ako sa volá skupina včiel, ktorá opúšťa úľ?|roj|svorka|črieda|húf
+Kto je hlavou včelstva?|kráľovná (matka)|trúd|robotnica|vojak
+Ktoré zviera je na logu WWF?|panda|tiger|koala|slon
+Ktoré zviera dokáže meniť farbu tela?|chameleón|varan|leguán|gekón
+Ktorý had je najdlhší na svete?|pytón mriežkovaný|anakonda|kobra kráľovská|mamba čierna
+Ktorý had je na Slovensku jedovatý?|vretenica|užovka obojková|užovka stromová|slepúch
+Ktorá mačkovitá šelma žije na Slovensku?|rys|puma|leopard|karakal
+Ktoré tatranské zviera varuje ostatných hvizdom?|svišť|zajac|veverica|jazvec
+Ako sa volá spánok zvierat počas zimy?|hibernácia|estivácia|migrácia|metamorfóza
+Ako sa volá premena húsenice na motýľa?|metamorfóza|migrácia|mutácia|regenerácia
+Ktorý vták kladie vajcia do cudzích hniezd?|kukučka|straka|sojka|dudok
+Ktorý vták dokáže letieť dozadu?|kolibrík|lastovička|sokol|vrabec
+Ktorý vták dokáže otočiť hlavu približne o 270 stupňov?|sova|holub|orol|bocian
+Čo majú ťavy v hrboch?|tuk|vodu|svaly|vzduch
+Kde žijú tučniaky vo voľnej prírode najmä?|na južnej pologuli|v Arktíde|v Grónsku|na Sibíri
+Kde žije medveď biely?|v Arktíde|v Antarktíde|v Patagónii|v Tibete
+Z ktorého zvieraťa sa získava vlna angora?|z králika|z ovce|z lamy|z kozy
+Z ktorého zvieraťa pochádza kašmír?|z kozy|z ovce|z ťavy|z králika
+Ktorý živočích produkuje hodváb?|priadka morušová|pavúk križiak|včela|termit
+Ktorý živočích vytvára perly?|perlorodka|krab|morská hviezda|koral
+Ako sa volá kríženec koňa a somára, ktorého matkou je kobyla?|mulica|žrebec|zebroid|poník
+Ktorý hmyz spôsobuje prenos malárie?|komár Anopheles|mucha tse-tse|kliešť|voš
+Ktorý hmyz prenáša spavú chorobu?|mucha tse-tse|komár|blcha|ovad

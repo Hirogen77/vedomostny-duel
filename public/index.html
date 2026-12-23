@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<title>Vedomostný duel</title>
+<meta name="claude:search" content="Slovenská vedomostná kvízová hra pre dvoch až piatich hráčov, podobná televíznej súťaži Duel. Hráči prechádzajú tromi kolami: rýchlych desať otázok za minútu, výber témy s vlastným vkladom a kolo, v ktorom tému vyberajú súperi. Na výrazne červenom pozadí sedia ilustrovaní súťažiaci oproti sebe, otázky majú štyri možnosti.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a30f37">
+<meta name="description" content="Vedomostný kvíz naživo pre 2 až 5 hráčov. Založte hru, pošlite kód a hrajte.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" aria-live="off"></main>
+<div id="toast" role="status"></div>
+<div id="net" hidden>Obnovujem spojenie…</div>
+<dialog id="rules">
+  <h2>Ako sa hrá</h2>
+  <h3>1. kolo: minútovka</h3>
+  <p>Desať otázok, 60 sekúnd. Za každú správnu odpoveď 30 €, za všetkých desať navyše 100 €. Chyba nič nestojí, len čas.</p>
+  <h3>2. kolo: vlastná téma</h3>
+  <p>Na striedačku si vyberiete tému a vklad od 10 do 100 €. Správna odpoveď vklad pripíše, nesprávna ho odpočíta. Súper odpovedať nemôže.</p>
+  <h3>3. kolo: tému vyberá súper</h3>
+  <p>Tému vám určí protihráč, vklad od 20 do 200 € volíte sami. Konto môže klesnúť aj do mínusu.</p>
+  <h3>Víťaz</h3>
+  <p>Vyhráva najvyššie konto. Pri zhode rozhoduje počet správnych odpovedí.</p>
+  <p class="credit">Údaje o štátoch: <a href="https://github.com/mledoze/countries">mledoze/countries</a> (ODbL) a Unicode CLDR. Hra nie je produktom STVR.</p>
+  <form method="dialog"><button class="main">Rozumiem</button></form>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

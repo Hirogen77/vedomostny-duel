@@ -1,0 +1,47 @@
+@kat Vesmír
+@t con | Ako sa po slovensky volá súhvezdie {}? | Aký latinský názov má súhvezdie {}?
+Ursa Major=Veľká medvedica;Ursa Minor=Malá medvedica;Cygnus=Labuť;Lyra=Lýra;Aquila=Orol;Canis Major=Veľký pes;Canis Minor=Malý pes;Leo=Lev;Leo Minor=Malý lev;Cancer=Rak;Taurus=Býk;Aries=Baran;Virgo=Panna;Libra=Váhy;Scorpius=Škorpión;Sagittarius=Strelec;Capricornus=Kozorožec;Aquarius=Vodnár;Pisces=Ryby;Gemini=Blíženci;Draco=Drak;Corona Borealis=Severná koruna;Bootes=Pastier;Ophiuchus=Hadonos;Serpens=Had;Auriga=Povozník;Delphinus=Delfín;Crux=Južný kríž;Lepus=Zajac;Lynx=Rys;Corvus=Havran;Crater=Pohár;Cetus=Veľryba;Columba=Holubica;Lupus=Vlk;Piscis Austrinus=Južná ryba;Pavo=Páv;Grus=Žeriav;Tucana=Tukan;Vulpecula=Líška;Sagitta=Šíp;Scutum=Štít;Triangulum=Trojuholník;Camelopardalis=Žirafa;Canes Venatici=Poľovné psy;Coma Berenices=Vlasy Bereniky;Lacerta=Jašterica;Monoceros=Jednorožec;Ara=Oltár;Volans=Lietajúca ryba;Apus=Rajka;Musca=Mucha
+@t moon | Ktorej planéty (alebo trpasličej planéty) je mesiacom {}? | Ktorý z týchto mesiacov patrí planéte {}?
+Phobos=Mars;Deimos=Mars;Io=Jupiter;Európa=Jupiter;Ganymedes=Jupiter;Kallisto=Jupiter;Titan=Saturn;Enceladus=Saturn;Mimas=Saturn;Rhea=Saturn;Iapetus=Saturn;Dione=Saturn;Titania=Urán;Oberon=Urán;Miranda=Urán;Ariel=Urán;Umbriel=Urán;Triton=Neptún;Nereida=Neptún;Cháron=Pluto
+@t star | V ktorom súhvezdí leží hviezda {}? | -
+Sírius=Veľký pes;Vega=Lýra;Deneb=Labuť;Altair=Orol;Betelgeuze=Orion;Rigel=Orion;Aldebaran=Býk;Antares=Škorpión;Spica=Panna;Regulus=Lev;Polárka=Malá medvedica;Capella=Povozník;Arktúr=Pastier;Pollux=Blíženci;Fomalhaut=Južná ryba;Prokyón=Malý pes;Algol=Perzeus;Mizar=Veľká medvedica;Proxima=Kentaurus
+@t zod | Do ktorého znamenia zverokruhu patrí človek narodený {}? | -
+1. januára=Kozorožec;1. februára=Vodnár;1. marca=Ryby;1. apríla=Baran;1. mája=Býk;1. júna=Blíženci;1. júla=Rak;1. augusta=Lev;1. septembra=Panna;1. októbra=Váhy;1. novembra=Škorpión;1. decembra=Strelec;10. januára=Kozorožec;10. februára=Vodnár;10. marca=Ryby;10. apríla=Baran;10. mája=Býk;10. júna=Blíženci;10. júla=Rak;10. augusta=Lev;10. septembra=Panna;10. októbra=Váhy;10. novembra=Škorpión;10. decembra=Strelec
+@t mis | Čím sa preslávila kozmická misia alebo prístroj {}? | Ktorá misia či prístroj je opísaná takto: {}?
+Apollo 11=prvé pristátie ľudí na Mesiaci;Apollo 13=neúspešná misia so šťastným návratom posádky;Sputnik 1=prvá umelá družica Zeme;Vostok 1=prvý let človeka do vesmíru;Voyager 1=najvzdialenejšia ľuďmi vyrobená sonda;New Horizons=prelet okolo Pluta v roku 2015;Cassini=výskum Saturnu a jeho mesiacov;Curiosity=vozidlo skúmajúce Mars od roku 2012;Perseverance=vozidlo na Marse s vrtuľníkom Ingenuity;Hubble=vesmírny ďalekohľad vypustený v roku 1990;teleskop Jamesa Webba=infračervený ďalekohľad vypustený na konci roku 2021;Rosetta=sonda, ktorá skúmala kométu Čurjumov-Gerasimenko;Mir=sovietska vesmírna stanica;Skylab=prvá americká vesmírna stanica;Challenger=raketoplán, ktorý vybuchol krátko po štarte v roku 1986;Columbia=raketoplán, ktorý sa rozpadol pri návrate v roku 2003;Juno=sonda na obežnej dráhe Jupitera od roku 2016;Magion 1=prvá československá družica;Artemis=program návratu ľudí na Mesiac;Kepler=ďalekohľad hľadajúci exoplanéty
+@t cosm | Čím sa zapísal(a) do dejín kozmonautiky {}? | Kto sa zapísal do dejín kozmonautiky takto: {}?
+Jurij Gagarin=prvý človek vo vesmíre;Neil Armstrong=prvý človek na Mesiaci;Buzz Aldrin=druhý človek na Mesiaci;Michael Collins=zostal na obežnej dráhe Mesiaca počas Apolla 11;Valentina Tereškovová=prvá žena vo vesmíre;Alexej Leonov=prvý výstup do voľného priestoru;Vladimír Remek=prvý československý kozmonaut;Ivan Bella=prvý slovenský kozmonaut;Eugene Cernan=posledný človek, ktorý stál na Mesiaci;Alan Shepard=prvý Američan vo vesmíre;John Glenn=prvý Američan na obežnej dráhe;Lajka=prvý živý tvor na obežnej dráhe Zeme;Dennis Tito=prvý platiaci vesmírny turista;Sergej Koroľov=hlavný konštruktér sovietskych rakiet;Wernher von Braun=konštruktér rakety Saturn V;Sally Rideová=prvá Američanka vo vesmíre;Svetlana Savická=prvá žena vo voľnom kozmickom priestore
+@y porad | Koľká v poradí od Slnka je planéta {}? | Ktorá planéta je od Slnka v poradí číslo {}?
+Merkúr=1;Venuša=2;Zem=3;Mars=4;Jupiter=5;Saturn=6;Urán=7;Neptún=8
+@t planet | Ktorá planéta {}? | -
+je najväčšia v Slnečnej sústave=Jupiter;je najmenšia v Slnečnej sústave=Merkúr;je najteplejšia=Venuša;sa nazýva červená planéta=Mars;má najvýraznejšie prstence=Saturn;sa nazýva zornička=Venuša;je najďalej od Slnka=Neptún;rotuje „poležiačky“ so sklonom osi okolo 98°=Urán;má Veľkú červenú škvrnu=Jupiter;má najvyššiu sopku Olympus Mons=Mars;je najbližšie k Slnku=Merkúr;má menšiu hustotu ako voda=Saturn;je jediným známym domovom života=Zem;má dva mesiace zvané Strach a Hrôza=Mars;rotuje opačným smerom než väčšina planét a má hustú atmosféru z CO₂=Venuša;bola objavená výpočtom v roku 1846=Neptún;bola objavená Williamom Herschelom v roku 1781=Urán
+@q ves
+Koľko planét má Slnečná sústava?|8|9|7|10
+Ako sa volá galaxia, v ktorej žijeme?|Mliečna cesta|Andromeda|Veľký Magellanov oblak|Trojuholník
+Ktorá veľká galaxia je k nám najbližšie?|Andromeda|Sombrero|Vír|Panna A
+Aká hviezda je najbližšie k Zemi?|Slnko|Proxima Centauri|Sírius|Vega
+Ktorá hviezda je najjasnejšia na nočnej oblohe?|Sírius|Polárka|Vega|Betelgeuze
+Ako dlho letí svetlo zo Slnka na Zem?|asi 8 minút|asi 1 sekundu|asi 1 hodinu|asi 24 hodín
+Ako dlho trvá približne obeh Mesiaca okolo Zeme?|27 dní|7 dní|14 dní|365 dní
+V ktorom roku stratilo Pluto status planéty?|2006|2001|2010|1998
+Čo je kométa?|teleso z ľadu a prachu|horiaca hviezda|malá planéta z kovu|mesiac bez planéty
+Medzi ktorými planétami leží hlavný pás asteroidov?|Mars a Jupiter|Zem a Mars|Jupiter a Saturn|Saturn a Urán
+Ako často sa vracia Halleyho kométa?|asi každých 76 rokov|každých 10 rokov|každých 200 rokov|každých 33 rokov
+Kedy nastáva zatmenie Slnka?|keď je Mesiac medzi Slnkom a Zemou|keď je Zem medzi Slnkom a Mesiacom|keď je Venuša pred Slnkom|pri splne
+Kedy nastáva zatmenie Mesiaca?|keď je Zem medzi Slnkom a Mesiacom|keď je Mesiac medzi Slnkom a Zemou|pri nove|keď je Mars pred Mesiacom
+Pri ktorej fáze Mesiaca môže nastať zatmenie Slnka?|pri nove|pri splne|v prvej štvrti|v poslednej štvrti
+Z čoho je Slnko prevažne zložené?|z vodíka a hélia|z kyslíka a železa|z uhlíka a dusíka|z roztavenej horniny
+Ako sa volá hranica čiernej diery, spoza ktorej nič neunikne?|horizont udalostí|singularita|fotosféra|koróna
+Ako sa volá teória vzniku vesmíru z extrémne hustého stavu?|Veľký tresk|Stály stav|Veľký kolaps|Teória strún
+Koľko rokov má približne vesmír?|13,8 miliardy|4,6 miliardy|100 miliónov|50 miliárd
+Koľko rokov má približne Zem?|4,5 miliardy|13,8 miliardy|65 miliónov|1 miliardu
+V ktorom roku pristáli ľudia prvýkrát na Mesiaci?|1969|1961|1972|1965
+Koľko ľudí sa prešlo po Mesiaci v programe Apollo?|12|2|6|24
+Čo vyjadruje svetelný rok?|vzdialenosť|čas|rýchlosť|jasnosť
+Ako sa volá žiara na polárnej oblohe spôsobená slnečným vetrom?|polárna žiara|dúha|zornička|halo
+Ako sa volá meteor, ktorý dopadol na zemský povrch?|meteorit|kométa|asteroid|planétka
+Ktorý meteorický roj vrcholí okolo 12. augusta?|Perzeidy|Leonidy|Geminidy|Lyridy
+Ktorá sila spôsobuje príliv a odliv?|gravitácia Mesiaca a Slnka|magnetizmus Zeme|vietor|otáčanie jadra Zeme
+Kedy nastáva letný slnovrat na severnej pologuli?|okolo 21. júna|okolo 21. marca|okolo 23. septembra|okolo 21. decembra
+Kedy nastáva zimný slnovrat na severnej pologuli?|okolo 21. decembra|okolo 21. marca|okolo 21. júna|okolo 6. januára
+Kedy nastáva jarná rovnodennosť?|okolo 20. marca|okolo 21. júna|okolo 1. mája|okolo 21. decembra

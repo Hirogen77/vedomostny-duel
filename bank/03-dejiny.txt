@@ -1,0 +1,94 @@
+@kat Dejiny
+@y hy | V ktorom roku {}? | Ktorá udalosť sa odohrala v roku {}?
+padla Západorímska ríša=476;bol Karol Veľký korunovaný za cisára=800;prebehla bitka pri Hastingse=1066;začala prvá križiacka výprava=1096;bola podpísaná Magna charta=1215;dobyli Osmani Konštantínopol=1453;objavil Kolumbus Ameriku=1492;doplával Vasco da Gama do Indie=1498;zverejnil Martin Luther svojich 95 téz=1517;sa odohrala bitka pri Moháči=1526;bola porazená španielska Armada=1588;začala Tridsaťročná vojna=1618;sa odohrala bitka na Bielej hore=1620;bol uzavretý Vestfálsky mier=1648;popravili anglického kráľa Karola I.=1649;vypukol veľký požiar Londýna=1666;zachránil Ján Sobieski Viedeň pred Turkami=1683;nastúpila na trón Mária Terézia=1740;zničilo zemetrasenie Lisabon=1755;bola prijatá americká Deklarácia nezávislosti=1776;dobyli Parížania Bastilu=1789;vydal Jozef II. Tolerančný patent=1781;popravili Ľudovíta XVI.=1793;sa Napoleon korunoval za cisára=1804;sa odohrala bitka pri Slavkove=1805;prehral Napoleon bitku pri Waterloo=1815;zachvátila Európu Jar národov=1848;začala americká občianska vojna=1861;zavraždili Abrahama Lincolna=1865;vzniklo Rakúsko-Uhorsko=1867;otvorili Suezský prieplav=1869;bolo zjednotené Nemecko=1871;postavili Eiffelovu vežu=1889;sa konali prvé novoveké olympijské hry=1896;preleteli bratia Wrightovci prvým motorovým lietadlom=1903;postihlo San Francisco ničivé zemetrasenie=1906;dosiahol Amundsen južný pól=1911;sa potopil Titanic=1912;začala prvá svetová vojna=1914;vypukla Októbrová revolúcia=1917;bola podpísaná Versaillská zmluva=1919;otvoril Howard Carter hrobku Tutanchamona=1922;preletel Lindbergh sám Atlantik=1927;skrachovala newyorská burza a začala Veľká hospodárska kríza=1929;sa Hitler stal nemeckým kancelárom=1933;vypukla španielska občianska vojna=1936;bola podpísaná Mníchovská dohoda=1938;začala druhá svetová vojna=1939;zaútočilo Japonsko na Pearl Harbor=1941;sa spojenci vylodili v Normandii=1944;zhodili atómovú bombu na Hirošimu=1945;získala India nezávislosť=1947;vznikol štát Izrael=1948;vzniklo NATO=1949;začala kórejská vojna=1950;zomrel Stalin=1953;bola podpísaná Varšavská zmluva=1955;potlačili Sovieti maďarské povstanie=1956;vypustili Sputnik 1=1957;zvíťazila revolúcia Fidela Castra na Kube=1959;postavili Berlínsky múr=1961;vypukla karibská kríza=1962;zavraždili Johna F. Kennedyho=1963;prebehla Šesťdňová vojna=1967;zavraždili Martina Luthera Kinga=1968;pristáli ľudia prvýkrát na Mesiaci=1969;odstúpil Richard Nixon=1974;skončila vojna vo Vietname=1975;sa stal Karol Wojtyla pápežom=1978;prebehla iránska islamská revolúcia=1979;zavraždili Johna Lennona=1980;vypukla falklandská vojna=1982;vybuchla jadrová elektráreň v Černobyle=1986;padol Berlínsky múr=1989;sa zjednotilo Nemecko po studenej vojne=1990;sa rozpadol Sovietsky zväz=1991;sa stal Nelson Mandela prezidentom Južnej Afriky=1994;zahynula princezná Diana=1997;zaútočili teroristi na Svetové obchodné centrum=2001;začala americká invázia do Iraku=2003;zasiahla Áziu ničivá vlna cunami=2004;zasiahol New Orleans hurikán Katrina=2005;zvolili Baracka Obamu prvýkrát za prezidenta=2008;havarovala elektráreň Fukušima=2011;anektovalo Rusko Krym=2014;odhlasovali Briti brexit v referende=2016;vyhorela strecha katedrály Notre-Dame=2019;vyhlásila WHO pandémiu covidu-19=2020;začala ruská plnoformátová invázia na Ukrajinu=2022;zomrela kráľovná Alžbeta II.=2022
+@t battle | Kto zvíťazil v bitke: {}? | -
+Waterloo (1815)=Wellington a Blücher;Slavkov (1805)=Napoleon Bonaparte;Hastings (1066)=Viliam Dobyvateľ;Gaugamely (331 pred n. l.)=Alexander Veľký;Kanny (216 pred n. l.)=Hannibal;Zama (202 pred n. l.)=Scipio Africanus;Actium (31 pred n. l.)=Octavianus;Trafalgar (1805)=admirál Nelson;Moháč (1526)=Süleyman I.;Alésia (52 pred n. l.)=Julius Caesar;Poitiers (732)=Karol Martel;Lipsko (1813)=protinapoleonská koalícia;El Alamejn (1942)=Bernard Montgomery;Hradec Králové (1866)=Prusko;Saratoga (1777)=americkí povstalci;Lepanto (1571)=Svätá liga;Grunwald (1410)=poľsko-litovské vojsko;Little Bighorn (1876)=Siouxovia a Čejeni
+@t war | V ktorej vojne sa odohrala {}? | -
+bitka pri Verdune=prvá svetová vojna;bitka na Somme=prvá svetová vojna;bitka pri Gallipoli=prvá svetová vojna;bitka pri Stalingrade=druhá svetová vojna;bitka pri Kursku=druhá svetová vojna;bitka o Midway=druhá svetová vojna;bitka v Ardenách (1944)=druhá svetová vojna;bitka na Dukle=druhá svetová vojna;bitka pri Gettysburgu=americká občianska vojna;bitka pri Yorktowne=americká vojna za nezávislosť;bitka pri Bielej hore=Tridsaťročná vojna;bitka pri Lützene=Tridsaťročná vojna;ofenzíva Tet=vojna vo Vietname;bitka pri Azincourte=Storočná vojna;bitka pri Kreščaku=Storočná vojna;bitka pri Sevastopole a Balaklave=Krymská vojna;bitka pri Termopylách=grécko-perzské vojny;bitka pri Maratóne=grécko-perzské vojny;bitka pri Borodine=napoleonské vojny;bitka pri Trasimenskom jazere=púnske vojny;vylodenie pri Inčchone=kórejská vojna
+@t ruler | Ktorej krajine vládol panovník či štátnik {}? | -
+Ľudovít XIV.=Francúzsko;Henrich IV. Navarrský=Francúzsko;Filip II. Habsburský=Španielsko;Isabela Kastílska=Španielsko;Henrich VIII.=Anglicko;Richard Levie srdce=Anglicko;Alžbeta I.=Anglicko;Peter Veľký=Rusko;Katarína Veľká=Rusko;Ivan Hrozný=Rusko;Mikuláš II.=Rusko;Fridrich II. Veľký=Prusko;Matej Korvín=Uhorsko;Štefan I. Svätý=Uhorsko;Belo IV.=Uhorsko;Karol Róbert z Anjou=Uhorsko;Süleyman Nádherný=Osmanská ríša;Mehmed II. Dobyvateľ=Osmanská ríša;Kráľ Václav IV.=Čechy;Přemysl Otakar II.=Čechy;Juraj z Poděbrad=Čechy;Gustáv II. Adolf=Švédsko;Karol XII.=Švédsko;Kazimír III. Veľký=Poľsko;Ján III. Sobieski=Poľsko;Džingischán=Mongolská ríša;Kublajchán=Mongolská ríša;Ramzes II.=Egypt;Kleopatra VII.=Egypt;Chufu (Cheops)=Egypt;Dareios I.=Perzia;Xerxes I.=Perzia;Montezuma II.=Aztécka ríša;Atahualpa=Incká ríša;Hirohito=Japonsko;Haile Selassie=Etiópia;Svätopluk=Veľká Morava;Rastislav=Veľká Morava;Vlad III. Țepeș=Valašsko;Viktor Emanuel II.=Taliansko;Leopold II. (vlastník Konga)=Belgicko
+@t leader | V ktorom štáte pôsobil ako politický vodca {}? | -
+Winston Churchill=Spojené kráľovstvo;Margaret Thatcherová=Spojené kráľovstvo;Tony Blair=Spojené kráľovstvo;Charles de Gaulle=Francúzsko;François Mitterrand=Francúzsko;Jacques Chirac=Francúzsko;Konrad Adenauer=Nemecko;Helmut Kohl=Nemecko;Willy Brandt=Nemecko;Angela Merkelová=Nemecko;Benito Mussolini=Taliansko;Silvio Berlusconi=Taliansko;Francisco Franco=Španielsko;António Salazar=Portugalsko;Josip Broz Tito=Juhoslávia;Nicolae Ceaușescu=Rumunsko;János Kádár=Maďarsko;Lech Wałęsa=Poľsko;Wojciech Jaruzelski=Poľsko;Enver Hodža=Albánsko;Nikita Chruščov=Sovietsky zväz;Leonid Brežnev=Sovietsky zväz;Michail Gorbačov=Sovietsky zväz;Mao Ce-tung=Čína;Teng Siao-pching=Čína;Ho Či Min=Vietnam;Pol Pot=Kambodža;Kim Ir-sen=Severná Kórea;Mahátma Gándhí=India;Indira Gándhíová=India;Atatürk=Turecko;Golda Meirová=Izrael;David Ben Gurion=Izrael;Jásir Arafat=Palestína;Gamál Násir=Egypt;Anvar Sadat=Egypt;Muammar Kaddáfí=Líbya;Saddám Husajn=Irak;Ajatolláh Chomejní=Irán;Fidel Castro=Kuba;Augusto Pinochet=Čile;Salvador Allende=Čile;Juan Perón=Argentína;Hugo Chávez=Venezuela;Nelson Mandela=Južná Afrika;Robert Mugabe=Zimbabwe;Idi Amin=Uganda;Kwame Nkrumah=Ghana;Jomo Kenyatta=Keňa;Mobutu Sese Seko=Zair;Václav Havel=Česko;Olof Palme=Švédsko;Urho Kekkonen=Fínsko;Simón Bolívar=Veľká Kolumbia;Benito Juárez=Mexiko;Evo Morales=Bolívia;Suharto=Indonézia;Jacinda Ardernová=Nový Zéland;Pierre Trudeau=Kanada;Éamon de Valera=Írsko
+@t uspres | Kto bol {}. prezidentom USA? | Koľkým prezidentom USA v poradí bol {}?
+1=George Washington;2=John Adams;3=Thomas Jefferson;4=James Madison;5=James Monroe;7=Andrew Jackson;16=Abraham Lincoln;18=Ulysses S. Grant;26=Theodore Roosevelt;28=Woodrow Wilson;32=Franklin D. Roosevelt;33=Harry S. Truman;34=Dwight D. Eisenhower;35=John F. Kennedy;36=Lyndon B. Johnson;37=Richard Nixon;38=Gerald Ford;39=Jimmy Carter;40=Ronald Reagan;41=George Bush st.;42=Bill Clinton;43=George W. Bush;44=Barack Obama;45=Donald Trump;46=Joe Biden
+@t csprez | Ktorý československý prezident bol vo funkcii v rokoch {}? | V ktorých rokoch bol prezidentom Československa {}?
+1918 – 1935=Tomáš Garrigue Masaryk;1948 – 1953=Klement Gottwald;1953 – 1957=Antonín Zápotocký;1957 – 1968=Antonín Novotný;1968 – 1975=Ludvík Svoboda;1975 – 1989=Gustáv Husák;1989 – 1992=Václav Havel
+@t expl | Čím sa preslávil moreplavec či objaviteľ {}? | Kto sa preslávil tým, že {}?
+Krištof Kolumbus=v roku 1492 doplával do Ameriky;Vasco da Gama=našiel námornú cestu do Indie okolo Afriky;Fernão de Magalhães=viedol prvú výpravu, ktorá oboplávala svet;James Cook=preskúmal Nový Zéland a východ Austrálie;Marco Polo=opísal cestu do Číny a dvor Kublajchána;Roald Amundsen=ako prvý dosiahol južný pól;Robert Falcon Scott=zahynul pri návrate z južného pólu;Edmund Hillary=ako prvý vystúpil s Tenzingom na Everest;Hernán Cortés=dobyl Aztécku ríšu;Francisco Pizarro=dobyl Inckú ríšu;David Livingstone=objavil pre Európanov Viktóriine vodopády;Abel Tasman=dal meno Tasmánii;Vitus Bering=preskúmal prieliv medzi Áziou a Amerikou;Bartolomeu Dias=oboplával ako prvý Európan Mys Dobrej nádeje;Erik Červený=založil vikinské osady v Grónsku;Leif Eriksson=pristál v Severnej Amerike okolo roku 1000;Amerigo Vespucci=dal svoje meno novému svetadielu;Henry Morton Stanley=vypátral strateného Livingstona;Hiram Bingham=zviditeľnil svetu Machu Picchu;Alexander von Humboldt=vedecky preskúmal Južnú Ameriku;Willem Barents=hľadal severovýchodnú cestu a zomrel pri Novej zemi;Jacques Cousteau=spoluvynašiel akvalung a skúmal oceány
+@t civ | S ktorou civilizáciou alebo národom sa spája {}? | -
+klinové písmo=Sumeri;Machu Picchu=Inkovia;Tenochtitlán=Aztékovia;Chichén Itzá=Mayovia;kipu – uzlové písmo=Inkovia;hieroglyfy a pyramídy v Gíze=Egypťania;palác v Knósse=Minojci;Levia brána=Mykénčania;Petra=Nabatejci;Kartágo=Féničania;prvá hlásková abeceda z Levanty=Féničania;Chammurapiho zákonník=Babylončania;runové písmo=Germáni;drakkary=Vikingovia;druidi=Kelti;Persepolis=Peržania;gladiátorské hry v Koloseu=Rimania;mesto Ninive=Asýrčania;samuraji=Japonci;terakotová armáda=Číňania;obrie kamenné hlavy v Mexiku=Olmékovia;sochy moai=Polynézania z Rapa Nui;hroby v Tarquinii=Etruskovia;Angkor Vat=Khméri
+@t emp | Do ktorého storočia patrí {}? | -
+Napoleonova porážka pri Waterloo=19. storočie;vláda Márie Terézie=18. storočie;Tridsaťročná vojna=17. storočie;reformačné vystúpenie Luthera=16. storočie;vynález kníhtlače v Európe=15. storočie;veľká morová epidémia zvaná Čierna smrť=14. storočie;tatársky vpád do Uhorska=13. storočie;prvá križiacka výprava=11. storočie;pôsobenie Cyrila a Metoda=9. storočie;kubánska kríza=20. storočie;založenie Karlovej univerzity=14. storočie;upálenie Jana Husa=15. storočie;bitka pri Moháči=16. storočie;Rákociho povstanie=18. storočie;zrušenie nevoľníctva Jozefom II.=18. storočie;zrušenie poddanstva v Uhorsku=19. storočie
+@q hist
+Ktorý grécky filozof bol učiteľom Alexandra Veľkého?|Aristoteles|Platón|Sokrates|Diogenes
+Ktorý cisár dal podľa legendy podpáliť Rím?|Nero|Caligula|Tiberius|Augustus
+Kto bol prvým rímskym cisárom?|Augustus|Julius Caesar|Nero|Trajanus
+Ktorý rímsky cisár vydal Milánsky edikt?|Konštantín Veľký|Dioklecián|Hadrián|Marcus Aurelius
+Ktorý panovník napísal filozofické Myšlienky k sebe?|Marcus Aurelius|Trajanus|Konštantín Veľký|Justinián
+Kto zavraždil Julia Caesara podľa známeho výroku „Aj ty, syn môj“?|Brutus|Antonius|Octavianus|Cicero
+Ktorú rieku prekročil Caesar s výrokom „Kocky sú hodené“?|Rubikon|Tiber|Pád|Rýn
+Ako sa volal vodca povstania otrokov v starovekom Ríme?|Spartakus|Hannibal|Vercingetorix|Crassus
+Ktorá choroba bola v 14. storočí nazvaná Čierna smrť?|mor|cholera|kiahne|týfus
+Na ktorom ostrove Napoleon zomrel?|Svätá Helena|Elba|Korzika|Sardínia
+Na ktorom ostrove sa Napoleon narodil?|Korzika|Elba|Sardínia|Malta
+Kde bola podpísaná mierová zmluva s Nemeckom po prvej svetovej vojne?|vo Versailles|v Trianone|v Saint-Germain|v Neuilly
+Ktorá zmluva z roku 1920 určila hranice Maďarska?|Trianonská|Versaillská|Saint-Germainská|Sèvreská
+Atentát na koho spustil prvú svetovú vojnu?|na Františka Ferdinanda d’Este|na Františka Jozefa I.|na Wilhelma II.|na Mikuláša II.
+V ktorom meste spáchali atentát na Františka Ferdinanda?|v Sarajeve|v Belehrade|vo Viedni|v Budapešti
+Kto spáchal sarajevský atentát?|Gavrilo Princip|Lee Harvey Oswald|John Wilkes Booth|Leon Czolgosz
+Kto zavraždil Abrahama Lincolna?|John Wilkes Booth|Lee Harvey Oswald|Gavrilo Princip|James Earl Ray
+Ako sa volalo lietadlo, ktoré zhodilo bombu na Hirošimu?|Enola Gay|Bockscar|Memphis Belle|Spirit of St. Louis
+Na ktoré mesto dopadla druhá atómová bomba?|Nagasaki|Kobe|Tokio|Osaka
+Ako sa volal plán nemeckého útoku na ZSSR?|Barbarossa|Overlord|Seelöwe|Citadela
+Ako sa volala operácia vylodenia v Normandii?|Overlord|Barbarossa|Market Garden|Torch
+Ako sa volal plán americkej pomoci povojnovej Európe?|Marshallov plán|Trumanov plán|Dawesov plán|Schumanov plán
+Kto bol zakladateľom Mongolskej ríše?|Džingischán|Attila|Tamerlán|Kublajchán
+Ktorý vodca Hunov sa označoval ako Bič Boží?|Attila|Alarich|Odoaker|Theodorich
+Ktorá šľachtická rodina ovládala renesančnú Florenciu?|Medici|Borgia|Sforza|Habsburgovci
+Za ktorého francúzskeho kráľa vypukla Veľká francúzska revolúcia?|za Ľudovíta XVI.|za Ľudovíta XIV.|za Ľudovíta XV.|za Henricha IV.
+Ktorú kráľovnú popravili počas Francúzskej revolúcie?|Máriu Antoinettu|Katarínu Medicejskú|Annu Rakúsku|Joséphinu
+Koľko manželiek mal Henrich VIII.?|6|8|4|5
+Kto viedol francúzske vojská pri Orléanse v roku 1429?|Jana z Arku|Karol Veľký|Ľudovít Svätý|Roland
+Koľko trvala Storočná vojna?|116 rokov|100 rokov|98 rokov|130 rokov
+Ktorý český reformátor bol upálený v Kostnici?|Jan Hus|Jan Žižka|Jeroným Pražský|Ján Amos Komenský
+Kto bol najslávnejší husitský vojvodca?|Jan Žižka|Jan Hus|Juraj z Poděbrad|Albrecht z Valdštejna
+Ktorý panovník zrušil v habsburskej monarchii nevoľníctvo?|Jozef II.|Mária Terézia|František Jozef I.|Leopold I.
+Kto zaviedol v Uhorsku povinnú školskú dochádzku?|Mária Terézia|Matej Korvín|František I.|Karol VI.
+Ako sa volala manželka cisára Františka Jozefa I. známa ako Sisi?|Alžbeta Bavorská|Mária Terézia|Žofia Bavorská|Zita Parmská
+Kto bol posledným rakúskym cisárom?|Karol I.|František Jozef I.|Ferdinand I.|Leopold II.
+Kto bol posledným ruským cárom?|Mikuláš II.|Alexander II.|Alexander III.|Peter III.
+Kto viedol boľševikov počas Októbrovej revolúcie?|Lenin|Stalin|Kerenskij|Chruščov
+Kto bol prvým človekom vo vesmíre?|Jurij Gagarin|Neil Armstrong|Alan Shepard|German Titov
+Ktorá krajina darovala USA Sochu slobody?|Francúzsko|Spojené kráľovstvo|Holandsko|Taliansko
+Ako sa volali prví kolonisti plaviaci sa na lodi Mayflower?|Otcovia pútnici|Konkvistadori|Kvakeri|Hugenoti
+Ako sa volal prvý čierny prezident Južnej Afriky?|Nelson Mandela|Desmond Tutu|Thabo Mbeki|Steve Biko
+Ako sa volala politika rasovej segregácie v Južnej Afrike?|apartheid|holokaust|perestrojka|getoizácia
+Ako sa volala reformná politika „prestavby“ v ZSSR?|perestrojka|glasnosť|detente|kolektivizácia
+Ktoré mesto rozdeľoval múr v rokoch 1961 až 1989?|Berlín|Viedeň|Bonn|Praha
+Ktoré mesto obliehali Nemci takmer 900 dní?|Leningrad|Stalingrad|Moskvu|Kyjev
+Ktorá bitka bola najväčšou tankovou bitkou druhej svetovej vojny?|pri Kursku|pri Stalingrade|pri El Alamejne|v Ardenách
+Kto velil nemeckému Afrikakorpsu?|Erwin Rommel|Heinz Guderian|Friedrich Paulus|Erich von Manstein
+Kde sa stretla „Veľká trojka“ vo februári 1945?|na Jalte|v Postupime|v Teheráne|v Casablance
+V ktorom meste sa po vojne súdili nacistickí pohlavári?|v Norimbergu|v Berlíne|v Mníchove|v Haagu
+Ktorá medzinárodná organizácia vznikla v roku 1945?|OSN|NATO|Európska únia|Spoločnosť národov
+Ako sa volali starovekí egyptskí panovníci?|faraóni|cézari|šachovia|sultáni
+Na čo písali starí Egypťania?|na papyrus|na pergamen|na hodváb|na brezovú kôru
+Ktorý kameň pomohol rozlúštiť hieroglyfy?|Rosettská doska|Čierny obelisk|Moábsky kameň|Chammurapiho stéla
+Kto rozlúštil egyptské hieroglyfy?|Jean-François Champollion|Howard Carter|Heinrich Schliemann|Arthur Evans
+Kto objavil ruiny Tróje?|Heinrich Schliemann|Howard Carter|Arthur Evans|Jean-François Champollion
+Ktoré mesto zničil Vezuv v roku 79 spolu s Herkulaneom?|Pompeje|Neapol|Ostia|Syrakúzy
+Ako sa volal vládny systém v starovekých Aténach, ktorý znamená „vláda ľudu“?|demokracia|oligarchia|monarchia|tyrania
+Ktorý grécky štát bol známy tvrdou vojenskou výchovou?|Sparta|Atény|Korint|Téby
+Ako sa volala séria vojen medzi Rímom a Kartágom?|púnske vojny|galské vojny|peloponézske vojny|perzské vojny
+Kto prešiel so slonmi cez Alpy?|Hannibal|Alexander Veľký|Scipio Africanus|Pyrrhos
+Ktorá rímska pohraničná línia viedla popri Dunaji?|Limes Romanus|Via Appia|Hadriánov val|Maginotova línia
+Ktorá obchodná cesta spájala Čínu so Stredomorím?|Hodvábna cesta|Jantárová cesta|Soľná cesta|Kadidlová cesta
+Ktorá cesta viedla od Baltu k Jadranu?|Jantárová cesta|Hodvábna cesta|Česká cesta|Via Appia
+Kto vládol Veľkej Morave v čase príchodu Cyrila a Metoda?|Rastislav|Mojmír I.|Svätopluk|Pribina
+Ako sa volalo písmo, ktoré zostavil Konštantín Filozof?|hlaholika|cyrilika|latinka|azbuka
+Kto bol nitrianskym kniežaťom pred vznikom Veľkej Moravy?|Pribina|Koceľ|Rastislav|Samo
+Ktorý kupec stál na čele prvého známeho slovanského štátneho útvaru?|Samo|Pribina|Mojmír|Krok
+Ako sa volali vyhnanci z Francúzska, ktorí boli protestantmi?|hugenoti|jezuiti|husiti|kvakeri
+Ktorá loď sa potopila po zrážke s ľadovcom v roku 1912?|Titanic|Lusitania|Britannic|Bismarck
+Ako sa volala tajná polícia nacistického Nemecka?|gestapo|Stasi|KGB|Securitate
+Ako sa volala tajná polícia východného Nemecka?|Stasi|gestapo|ŠtB|KGB

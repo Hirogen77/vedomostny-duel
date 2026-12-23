@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { spawn } from 'node:child_process'; import WebSocket from 'ws';
-const PORT = 39517, base = `http://localhost:${PORT}`; let proc;
+const PORT = 20000 + process.pid % 10000, base = `http://localhost:${PORT}`; let proc;
 test.before(async () => { proc = spawn('node', ['server.js'], { env: { ...process.env, PORT }, stdio: 'pipe' }); proc.stderr.pipe(process.stderr); await new Promise(r => proc.stdout.once('data', r)); });
 test.after(() => proc.kill());
 class C { constructor() { this.msgs = []; this.w = new WebSocket(`ws://localhost:${PORT}/ws`); this.w.on('message', d => { const m = JSON.parse(d); this.last = m; if (m.t === 'state') this.s = m.s; this.msgs.push(m); }); this.ready = new Promise(r => this.w.on('open', r)); }

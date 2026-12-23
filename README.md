@@ -1,6 +1,6 @@
 # Vedomostný duel
 
-Kvíz naživo pre 2 až 5 hráčov, inšpirovaný televíznou súťažou Duel. Beží v prehliadači na telefóne, tablete aj počítači, nič sa neinštaluje. Nie je to produkt STVR.
+Kvíz naživo až pre 5 hráčov, inšpirovaný televíznou súťažou Duel. Beží v prehliadači na telefóne, tablete aj počítači, nič sa neinštaluje. Nie je to produkt STVR.
 
 ## Spustenie
 
@@ -19,11 +19,13 @@ Hra je potom na `http://localhost:3000`. Na iných zariadeniach v tej istej wifi
 ## Ako sa hrá
 
 - **Cez internet:** jeden hráč založí hru a pošle ostatným odkaz, QR kód alebo štvorpísmenový kód. Hrá sa v dvojici až pätici, voľné miesta možno doplniť počítačom.
-- **Na jednom zariadení:** proti počítaču alebo viacerí hráči, ktorí si zariadenie podávajú. Funguje aj bez servera.
+- **Na jednom zariadení:** sám na osobný rekord alebo viacerí hráči, ktorí si zariadenie podávajú. Funguje aj bez servera.
+
+Počítačový súper je v oboch prípadoch nepovinný.
 
 1. **Minútovka:** 10 otázok, 60 sekúnd, 30 € za správnu odpoveď, za všetkých desať navyše 100 €.
 2. **Vlastná téma:** hráč si vyberie tému a vklad 10 až 100 €. Chyba vklad odpočíta.
-3. **Tému vyberá súper:** vklad 20 až 200 €.
+3. **Tému vyberá súper:** vklad 20 až 200 €. Pri hre bez súpera ju určí žreb.
 
 Vyhráva najvyššie konto, pri zhode rozhoduje počet správnych odpovedí. Priebeh kôl vychádza z televízie; výšky vkladov v 2. a 3. kole a štyri možnosti odpovede sú vlastné riešenie. Pravidlá sú na začiatku súboru `public/engine.js` (`RULES`).
 
@@ -56,6 +58,10 @@ Tým vznikne nový `public/questions.json`. Reštartujte server, aby ho načíta
 | `@s` | nová podskupina, z ktorej sa berú nesprávne možnosti |
 
 Väčšina otázok vzniká zo šablón nad tabuľkami faktov. Fakty neboli jednotlivo overené oproti zdroju, chybu opravíte v príslušnej tabuľke.
+
+## Vzhľad a zvuk
+
+Kresby, ikony tém a konfety sú v `public/art.js`, farby hráčov na začiatku `public/style.css`. Zvuky a hudbu syntetizuje `public/sound.js` priamo v prehliadači, bez nahrávok. Hráč ich môže vypnúť každé zvlášť.
 
 ## Testy
 

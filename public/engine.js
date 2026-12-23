@@ -6,8 +6,8 @@ export const RULES = {
   blitz: { questions: 10, ms: 60000, reward: 30, bonus: 100 },
   stakes: { 2: [10, 25, 50, 75, 100], 3: [20, 50, 100, 150, 200] },
   turns: { // počet otázok v kole podľa počtu hráčov
-    klasik: { 2: { 2: 20, 3: 18, 4: 20, 5: 20 }, 3: { 2: 10, 3: 9, 4: 12, 5: 10 } },
-    kratka: { 2: { 2: 10, 3: 9, 4: 8, 5: 10 }, 3: { 2: 6, 3: 6, 4: 8, 5: 5 } },
+    klasik: { 2: { 1: 10, 2: 20, 3: 18, 4: 20, 5: 20 }, 3: { 1: 5, 2: 10, 3: 9, 4: 12, 5: 10 } },
+    kratka: { 2: { 1: 5, 2: 10, 3: 9, 4: 8, 5: 10 }, 3: { 1: 3, 2: 6, 3: 6, 4: 8, 5: 5 } },
   },
   ms: { intro: 5000, blitzEnd: 7000, topic: 20000, stake: 15000, question: 20000, reveal: 4500 },
   offlineMs: 6000,
@@ -40,8 +40,8 @@ export class Bank {
 }
 
 export class Game {
-  constructor(bank, { code = '', sequential = false, now = Date.now } = {}) {
-    Object.assign(this, { bank, code, sequential, now, phase: 'lobby', players: [], hostId: null, length: 'klasik', round: 0, deadline: 0, total: 0, used: new Set(), rev: 0 });
+  constructor(bank, { code = '', sequential = false, solo = false, now = Date.now } = {}) {
+    Object.assign(this, { bank, code, sequential, solo, now, phase: 'lobby', players: [], hostId: null, length: 'klasik', round: 0, deadline: 0, total: 0, used: new Set(), rev: 0 });
   }
 
   // ── Hráči ──
@@ -83,7 +83,7 @@ export class Game {
       case 'kick': if (host && this.phase === 'lobby' && a.id !== id) this.leave(a.id); break;
       case 'length': if (host && this.phase === 'lobby' && RULES.turns[a.v]) { this.length = a.v; this.rev++; } break;
       case 'start': if (host && this.phase === 'lobby') {
-        if (this.players.length < 2) return 'Na hru treba aspoň dvoch hráčov.';
+        if (this.players.length < 2 && !this.solo) return 'Na hru treba aspoň dvoch hráčov.';
         this.start();
       } break;
       case 'again': if (host && this.phase === 'final') this.toLobby(); break;
@@ -152,7 +152,7 @@ export class Game {
 
   // 2. a 3. kolo
   beginTurns() {
-    const n = Math.max(2, this.active.length);
+    const n = Math.max(this.solo ? 1 : 2, this.active.length);
     this.turns = RULES.turns[this.length][this.round][n];
     const per = this.round === 2 || this.turns > 10 ? 2 : 1;
     this.topics = this.cats(10).map(cat => ({ cat, left: per }));
@@ -168,8 +168,12 @@ export class Game {
     }
     const others = this.active.map(p => p.id).filter(id => id !== this.cur);
     const lap = Math.floor(this.turn / this.order.length);
-    this.chooser = this.round === 3 ? others[lap % others.length] : this.cur;
+    this.chooser = this.round === 3 ? others[lap % others.length] ?? null : this.cur;
     this.topic = null; this.stake = 0;
+    if (!this.chooser) { // sólo hra: v 3. kole určí tému žreb
+      const free = this.topics.map((x, i) => x.left ? i : -1).filter(i => i >= 0);
+      return this.chooseTopic(free[rand(free.length)]);
+    }
     this.set('topic', RULES.ms.topic);
   }
   chooseTopic(i) {

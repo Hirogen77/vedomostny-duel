@@ -36,3 +36,10 @@ test('odchod a výpadok hráča hru nezablokuje', () => {
   g.leave(g.cur); run(g, c, () => g.phase === 'question' || g.phase === 'final'); g.setOnline(g.cur, false); run(g, c, () => g.phase === 'final');
   assert.ok(g.player(g.hostId).online); g.act(g.hostId, { k: 'again' }); assert.equal(g.phase, 'lobby');
 });
+for (const len of ['klasik', 'kratka']) test(`sólo hra bez počítača, ${len}`, () => {
+  const { g, c } = make(1, 0, { solo: true }); g.act('p0', { k: 'length', v: len }); assert.equal(g.act('p0', { k: 'start' }), undefined);
+  const seen = { 2: new Set(), 3: new Set() }; let topicIn3 = false;
+  run(g, c, () => { if (g.phase === 'topic' && g.round === 3) topicIn3 = true; if (g.phase === 'reveal') seen[g.round].add(g.turn); return g.phase === 'final'; });
+  assert.equal(topicIn3, false, 'v 3. kole určí tému žreb'); for (const r of [2, 3]) assert.equal(seen[r].size, RULES.turns[len][r][1]);
+  assert.equal(g.players.length, 1); g.act('p0', { k: 'again' }); assert.equal(g.act('p0', { k: 'start' }), undefined);
+});

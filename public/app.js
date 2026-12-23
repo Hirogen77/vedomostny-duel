@@ -1,10 +1,10 @@
 import { Bank, Game, RULES, MAX_PLAYERS, ranking, cleanName } from './engine.js';
 import { SFX, music, on } from './sound.js';
-import { face, icon, HERO, UI, confetti, flood } from './art.js';
+import { face, icon, HERO, UI, confetti, light, preload } from './art.js';
 
 const $ = s => document.querySelector(s), app = $('#app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-const eur = n => `${n < 0 ? '−' : ''}${Math.abs(n)} €`;
+const eur = n => `${n < 0 ? '−' : ''}${Math.abs(n)}\u00a0€`;
 const plural = (n, a, b, c) => `${n} ${n === 1 ? a : n > 1 && n < 5 ? b : c}`;
 const store = (kind, k, v) => { try { const s = window[kind]; if (v === undefined) return s.getItem(k); v === null ? s.removeItem(k) : s.setItem(k, v); } catch { return null; } };
 const params = new URLSearchParams(location.search);
@@ -107,7 +107,7 @@ const seg = (k, val, opts) => `<div class="seg" role="group">${opts.map(([v, t])
 const LEN = [['klasik', 'Klasická'], ['kratka', 'Krátka']], LEVEL = [['lahky', 'Ľahký'], ['stredny', 'Stredný'], ['tazky', 'Ťažký']];
 
 function home() {
-  screen = 'home'; flood('var(--ink)');
+  screen = 'home'; light('var(--l)');
   const saved = JSON.parse(store('localStorage', 'duel-hra') || 'null');
   const panel = `<div class="wrap">
   <div><h1>Vedomostný duel</h1><p class="sub">17 tém a takmer 13 000 otázok. Hrajte sami alebo až piati.</p></div>
@@ -123,7 +123,7 @@ function home() {
   if (old) old.innerHTML = panel; else app.innerHTML = `<div class="home"><div class="art">${HERO}</div><div class="panel">${panel}</div></div>`;
 }
 function setup() {
-  screen = 'setup'; flood('#fff'); draft.names ??= [draft.name || 'Hráč 1'];
+  screen = 'setup'; light('var(--l)'); draft.names ??= [draft.name || 'Hráč 1'];
   const n = draft.names.length, max = MAX_PLAYERS - n; draft.bots = Math.min(max, draft.bots);
   app.innerHTML = `<div class="panel"><div class="wrap"><h1>Kto hrá?</h1>
   <div class="names">${draft.names.map((name, i) => `<div>${face(i)}<input id="n${i}" data-name="${i}" maxlength="16" aria-label="Meno hráča ${i + 1}" value="${esc(name)}">${n > 1 ? `<button class="x" data-do="del" data-i="${i}" aria-label="Odobrať hráča ${i + 1}">×</button>` : ''}</div>`).join('')}
@@ -139,13 +139,13 @@ const mine = () => S.host === S.me || link instanceof Local;
 const actor = () => ({ topic: S.chooser, stake: S.cur, question: S.cur, reveal: S.cur, ready: S.cur })[S.phase] || (S.phase === 'blitz' ? (S.running.includes(S.me) ? S.me : S.running.length === 1 ? S.running[0] : null) : null);
 function table() {
   const act = actor(), pips = ['blitz', 'blitzEnd', 'ready'].includes(S.phase), n = S.players.length;
-  return `<div class="table n${n} ${act ? 'has' : ''}">${S.players.map((p, i) => `<div class="pl ${act === p.id ? 'on' : ''} ${p.gone || !p.online ? 'off' : ''} ${n > 1 && i >= n / 2 ? 'flip' : ''}" style="--c:var(--c${p.color})">${face(p.color, p.bot)}<div><span class="n">${esc(p.name)}</span><span class="s" data-p="${p.id}">${eur(p.score)}</span></div>${pips ? `<span class="pips">${Array.from({ length: 10 }, (_, i) => `<i class="${p.res?.[i] === undefined ? '' : p.res[i] ? 'y' : 'z'}"></i>`).join('')}</span>` : ''}</div>`).join('')}</div>`;
+  return `<div class="table n${n} ${act ? 'has' : ''}">${S.players.map((p, i) => `<div class="pl ${act === p.id ? 'on' : ''} ${p.gone || !p.online ? 'off' : ''} ${n > 1 && i >= n / 2 ? 'flip' : ''}" style="--c:var(--c${p.color});--on:var(--on${p.color})">${face(p.color, p.bot)}<div><span class="n">${esc(p.name)}</span><span class="s" data-p="${p.id}">${eur(p.score)}</span></div>${pips ? `<span class="pips">${Array.from({ length: 10 }, (_, i) => `<i class="${p.res?.[i] === undefined ? '' : p.res[i] ? 'y' : 'z'}"></i>`).join('')}</span>` : ''}</div>`).join('')}</div>`;
 }
 const timer = () => '<div class="time" role="timer" aria-label="Zostávajúci čas"><i></i></div>';
 const question = q => `<div class="q"><span>${icon(q.cat)}${esc(q.cat)}</span><h2>${esc(q.text)}</h2></div>`;
 const snd = () => `<button class="ib" data-do="music" aria-pressed="${on.music}" aria-label="Hudba" title="Hudba">${UI.music(on.music)}</button><button class="ib" data-do="sound" aria-pressed="${on.fx}" aria-label="Zvuky" title="Zvuky">${UI.sound(on.fx)}</button>`;
 const foot = () => `<div class="foot">${snd()}<button data-do="rules">Pravidlá</button><button data-do="leave">Odísť z hry</button></div>`;
-const stage = html => `${table()}<div class="stage"><div class="wrap">${html}</div></div>${foot()}`;
+const stage = html => `${table()}<div class="stage" style="--c:var(--glow)"><div class="wrap">${html}</div></div>${foot()}`;
 const big = html => `${S.phase === 'final' ? '' : table()}<div class="big"><div class="wrap">${html}</div></div>${foot()}`;
 
 const VIEW = {
@@ -173,14 +173,14 @@ const VIEW = {
   },
   stake() {
     const my = S.cur === S.me;
-    return stage(`${meta()}${timer()}<div class="pick">${icon(S.topic)}<h2 class="ask">${esc(S.topic)}</h2></div><p class="how">${my ? `${S.seq ? esc(P(S.cur).name) + ', koľko' : 'Koľko'} vsadíte?` : `${esc(P(S.cur).name)} volí vklad`}</p><div class="stakes">${S.stakes.map(v => `<button data-do="stake" data-i="${v}" ${my ? '' : 'disabled'}>${v}<small>€</small></button>`).join('')}</div>`);
+    return stage(`${meta()}${timer()}<div class="pick">${icon(S.topic)}<h2 class="ask">${esc(S.topic)}</h2></div><p class="how">${my ? `${S.seq ? esc(P(S.cur).name) + ', koľko' : 'Koľko'} vsadíte?` : `${esc(P(S.cur).name)} volí vklad`}</p><div class="stakes" style="--c:var(--c${P(S.cur).color});--on:var(--on${P(S.cur).color})">${S.stakes.map(v => `<button data-do="stake" data-i="${v}" ${my ? '' : 'disabled'}>${v}<small>€</small></button>`).join('')}</div>`);
   },
   question: () => stage(`${meta(`Vklad ${eur(S.stake)}`)}${timer()}${question(S.q)}${opts(S.cur === S.me)}${S.cur === S.me ? '' : `<p class="last">Odpovedá ${esc(P(S.cur).name)}</p>`}`),
-  reveal: () => stage(`${meta(`Vklad ${eur(S.stake)}`)}${question(S.q)}${opts(false)}<p class="gain ${S.q.right ? 'y pop' : 'z shake'}">${S.q.right ? '+' : '−'}${S.stake} €</p>${S.q.pick === null ? '<p class="last">Čas vypršal bez odpovede</p>' : ''}${S.cur === S.me || mine() ? '<button data-do="next">Ďalej</button>' : ''}`),
+  reveal: () => stage(`${meta(`Vklad ${eur(S.stake)}`)}${question(S.q)}${opts(false)}<div class="out"><p class="gain ${S.q.right ? 'y pop' : 'z shake'}">${S.q.right ? '+' : '−'}${S.stake} €</p>${S.cur === S.me || mine() ? '<button data-do="next">Ďalej</button>' : ''}</div>${S.q.pick === null ? '<p class="last">Čas vypršal bez odpovede</p>' : ''}`),
   final() {
     const r = ranking(S.players), a = r[0], tie = r.filter(p => !p.gone && p.score === a.score && p.correct === a.correct);
     const solo = S.players.length === 1;
-    return big(`<div class="champ">${tie.map(p => face(p.color, p.bot)).join('')}</div><h1>${solo ? eur(a.score) : tie.length > 1 ? 'Nerozhodne' : `Vyhráva ${esc(a.name)}`}</h1>${solo ? `<p>${record?.fresh ? record.had === null ? 'Váš prvý rekord je zapísaný' : `Nový osobný rekord, predtým ${eur(record.had)}` : `Váš rekord je ${eur(record?.had ?? a.score)}`}</p>` : ''}<ol class="rank">${r.map(p => `<li>${face(p.color, p.bot)}<span>${esc(p.name)}<small>${p.gone ? 'odišiel z hry' : `správne ${p.correct} z ${p.asked}`}</small></span><b>${eur(p.score)}</b></li>`).join('')}</ol>${mine() ? '<button class="main" data-do="again">Hrať znova</button>' : `<p>Novú hru môže spustiť ${esc(P(S.host).name)}.</p>`}`);
+    return big(`<div class="champ">${tie.map(p => face(p.color, p.bot)).join('')}${icon('pohár')}</div><h1>${solo ? eur(a.score) : tie.length > 1 ? 'Nerozhodne' : `Vyhráva ${esc(a.name)}`}</h1>${solo ? `<p>${record?.fresh ? record.had === null ? 'Váš prvý rekord je zapísaný' : `Nový osobný rekord, predtým ${eur(record.had)}` : `Váš rekord je ${eur(record?.had ?? a.score)}`}</p>` : ''}<ol class="rank">${r.map(p => `<li>${face(p.color, p.bot)}<span>${esc(p.name)}<small>${p.gone ? 'odišiel z hry' : `správne ${p.correct} z ${p.asked}`}</small></span><b>${eur(p.score)}</b></li>`).join('')}</ol>${mine() ? '<button class="main" data-do="again">Hrať znova</button>' : `<p>Novú hru môže spustiť ${esc(P(S.host).name)}.</p>`}`);
   },
 };
 const meta = x => `<div class="meta"><span>${S.round}. kolo, otázka ${S.turn} z ${S.turns}${x ? ` · ${x}` : ''}</span><span class="sec"></span></div>`;
@@ -191,8 +191,7 @@ let lastHtml = '', shown = {};
 function render(fresh) {
   if (!S) return;
   const html = VIEW[S.phase](), a = P(S.phase === 'final' ? ranking(S.players)[0].id : actor()), i = S.players.indexOf(a);
-  flood(i >= 0 ? `var(--c${a.color})` : S.phase === 'lobby' ? '#fff' : 'var(--ink)', i >= 0 ? (i + .5) / S.players.length * 100 : 50);
-  document.body.className = i >= 0 ? 'lit' : S.phase === 'lobby' ? 'pale' : 'night';
+  light(i >= 0 ? `var(--l${a.color})` : 'var(--l)', i >= 0 && S.phase !== 'final' ? (i + .5) / S.players.length * 100 : 50);
   if (html !== lastHtml || !app.querySelector('.foot')) {
     const f = document.activeElement?.dataset?.do, fi = document.activeElement?.dataset?.i;
     app.innerHTML = lastHtml = html; app.classList.toggle('fresh', !!fresh);
@@ -257,7 +256,7 @@ document.addEventListener('keydown', e => { if (!S || e.ctrlKey || e.metaKey || 
 for (const ev of ['visibilitychange', 'online', 'pageshow']) (ev === 'visibilitychange' ? document : window).addEventListener(ev, () => { if (document.visibilityState === 'visible') { link?.wake(); awake(); } });
 
 // ── Štart ──
-home();
+home(); preload();
 (async () => {
   try { const c = new AbortController(); setTimeout(() => c.abort(), 70000); const r = await fetch('health', { cache: 'no-store', signal: c.signal }); online = r.ok && (await r.json()).app === 'duel'; } catch { online = false; }
   const s = JSON.parse(store('sessionStorage', 'duel-hra') || 'null');

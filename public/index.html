@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <title>Vedomostný duel</title>
-<meta name="claude:search" content="Slovenská vedomostná kvízová hra pre jedného až piatich hráčov, podobná televíznej súťaži Duel. Hráči prechádzajú tromi kolami: desať otázok za minútu, vlastná téma s vkladom a téma od súpera. Dva veľké farebné profily tvoria medzi sebou pohár a obrazovku vždy zaplaví farba hráča na ťahu.">
+<meta name="claude:search" content="Slovenská vedomostná kvízová hra pre jedného až piatich hráčov, podobná televíznej súťaži Duel. Hráči prechádzajú tromi kolami: desať otázok za minútu, vlastná téma s vkladom a téma od súpera. V tmavom štúdiu stoja proti sebe dve farebné sochy hláv, medzi nimi svieti pohár a svetlo má vždy farbu hráča na ťahu.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#241032">
+<meta name="theme-color" content="#041918">
 <meta name="description" content="Vedomostný kvíz naživo až pre 5 hráčov. Založte hru, pošlite kód a hrajte.">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-180.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-180.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;800&family=Unbounded:wght@600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@500;600;700;800;900&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main id="app" aria-live="off"></main>
-<div id="flood" aria-hidden="true"></div>
+<div id="lights" aria-hidden="true"></div>
 <div id="toast" role="status"></div>
 <div id="net" hidden>Obnovujem spojenie…</div>
 <dialog id="rules">
@@ -30,7 +30,7 @@
   <p>Vyhráva najvyššie konto. Pri zhode rozhoduje počet správnych odpovedí.</p>
   <h3>Sám alebo s počítačom</h3>
   <p>Na jednom zariadení môžete hrať aj sami a prekonávať vlastný rekord. V 3. kole vtedy tému určí žreb. Počítačový súper je nepovinný.</p>
-  <p class="credit">Údaje o štátoch: <a href="https://github.com/mledoze/countries">mledoze/countries</a> (ODbL) a Unicode CLDR. Hra nie je produktom STVR.</p>
+  <p class="credit">Údaje o štátoch: <a href="https://github.com/mledoze/countries">mledoze/countries</a> (ODbL) a Unicode CLDR. Obrázky vznikli pomocou umelej inteligencie vo Figme. Hra nie je produktom STVR.</p>
   <form method="dialog"><button class="main">Rozumiem</button></form>
 </dialog>
 <script type="module" src="app.js"></script>

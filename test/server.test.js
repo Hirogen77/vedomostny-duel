@@ -20,6 +20,6 @@ test('piati sa pripoja, šiesty nie, výpadok a návrat', async () => {
   await new Promise(r => setTimeout(r, 200)); assert.equal((await fetch(base + '/health').then(r => r.json())).rooms, 1); [...cs, back, late].forEach(c => c.w.close());
 });
 test('statické súbory a ochrana pred únikom z priečinka', async () => {
-  for (const f of ['/', '/app.js', '/questions.json', '/qr.svg?c=ABCD', '/icon-512.png']) assert.equal((await fetch(base + f)).status, 200, f);
+  for (const f of ['/', '/app.js', '/questions.json', '/qr.svg?c=ABCD', '/icon-512.png', '/img/hero.webp']) assert.equal((await fetch(base + f)).status, 200, f);
   for (const f of ['/..%2fserver.js', '/%2e%2e/package.json', '/nic', '/%E0%A4%A', '/qr.svg?c=x']) assert.ok((await fetch(base + f)).status >= 400, f);
 });

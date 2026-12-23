@@ -61,7 +61,9 @@ Väčšina otázok vzniká zo šablón nad tabuľkami faktov. Fakty neboli jedno
 
 ## Vzhľad a zvuk
 
-Kresby, ikony tém a konfety sú v `public/art.js`, farby hráčov na začiatku `public/style.css`. Zvuky a hudbu syntetizuje `public/sound.js` priamo v prehliadači, bez nahrávok. Hráč ich môže vypnúť každé zvlášť.
+- Dizajn a pôvodné rendery sú v súbore [Vedomostný duel – dizajn hry](https://www.figma.com/design/fBcLmnbSXboQoLryiNiHP4) vo Figme. Zmenšené výrezy pre web sú v `public/img`.
+- Farby, svetlá a písmo sa nastavujú na začiatku `public/style.css`. Svetlo v štúdiu má vždy farbu hráča na ťahu.
+- Zvuky a hudbu syntetizuje `public/sound.js` priamo v prehliadači, bez nahrávok. Hráč ich môže vypnúť každé zvlášť.
 
 ## Testy
 
@@ -72,3 +74,4 @@ npm test
 ## Zdroje údajov
 
 - `bank/staty.json`: odvodené z [mledoze/countries](https://github.com/mledoze/countries), licencia [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), slovenské názvy z [Unicode CLDR](https://cldr.unicode.org/). Tento súbor zostáva pod ODbL.
+- Obrázky v `public/img`: vygenerované umelou inteligenciou vo Figme.

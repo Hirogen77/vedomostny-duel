@@ -13,7 +13,7 @@ import { Bank, Game } from './public/engine.js';
 const PUB = join(fileURLToPath(new URL('.', import.meta.url)), 'public');
 const PORT = process.env.PORT || 3000;
 const bank = new Bank(JSON.parse(readFileSync(join(PUB, 'questions.json'))));
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json' };
 const cache = new Map();
 
 const http = createServer(async (req, res) => {
@@ -31,7 +31,7 @@ const http = createServer(async (req, res) => {
   try { file = normalize(join(PUB, decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname))); } catch { file = ''; }
   if (!file.startsWith(PUB + sep)) { res.writeHead(404); return res.end(); }
   try {
-    if (!cache.has(file)) { const raw = await readFile(file); cache.set(file, { raw, gz: extname(file) === '.png' ? null : gzipSync(raw) }); }
+    if (!cache.has(file)) { const raw = await readFile(file); cache.set(file, { raw, gz: /\.(png|webp)$/.test(file) ? null : gzipSync(raw) }); }
     const { raw, gz } = cache.get(file), zip = gz && /\bgzip\b/.test(req.headers['accept-encoding'] || '');
     res.writeHead(200, { ...head, 'Content-Type': MIME[extname(file)] || 'application/octet-stream', 'Cache-Control': 'public, max-age=300', Vary: 'Accept-Encoding', ...(zip && { 'Content-Encoding': 'gzip' }) });
     res.end(zip ? gz : raw);

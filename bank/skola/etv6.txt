@@ -1,0 +1,43 @@
+# City
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+príjemné city:radosť;nádej;láska;nadšenie;vďačnosť;pokoj;spokojnosť;dôvera
+nepríjemné city:hnev;smútok;strach;závisť;úzkosť;sklamanie;žiarlivosť;znechutenie
+telesné potreby:hlad;smäd;spánok;teplo;odpočinok;pohyb
+rozumové schopnosti:pamäť;pozornosť;logické myslenie;úsudok;predstavivosť;chápanie súvislostí
+@s | Čo je {}? | Aké je vyjadrenie citov: {}? | -
+kultivované vyjadrenie citov:poviem, čo ma nahnevalo;napíšem si pocity do denníka;požiadam o chvíľu pokoja;vyplačem sa blízkemu;idem si zabehať, keď som nahnevaný;poďakujem objatím;vyjadrím smútok básňou
+nekultivované vyjadrenie citov:rozbíjam taniere;kopem do psa;nadávam rodičom;búcham dverami;bijem mladšieho brata;zverejním urážlivý príspevok;hodím mobil o zem
+@s | Čo sa v tele často deje pri cite: {}? | Ktorý cit často sprevádza toto: {}? | -
+strach:búšenie srdca a studené ruky;zimomriavky a bledosť;chuť utiecť
+hnev:zaťaté päste;červená tvár a zvýšený hlas;napäté svaly čeľuste
+radosť:široký úsmev;ľahké poskakovanie;iskrivé oči
+smútok:plač;ťažoba na hrudi a málo energie;sklonená hlava a tichý hlas
+# Empatia
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+empatia=schopnosť vcítiť sa do druhého;kognitívna empatia=rozumom chápem, čo druhý prežíva;emocionálna empatia=spolu s druhým aj cítim;súcit=ľútosť nad trpiacim spojená s ochotou pomôcť;ľahostajnosť=nezáujem o druhých;aktívne počúvanie=sústredené počúvanie s otázkami a zhrnutím;egoizmus=myslenie len na seba;altruizmus=nezištná pomoc druhým;emócia=citové prežívanie;nálada=dlhšie trvajúci citový stav;žiarlivosť=strach zo straty lásky;zlosť=silný výbuch hnevu;idol=človek, ktorého slepo obdivujem;ideál=predstava dokonalosti;vzor=človek hodný nasledovania;model=zjednodušený príklad správania
+@s | Čo empatiu {}? | Ako pôsobí na empatiu: {}? | -
+podporuje:záujem o druhého;vlastná skúsenosť s trápením;očný kontakt;otázka Ako sa máš?;dostatok času;čítanie príbehov;vypnutý telefón pri rozhovore
+oslabuje:predsudky;ponáhľanie sa;prílišná únava;sebectvo;odsudzovanie bez vypočutia;posmech;pozeranie do mobilu
+# Asertivita
+@s | Ktorá reakcia je {}? | Aká je táto reakcia: {}? | Ktorá reakcia NIE JE {}?
+asertívna:Nie, nepožičiam ti peniaze, lebo som ich ešte nedostal späť;Rozumiem ti, ale mám iný názor;Neželám si, aby si na mňa kričal;Dnes nemôžem, navrhujem zajtra;Potrebujem viac času na odpoveď;Páči sa mi film, ale nechcem ísť tak neskoro
+agresívna:Vypadni, lebo uvidíš;Ty si úplne neschopný;Dávaj to sem, je to moje;Si trápny s tvojimi názormi;Urobíš, čo poviem, a hotovo;Ak nepôjdeš, už nie si kamarát, chudák
+pasívna:Dobre, tak ja nejdem, keď nechceš;Prepáč, že vôbec niečo hovorím;Mne je to jedno, rozhodni ty;Neviem povedať nie, tak to urobím;Mlčím, hoci s tým nesúhlasím;Asi máš pravdu, ja sa mýlim vždy
+@t asertívna technika a jej podstata | V čom spočíva technika „{}“? | Ktorá asertívna technika spočíva v tomto: {}?
+pokazená platňa=pokojne opakujem svoju požiadavku;otvorené dvere=pokojne prijmem časť kritiky a nehádam sa;negatívna asercia=pokojne priznám svoju chybu;prijateľný kompromis=navrhnem riešenie vhodné pre oboch;sebaotvorenie=poviem, čo cítim a potrebujem;selektívne ignorovanie=nereagujem na urážky, len na vecné otázky
+@s | Čo je {}? | Kam zaradíme výrok: {}? | -
+asertívne právo:Mám právo povedať nie bez pocitu viny;Mám právo zmeniť názor;Mám právo robiť chyby a niesť následky;Mám právo povedať neviem;Mám právo na vlastný úsudok
+manipulačná povera:Dobrý kamarát nikdy neodmietne;Názor sa meniť nesmie;Chyba je hanba, treba ju skryť;Musíš vedieť odpoveď na všetko;Ostatní vedia lepšie, čo je pre teba dobré
+# Vzory v dejinách a literatúre
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Matka Tereza=službou umierajúcim v Kalkate;Mahátma Gándhí=nenásilným odporom;Martin Luther King=prejavom Mám sen;Nelson Mandela=zmierením po apartheide;Oskar Schindler=zoznamom zachránených robotníkov;Jozef Miloslav Hurban=bojom za práva Slovákov;Marína Hodžová=láskou, ktorej venovali básne štúrovci;Maximilián Kolbe=obetovaním života za spoluväzňa;Raoul Wallenberg=záchranou Židov v Budapešti;Rosa Parksová=odmietnutím uvoľniť miesto v autobuse;Viktor Frankl=hľadaním zmyslu života aj v koncentračnom tábore;Antoine de Saint-Exupéry=knihou Malý princ
+@s | Čím sa vyznačuje {}? | Kto sa vyznačuje týmto: {}? | -
+kladný hrdina:obetavosť;statočnosť;vernosť zásadám;spravodlivosť;ochota odpustiť;pokora;súcit so slabšími
+záporný hrdina:krutosť;zradnosť;chamtivosť;pomstychtivosť;pohŕdanie slabšími;pretvárka;túžba po moci za každú cenu
+# Prosociálne správanie
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+darovanie:darujem krv;venujem hračky detskému domovu;kúpim narcis na Deň narcisov;dám večeru bezdomovcovi
+delenie sa:rozpolím desiatu;požičiam slúchadlá súrodencovi;delíme sa o miesto v izbe;pošlem poznámky chýbajúcemu
+psychická pomoc:utešujem v smútku;povzbudím pred skúškou;vypočujem trápenie;ubezpečím, že v tom nie je sám
+fyzická pomoc:odnesiem nákup;odhrabem sneh susedovi;pridržím rebrík;pomôžem vstať po páde
+spolupráca:spoločne pripravíme projekt;zohrané družstvo vo volejbale;celá trieda sadí stromy;orchester hrá skladbu

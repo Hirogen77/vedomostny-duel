@@ -1,0 +1,39 @@
+# Výraz a štylizácia
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+karikatúra=zveličené zobrazenie osoby;štylizácia=zjednodušenie do určitého štýlu;redukcia=vynechanie detailov;deformácia=zámerné skreslenie tvaru;transformácia=premena motívu;pointilizmus=maľba bodkami;en face=portrét spredu;profil=portrét zboku;trojštvrťový profil=tvár mierne natočená;grimasa=stiahnutie tváre pri emócii;expresia=silný výraz citu;siluetka=tmavý obrys postavy;frotáž=kresba trením cez papier na štruktúre;mimika=pohyb svalov tváre;pastózna maľba=hrubá vrstva farby;monotypia=jediný odtlačok z platne
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Franz Xaver Messerschmidt=charakterovými hlavami s grimasami;Edvard Munch=obrazom Výkrik;Ernst Ludwig Kirchner=skupinou Die Brücke;Franz Marc=modrými koňmi;Oskar Kokoschka=viedenským expresionizmom;Egon Schiele=nervóznou kresbou postáv;Georges Seurat=bodkovaným Nedeľným popoludním;Vincent van Gogh=Hviezdnou nocou;Käthe Kollwitzová=grafikami biedy a vojny;Koloman Sokol=slovenskou expresívnou grafikou;Honoré Daumier=karikatúrami politikov;Ladislav Mednyánszky=krajinami Tatier a tulákmi
+# Barok
+@s | Čo je typické pre {}? | Pre čo je typické: {}? | Čo NIE JE typické pre {}?
+barok:dramatický pohyb;silný kontrast svetla a tieňa;zlátenie;iluzívne fresky;zvlnené priečelie
+renesanciu:pokojná vyváženosť;návrat k antike;kupola dómu vo Florencii;presná perspektíva
+klasicizmus:trojuholníkový štít nad stĺpmi;prísna jednoduchosť;biela sochárska hladkosť;Primaciálny palác
+secesiu:vlnovka a kvetinový ornament;Alfons Mucha;Modrý kostolík;ženy s dlhými vlasmi
+@s | Kto patrí medzi barokových {}? | Čím bol v baroku {}? | -
+maliarov:Rembrandt;Caravaggio;Peter Paul Rubens;Jan Vermeer;Diego Velázquez;Ján Kupecký;Jakub Bogdan
+sochárov a architektov:Gian Lorenzo Bernini;Georg Raphael Donner;Francesco Borromini;Pietro Spozzo
+@t dielo a autor | Kto vytvoril dielo {}? | -
+Nočná hliadka=Rembrandt;Extáza svätej Terézie=Gian Lorenzo Bernini;Las Meninas=Diego Velázquez;Dievča s perlou=Jan Vermeer;Povolanie svätého Matúša=Caravaggio;Svätý Martin v bratislavskom dóme=Georg Raphael Donner;Bozk=Gustav Klimt;Mysliteľ=Auguste Rodin;Sloboda vedie ľud=Eugène Delacroix;Prísaha Horatiovcov=Jacques-Louis David
+# Inštalácia a performancia
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+happening=umelecká udalosť so zapojením divákov;performancia=živé vystúpenie umelca;body art=umenie tela;konceptuálne umenie=myšlienka je dôležitejšia než výrobok;site-specific=dielo vytvorené pre konkrétne miesto;videoart=umenie používajúce video;street art=umenie na ulici;graffiti=nápisy sprejom;mural=veľká maľba na stene domu;múzeum=zbiera a uchováva predmety;kurátor=pripravuje výstavu;katalóg=kniha o výstave;permanentná expozícia=stála výstava;aukcia=dražba umenia;depozitár=sklad diel v galérii;land art=umenie v krajine
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Marina Abramovićová=performanciami s vlastným telom;Joseph Beuys=vetou Každý človek je umelec;Banksy=anonymným street artom;Allan Kaprow=pojmom happening;Nam June Paik=videoartom s televízormi;Robert Smithson=Špirálovým mólom;Alex Mlynárčik=slovenskými happeningmi;Július Koller=antihappeningmi a otáznikom;Yayoi Kusama=bodkami a zrkadlovými miestnosťami;Stano Filko=slovenským konceptuálnym umením;Christo a Jeanne-Claude=zabalením Ríšskeho snemu
+# Fotografia a film
+@s | Čo patrí k filmovému žánru: {}? | K akému žánru patrí {}? | Čo NEPATRÍ k žánru: {}?
+sci-fi:vesmírne lode;cestovanie časom;mimozemšťania;roboty budúcnosti
+detektívka:pátranie po vrahovi;stopy a alibi;výsluch podozrivých;inšpektor
+horor:strašidelný dom;upír;náhle desivé zvuky;prekliata bábika
+dokument:skutoční ľudia a udalosti;archívne zábery;rozhovor so svedkom;život zvierat v prírode
+komédia:smiešne zámeny;gagy;vtipné dialógy;Laurel a Hardy
+western:kovboji a šerif;prestrelka v salóne;prérie a kone;zlatokopi
+@t uhol alebo druh osvetlenia a účinok | Aký účinok má {}? | Čo má tento účinok: {}?
+podhľad=postava pôsobí mocne;nadhľad=postava pôsobí malá a slabá;bočné svetlo=zvýrazní štruktúru a tiene;protisvetlo=vytvorí tmavú siluetu;mäkké rozptýlené svetlo=jemné prechody bez ostrých tieňov;rýchly strih=napätie a akcia;dlhý pokojný záber=pokoj a rozjímanie;detail tváre=priblíži cit postavy;svetlo zdola=strašidelný výraz
+# Reklama a tradície
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+slogan=krátke úderné heslo;billboard=veľká reklamná plocha pri ceste;banner=reklamný pruh na webe;kampaň=premyslený súbor reklám;cieľová skupina=ľudia, ktorým je reklama určená;typografia=práca s písmom;pätkové písmo=písmo s drobnými serifmi;bezpätkové písmo=písmo bez serifov;maketa=skúšobný model;corporate identity=jednotný vizuálny štýl firmy;rituál=ustálený obrad;subkultúra=skupina s vlastným štýlom;tetovanie=trvalá kresba na koži;imatrikulácia=prijatie prvákov;grafický dizajnér=navrhuje logá a plagáty
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+subkultúra:pankáči;gotici;skejteri;hipisáci;rapová scéna
+rodinná tradícia:oplátky s medom na Štedrý večer;krájanie jablka;nedeľný obed u starkej;narodeninová torta so sviečkami
+hmatový pocit:drsný piesok;chladný kov;vlhká hlina;mäkká vlna;ostrý tŕň
+reklamný predmet:pero s logom;firemný kalendár;hrnček s nápisom firmy;nálepka značky

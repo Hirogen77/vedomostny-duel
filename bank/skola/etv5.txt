@@ -1,0 +1,37 @@
+# Komunikácia
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+verbálna komunikácia:rozhovor;prednáška;telefonát;list;textová správa;diskusia
+neverbálna komunikácia:úsmev;gesto rukou;očný kontakt;zamračenie;držanie tela;podanie ruky;prikývnutie
+komunikačný šum alebo prekážka:hluk na ulici;skákanie do reči;neznámy jazyk;urážky;slabý signál;zívanie počas rozhovoru;nepozornosť
+komunikačná zručnosť:aktívne počúvanie;zreteľná výslovnosť;kladenie otázok;zhrnutie počutého;primeraná hlasitosť;trpezlivosť v rozhovore
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+komunikácia=výmena informácií medzi ľuďmi;monológ=súvislý prejav jedného človeka;dialóg=rozhovor dvoch ľudí;mimika=výraz tváre;gestikulácia=pohyby rúk pri reči;intonácia=melódia hlasu;osobná zóna=vzdialenosť, ktorú si chránime;otvorená komunikácia=úprimné a slušné hovorenie o veci;spätná väzba=informácia o tom, ako druhý na nás pôsobí;irónia=hovorím opak toho, čo si myslím;fráza=povrchná veta bez obsahu;dôverný rozhovor=rozprávanie o pocitoch s blízkym človekom
+@s | Ktorá veta je {}? | Aká je táto veta: {}? | -
+otvorená a slušná:Mrzí ma, že si neprišiel;Potrebujem, aby si ma vypočul;Nerozumiem, vysvetli mi to, prosím;Páči sa mi tvoj nápad;Mám iný názor, poviem ti prečo;Cítim sa odstrčená
+uzavretá alebo útočná:Ty si vždy hrozný;Nič mi nie je, nechaj ma;Buď ticho, ty tomu nerozumieš;Mne je to jedno;Kvôli tebe sme prehrali;S tebou sa nedá hovoriť
+# Poznávam sám seba
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+sebaúcta=vážim si sám seba;sebahodnotenie=posudzujem vlastné výsledky;sebaovládanie=kontrolujem svoje reakcie;sebapoznanie=viem, aký som;sebavedomie=verím vo svoje schopnosti;namyslenosť=preceňujem sa a pohŕdam druhými;menejcennosť=mám pocit, že som horší ako iní;silná stránka=vlastnosť, v ktorej vynikám;slabá stránka=vlastnosť, ktorú mám zlepšiť;osobnosť=jedinečný súhrn vlastností človeka;charakter=morálne vlastnosti človeka;vôľa=schopnosť vytrvať pri cieli;renatalizácia=pozitívny pohľad na človeka, ktorý dostal novú šancu
+@s | Čo sebaúctu {}? | Čo robí so sebaúctou: {}? | -
+podporuje:pochvala za snahu;splnený cieľ;prijatie od rodiny;poznanie vlastných schopností;priateľ, ktorý mi verí;učenie sa z chýb;starostlivosť o seba;pomoc druhým
+oslabuje:neustále porovnávanie sa;výsmech;nereálne nároky;prehnaná kritika;odmietnutie kamarátmi;pripomínanie neúspechov;ponižovanie;samé príkazy bez vysvetlenia
+# Hodnotenie druhých
+@s | Ktorá veta je {}? | Čím je veta: {}? | Ktorá veta NIE JE {}?
+pochvala za snahu:Vidím, že si trénoval každý deň;Dal si si s tým veľa práce;Nevzdala si sa, výborne;Zlepšil si sa oproti minulému týždňu;Oceňujem tvoju trpezlivosť
+vecná kritika:V treťom riadku máš preklep;Nabudúce príď, prosím, načas;Obraz by oživili jasnejšie farby;Pri prejave hovor pomalšie;Chýba ti záver
+urážka:Si neschopný;Ty sa to nikdy nenaučíš;Kreslíš ako malé decko;Nikto ťa nemá rád;Taký hlupák som ešte nevidel
+výhovorka:Nemal som čas, lebo hral futbal;Môže za to budík;Nikto mi to nepovedal;Všetci to tak robia;Pero mi zle písalo
+# Tvorivosť
+@s | Čo tvorivosť {}? | Ako pôsobí na tvorivosť: {}? | -
+podporuje:zvedavosť;pokojné prostredie;odvaha skúsiť nové;čas na premýšľanie;humor;viac možných riešení;podpora okolia;hra
+brzdí:strach z chyby;výsmech nápadov;pohodlnosť;veta To sa nedá;slepé kopírovanie;časový stres;len jedna povolená odpoveď;závisť
+@t etapa tvorivého riešenia a jej obsah | Čo robíme v kroku „{}“? | V ktorom kroku riešenia problému robíme toto: {}?
+pomenovanie problému=povieme, čo nás trápi;zber nápadov=vymýšľame čo najviac riešení bez kritiky;výber riešenia=porovnáme nápady a rozhodneme sa;uskutočnenie=vyskúšame riešenie v praxi;vyhodnotenie=zistíme, či riešenie pomohlo
+# Etika a príroda
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+zodpovedné správanie k prírode:kompostovanie zvyškov;nákup bez zbytočných obalov;jazda na bicykli;oprava starých vecí;výsadba stromov;adopcia zvieraťa z útulku;zber dažďovej vody
+poškodzovanie prírody:čierna skládka;pytliactvo;výrub pralesa;vypúšťanie jedov do rieky;týranie zvierat;vypaľovanie trávy
+obnoviteľný zdroj:slnko;vietor;voda;biomasa;teplo zeme
+neobnoviteľný zdroj:ropa;uhlie;zemný plyn;urán
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+ekosystém=spoločenstvo organizmov a prostredia;recyklácia=opätovné využitie odpadu;ekológia=veda o vzťahoch organizmov a prostredia;biodiverzita=rozmanitosť druhov;uhlíková stopa=množstvo skleníkových plynov, ktoré spôsobíme;ohrozený druh=druh, ktorému hrozí vyhynutie;Greenpeace=organizácia na ochranu prírody;Deň Zeme=sviatok ochrany planéty 22. apríla

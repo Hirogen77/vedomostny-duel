@@ -1,0 +1,30 @@
+# Zodpovednosť
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+zodpovednosť za seba:učím sa na budúce povolanie;starám sa o zdravie;vyberám si dobrých priateľov;plním svoje povinnosti;rozvíjam talent
+zodpovednosť za druhých:postarám sa o malého brata;navštívim osamelú susedu;zavolám pomoc zranenému;odhovorím kamaráta od drog;zastanem sa šikanovaného
+zodpovednosť za svet:šetrím energiou;kupujem férové výrobky;chránim lesy;podporím misie;zaujímam sa o verejné dianie
+nezodpovednosť:šoférovanie po alkohole;zanedbanie dieťaťa;nedodržaný sľub;život na dlh;vyhováranie sa na iných
+@t podobenstvo a postava alebo posolstvo | O čom hovorí podobenstvo {}? | Ktoré podobenstvo hovorí o tomto: {}?
+o talentoch=o sluhovi, ktorý zakopal svoj dar do zeme;o bohatom hlupákovi=o mužovi, ktorý staval väčšie sýpky a v noci zomrel;o vinohradníkoch=o nájomcoch, ktorí zabili syna majiteľa;o poslednom súde=o oddelení oviec od capov;o robotníkoch vo vinici=o rovnakej mzde pre prvých aj posledných;o dvoch synoch=o jednom, ktorý povedal nie, ale potom išiel;o neplodnom figovníku=o strome, ktorý dostal ešte rok;o farizejovi a mýtnikovi=o pyšnej a pokornej modlitbe;o neúnavnej vdove=o vytrvalosti v prosbe;o stratenej drachme=o žene, ktorá vymietla celý dom;o svadobnej hostine=o pozvaných, ktorí sa vyhovorili;o drahej perle=o kupcovi, ktorý predal všetko
+# Vzory a životný zmysel
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Tomáš Akvinský=dielom Teologická suma;Augustín=Vyznaniami o svojom obrátení;Ignác z Loyoly=založením jezuitov;František Xaverský=misiami v Ázii;Benedikt=heslom Modli sa a pracuj;Katarína Sienská=presvedčením pápeža vrátiť sa do Ríma;Johana z Arku=vedením francúzskeho vojska;Ján Pavol II.=pápežstvom Poliaka od roku 1978;Karol Boromejský=pomocou počas moru v Miláne;Tomáš More=odmietnutím poslušnosti kráľovi Henrichovi VIII.;Gianna Berettová Mollová=obetou života za dieťa;Pier Giorgio Frassati=športom a službou chudobným;Carlo Acutis=internetovou výstavou o eucharistických zázrakoch;Andrej-Svorad=pustovníckym životom na Skalke;Hildegarda z Bingenu=liečením bylinami a hudbou
+@s | Čo vieme o Ježišovi ako {}? | Čo o Ježišovi vyjadruje: {}? | -
+človeku:plakal pri hrobe Lazára;bol unavený pri studni;hladoval na púšti;pracoval ako tesár;mal matku Máriu;pociťoval úzkosť
+Božom Synovi:odpúšťal hriechy;vstal z mŕtvych;utíšil búrku slovom;zaznel hlas pri krste v Jordáne;premenil sa na hore Tábor;vystúpil do neba
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+povolanie=Božie pozvanie k spôsobu života;kňazstvo=služba ohlasovania a sviatostí;manželstvo=celoživotný zväzok muža a ženy;rehoľný život=život v spoločenstve podľa sľubov;novic=človek v skúšobnom čase rehole;misionár=ohlasuje vieru v cudzine;patrón=svätec ako ochranca;kanonizácia=vyhlásenie za svätého;blahorečenie=stupeň pred svätorečením;konkláve=voľba pápeža;ateizmus=popieranie existencie Boha;agnosticizmus=názor, že o Bohu nemožno vedieť;teológia=náuka o Bohu;svätokupectvo=kupčenie s duchovnými vecami;schizma=rozkol v Cirkvi;heréza=blud vo viere
+# Zodpovednosť za rodinu
+@t manželský pojem a význam | Čo znamená v súvislosti s manželstvom {}? | Čo má v súvislosti s manželstvom tento význam: {}?
+ohlášky=verejné oznámenie pripravovanej svadby;nerozlučiteľnosť=zväzok trvá do smrti;vernosť=patrím len svojmu partnerovi;svedkovia=dve osoby pri sľube;snúbenci=muž a žena pred svadbou;čistota=úcta k telu a k láske;plodnosť=otvorenosť pre deti;manželský súhlas=slobodné slovo áno pred oltárom;rodina=domáca cirkev;prirodzené plánovanie rodičovstva=sledovanie plodných dní
+@s | Čo rodinu {}? | Ako pôsobí na rodinu: {}? | -
+stmeľuje:spoločná modlitba;nedeľný obed;odpustenie;spoločná práca;čas pre deti;vernosť rodičov;slávenie sviatkov
+rozdeľuje:alkoholizmus;nevera;domáce násilie;tvrdohlavosť;lakomstvo;večná neprítomnosť;klamstvo medzi manželmi
+# Dejiny Cirkvi
+@y | V ktorom roku {}? | -
+povolil Milánsky edikt kresťanstvo=313;sa konal Nicejský koncil=325;sa stalo kresťanstvo štátnym náboženstvom Ríma=380;prišli Cyril a Metod na Veľkú Moravu=863;vzniklo Nitrianske biskupstvo=880;sa rozdelila cirkev na západnú a východnú=1054;sa začala prvá križiacka výprava=1096;pápež schválil františkánsku rehoľu=1209;zverejnil Luther svoje tézy=1517;schválil pápež jezuitov=1540;sa začal Tridentský koncil=1545;zlikvidovali komunisti kláštory v akcii K=1950;sa začal Druhý vatikánsky koncil=1962;zvolili Jána Pavla II. za pápeža=1978;zaplnila Sviečková manifestácia Hviezdoslavovo námestie=1988;navštívil pápež prvý raz Česko-Slovensko=1990;zvolili pápeža Františka=2013
+@s | Čo patrí k epoche: {}? | Do ktorej epochy Cirkvi patrí: {}? | Čo NEPATRÍ k epoche: {}?
+prvotná Cirkev:katakomby;mučeníci v arénach;prenasledovanie za Nera;list apoštola Pavla
+stredovek:križiacke výpravy;gotické katedrály;žobravé rehole;prvé univerzity
+reformácia a baroko:Martin Luther;jezuiti;Tridentský koncil;augsburské vyznanie
+20. storočie:Druhý vatikánsky koncil;tajné vysviacky kňazov;atentát na Jána Pavla II.;omša v národnom jazyku

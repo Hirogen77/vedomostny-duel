@@ -1,0 +1,41 @@
+# Výživa a zdravý životný štýl
+@s | Čo je dobrým zdrojom: {}? | Zdrojom čoho je najmä {}? | Čo NIE JE dobrým zdrojom: {}?
+bielkoviny:kuracie prsia;tvaroh;šošovica;vajce;tuniak
+zložité sacharidy:ovsené vločky;celozrnné cestoviny;ryža natural;zemiaky
+zdravé tuky:olivový olej;vlašské orechy;avokádo;losos
+prázdne kalórie:sladená limonáda;cukríky;alkohol;energetický nápoj
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+negatívny vplyv fajčenia:horšie dýchanie;zožltnuté zuby;rakovina pľúc;kašeľ;upchaté cievy
+negatívny vplyv alkoholu:poškodenie pečene;spomalené reakcie;strata zábran;poruchy pamäti
+pozitívny vplyv športu:lepšia nálada;pevnejšie kosti;silnejšie srdce;kvalitnejší spánok;nižší pokojový tep
+účinok dopingu:zdravotné riziko;diskvalifikácia;strata medaily;nečestná výhoda
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+racionálna výživa=vyvážené a primerané jedlo;hypertenzia=vysoký krvný tlak;anabolické steroidy=zakázané látky na rast svalov;EPO=doping zvyšujúci počet červených krviniek;izotonický nápoj=dopĺňa vodu a minerály;bazálny metabolizmus=energia potrebná v úplnom pokoji;nadhmotnosť=vyššia hmotnosť, než je zdravé;pilates=cvičenie na stred tela;jogging=pomalý vytrvalostný beh;fitnes=posilňovanie a kondícia;WADA=Svetová antidopingová agentúra;osteoporóza=rednutie kostí;ektomorf=štíhly typ postavy;mezomorf=svalnatý typ postavy;endomorf=zavalitý typ postavy
+# Technika atletiky a gymnastiky
+@s | Ktorá chyba sa týka: {}? | Čoho sa týka chyba: {}? | -
+nízkeho štartu:prudké vystretie hneď po výbehu;panva príliš nízko pri povele Pozor
+štafetovej odovzdávky:upustený kolík;odovzdanie mimo územia
+vrhu guľou:prešľap cez brvno;hod namiesto tlačenia od krku
+skoku do výšky:zhodenie latky pätami;odraz znožmo
+kotúľa vpred:opora o temeno hlavy;roztiahnuté kolená a dopad na chrbát
+stojky na rukách:prehnutý driek;pokrčené lakte
+@t atletická disciplína a údaj | Aký údaj platí pre {}? | Pre čo v atletike platí: {}?
+maratón=42,195 km;polmaratón=21,0975 km;desaťboj=muži, 10 disciplín za dva dni;sedemboj=ženy, 7 disciplín;prekážky mužov=110 metrov;prekážky žien=100 metrov;guľa mužov=7,26 kg;guľa žien=4 kg;oštep mužov=800 g;steeplechase=3000 metrov s vodnou priekopou;najdlhšia olympijská štafeta=4 x 400 metrov;päťkilometrový beh=12 a pol okruhu
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Usain Bolt=svetovým rekordom 9,58 s na 100 m;Jozef Plachý=behom na 800 m;Emil Zátopek=tromi zlatými v Helsinkách 1952;Jan Železný=hodom oštepom 98,48 m;Sergej Bubka=skokom o žrdi cez šesť metrov;Ján Volko=slovenským šprintom;Mária Mračnová=skokom do výšky;Carl Lewis=deviatimi olympijskými zlatými;Nadia Comaneciová=prvou desiatkou v gymnastike;Simone Bilesová=novými gymnastickými prvkami;Michael Phelps=23 olympijskými zlatými v plávaní;Eliud Kipchoge=maratónom pod dve hodiny;Mondo Duplantis=svetovým rekordom v žrdi;Alojz Szokol=bronzom v Aténach 1896
+# Športové hry
+@s | Čo znamená {}? | Aké gesto alebo trest je toto: {}? | -
+futbalová karta:žltá ako napomenutie;červená ako vylúčenie
+hokejový trest:dve minúty na trestnej lavici;päť minút a do konca zápasu
+basketbalový trest:osobná chyba;technická chyba;trestné hody
+volejbalová chyba:dotyk siete;štvrtý dotyk;nesená lopta;prešľap pri podaní
+hádzanárska chyba:prešľap do bránkoviska;viac než tri kroky;lopta držaná nad tri sekundy
+@t šport a dĺžka alebo rozmer | Aký údaj platí pre {}? | Pre čo v športe platí: {}?
+basketbalový kôš=výška 3,05 m;volejbalová sieť mužov=výška 2,43 m;volejbalová sieť žien=výška 2,24 m;futbalová bránka=7,32 x 2,44 m;hádzanárska bránka=3 x 2 m;futbalový zápas=2 x 45 minút;hokejový zápas=3 x 20 minút;basketbalový zápas FIBA=4 x 10 minút;hádzanársky zápas=2 x 30 minút;pokutový kop=vzdialenosť 11 m;tenisová sieť v strede=výška 0,914 m;olympijský bazén=dĺžka 50 m
+# Turistika a príroda
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+turistické značenie:červený pás ako diaľková trasa;zelený pás;žltý pás ako spojka;smerovník s časom
+prvá pomoc v horách:signál 6-krát za minútu;volanie 18 300;zabalenie do termofólie;ochrana pred vetrom
+výbava na lyžiarsky výcvik:prilba;okuliare;lyžiarky;rukavice;teplé vrstvy
+výbava na vodu:záchranná vesta;pádlo;nepremokavý vak;lano
+pravidlo na svahu:prednosť má lyžiar podo mnou;zastavujem na okraji;prispôsobím rýchlosť;nezastavím za zlomom

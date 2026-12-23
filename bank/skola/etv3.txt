@@ -1,0 +1,40 @@
+# Pravda a klamstvo
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+pravda:priznám, že som rozbil vázu;poviem, čo sa naozaj stalo;opravím sa, keď sa pomýlim;poviem, že úlohu nemám;vrátim predavačke omylom vydané peniaze;napíšem do testu len to, čo viem
+klamstvo:poviem, že som bol chorý, hoci som nebol;obviním brata z toho, čo som urobil ja;tvrdím, že úlohu zjedol pes;vymyslím si, že máme helikoptéru;podpíšem sa za rodiča;zapriem, že som videl bitku
+ohováranie:za chrbtom hovorím zlé veci o spolužiakovi;šírim klebetu o novej žiačke;posielam škaredú správu o kamarátke;prezradím všetkým cudzie tajomstvo;prifarbím príbeh, aby sa druhému smiali
+omyl:zle spočítam príklad;pomýlim si meno;omylom si vezmem podobnú čiapku;nastúpim na nesprávny autobus;napíšem zlý dátum;zamením si dvojčatá
+@s | Ktorý zdroj informácií je {}? | Aký zdroj informácií je {}? | -
+spoľahlivý:encyklopédia;učebnica;lekár, ktorý hovorí o chorobe;meteorológ, ktorý hovorí o počasí;cestovný poriadok;správy na stránke školy
+nespoľahlivý:klebeta zo šatne;reťazová správa v mobile;neznámy človek na internete;reklama na zázračný liek;vymyslený príbeh;list bez podpisu
+# Nebezpečné ponuky
+@s | Čo je {}? | Ako hodnotíme správanie: {}? | Čo NIE JE {}?
+bezpečné správanie:odmietnem ísť s cudzím do auta;poviem rodičom o divnej správe;zavolám dospelého, keď sa niečo stane;neprezradím adresu na internete;prejdem cez priechod;mám na bicykli prilbu
+rizikové správanie:vojdem k neznámemu do bytu;pijem z neoznačenej fľaše;stretnem sa s niekým, koho poznám len z internetu;leziem na stĺp elektrického vedenia;hrám sa na železničnej trati;kúpem sa sám v jazere
+slušné odmietnutie:Nie, ďakujem, neprosím si;Nie, nechcem to robiť;Nehnevaj sa, ale nejdem;Nie, mne sa to nezdá správne;Prestaň, prosím, nepáči sa mi to
+neslušná reakcia:Daj mi pokoj, hlupák;Čo sa staráš;Hodím po tebe kameň;Si trápny;Zmizni odtiaľto
+# Empatia a pomoc
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+empatia:všimnem si, že kamarát je smutný;predstavím si, ako sa cíti nový žiak;utešujem spolužiaka po prehre;nesmejem sa, keď niekto spadne;pýtam sa: Čo ťa trápi?;hovorím ticho, keď mamu bolí hlava
+materiálna pomoc:darujem oblečenie;požičiam pravítko;podelím sa o desiatu;prispejem do zbierky;kúpim starkej chlieb;darujem hračky detskému domovu
+nemateriálna pomoc:vypočujem kamaráta;poradím s úlohou;povzbudím pred súťažou;navštívim chorého;pohladím a objímem;pomodlím sa alebo myslím na druhého
+ľahostajnosť:prejdem okolo plačúceho dieťaťa;poviem: To nie je moja vec;nevšimnem si starého človeka v autobuse;pozerám do mobilu, keď mi niekto rozpráva;nepomôžem, hoci vidím, že treba;je mi jedno, že niekomu ubližujú
+@s | Kto potrebuje pomoc typu: {}? | Ako najlepšie pomôžeme, keď pomoc potrebuje {}? | -
+previesť cez cestu:nevidiaci človek na priechode;starenka s paličkou pri ceste
+pomôcť s kočíkom na schodoch:mamička s bábätkom;otec s dvojčatami
+priniesť nákup a lieky:chorý sused;babka so zlomenou nohou
+vysvetliť učivo:spolužiak, ktorý chýbal;nový žiak z cudziny
+# Konflikty a odpúšťanie
+@s | Čo konflikt {}? | Čo spôsobí v konflikte toto: {}? | -
+upokojí:hovorím pokojne;nechám druhého dohovoriť;priznám svoj podiel;navrhnem riešenie;ospravedlním sa;napočítam do desať;poprosím o pomoc učiteľku;podám ruku
+zhorší:nadávam;vyhrážam sa;pripomínam staré krivdy;zavolám ostatných, aby ma podporili v bitke;zničím druhému vec;odmietam sa rozprávať;kričím druhému do tváre;vysmievam sa
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+konflikt=nezhoda medzi ľuďmi;zmierenie=obnovenie priateľstva po hádke;odpustenie=prestanem sa hnevať za krivdu;kompromis=každý trochu ustúpi;zákernosť=úmyselné ublíženie potajomky;súcit=cítim s tým, kto trpí;empatia=vcítenie sa do druhého;súťaživosť=chcem byť lepší než ostatní;kooperácia=spoločná práca na cieli;darovanie=dám niečo bez nároku na odmenu;svedomie=vnútorný hlas, ktorý hovorí, čo je správne;solidarita=podpora tých, ktorí to majú ťažšie;zodpovednosť=postarám sa o to, čo som sľúbil;úprimnosť=hovorím to, čo si naozaj myslím;pomsta=ublížim, lebo mi ublížili
+@q
+Čo znamená právo na omyl?|každý sa môže pomýliť|môžem robiť zle naschvál|mýliť sa smú len deti|omyl sa trestá bitkou
+Aký je rozdiel medzi omylom a zákernosťou?|omyl nie je úmyselný|omyl je horší|nie je žiadny|zákernosť je náhoda
+Ktorá prosba o odpustenie je najúprimnejšia?|Mrzí ma, že som ti ublížil, napravím to|No tak prepáč, keď musíš|Prepáč, ale môžeš si za to sám|Všetci to robia
+# Naša škola
+@s | Čo školu {}? | Čo robí so školou správanie: {}? | -
+zlepšuje:zbierame starý papier;staráme sa o kvety na chodbe;vyzdobíme triedu;reprezentujeme školu na súťaži;pripravíme program pre rodičov;udržiavame poriadok v šatni
+poškodzuje:píšeme po stenách;ničíme lavice;šikanujeme mladších;hádžeme odpadky na dvor;upchávame umývadlo;vytrhávame strany z kníh v knižnici

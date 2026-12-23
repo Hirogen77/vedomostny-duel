@@ -53,8 +53,13 @@ export class Sada { // otázky jedného predmetu v jednom ročníku
       if (nie && nie !== '-') for (const t of this.shuffle(rows.filter(y => !of[x].has(y.name) && y.items.length >= 3)).slice(0, 3)) this.add(id + 'x', f, nie.replace('{}', t.name), x, this.shuffle(t.items));
       if (r.items.length >= 3 && names.length >= 2) { // celá trojica patrí do skupiny; ostatné obsahujú niečo cudzie
         const own = this.shuffle(r.items.filter(y => y !== x)), cudzie = this.shuffle(all.filter(y => !of[y].has(r.name)));
-        const zle = [0, 1, 2].map(k => this.shuffle([own[k % own.length], own[(k + 1) % own.length], cudzie[k]]).join(', ')).filter((_, k) => cudzie[k]);
-        this.add(id + 't', f, `Ktorá trojica patrí celá do skupiny „${r.name}“?`, [x, own[0], own[1]].join(', '), zle);
+        const zle = [0, 1, 2].map(k => this.shuffle([own[k % own.length], own[(k + 1) % own.length], cudzie[k]]).join('; ')).filter((_, k) => cudzie[k]);
+        const ok = [x, own[0], own[1]].join('; ');
+        if (ok.length <= 105) this.add(id + 't', f, fwd && fwd !== '-' ? `${fwd.replace('{}', r.name)} Vyberte trojicu, ktorá je celá správna.` : `Ktorá trojica patrí celá do skupiny „${r.name}“?`, ok, zle);
+      }
+      if (this.viac && fwd && fwd !== '-' && r.items.length >= 4 && names.length >= 2) { // koľko zo štyroch položiek patrí do skupiny
+        const n = 1 + Math.floor(this.rnd() * 4), own = this.shuffle(r.items.filter(y => y !== x)).slice(0, n - 1), cudzie = this.shuffle(all.filter(y => !of[y].has(r.name))).slice(0, 4 - n), t = this.shuffle([x, ...own, ...cudzie]);
+        if (t.length === 4 && t.join('').length <= 150) this.add(id + 'n', f, `${fwd.replace('{}', r.name)} Koľko z týchto možností je správnych: ${t.join('; ')}?`, String(n), this.shuffle(['0', '1', '2', '3', '4'].filter(y => y !== String(n))));
       }
       const inde = this.shuffle(rows.filter(y => !of[x].has(y.name) && y.items.length >= 3))[0];
       if (inde) this.add(id + 'o', f, `Čo medzi ostatné nepatrí?`, x, this.shuffle(inde.items));

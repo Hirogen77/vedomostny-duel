@@ -1,0 +1,48 @@
+# Kto som
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+sebaúcta=vedomie vlastnej hodnoty;dôstojnosť osoby=hodnota človeka ako Božieho obrazu;talent=dar, ktorý treba rozvíjať;sebaprijatie=prijatie seba aj so slabosťami;fundamentalizmus=slepé a násilné lipnutie na náboženstve;intolerancia=neznášanlivosť voči iným;vykúpenie=oslobodenie človeka Kristom;solidarita=vzájomná pomoc a spoluzodpovednosť;subsidiarita=vyššia moc nerieši, čo zvládne nižšia;spoločné dobro=podmienky, ktoré osožia všetkým;kultúra života=úcta k životu od počatia po smrť;eutanázia=úmyselné ukončenie života chorého;potrat=usmrtenie nenarodeného dieťaťa;encyklika=okružný list pápeža;sociálna náuka Cirkvi=učenie o spravodlivosti v spoločnosti;viatikum=Eucharistia pre umierajúceho
+@s | Ktorá myšlienka je {}? | Aká je táto myšlienka: {}? | -
+v súlade s kresťanským pohľadom na človeka:každý má rovnakú dôstojnosť;som jedinečný a milovaný;slabosť neznižuje hodnotu;dary mám na službu iným;chyba sa dá napraviť;aj chorý život má zmysel
+v rozpore s kresťanským pohľadom na človeka:hodnotu má len úspešný;cudzinec má menšiu cenu;starý človek je na príťaž;kto sa pomýli, je stratený;peniaze určujú, kto som;silnejší má vždy pravdu
+# Utrpenie a ľudskosť
+@t postava a jej postoj | Aký postoj alebo príbeh má {}? | Kto má tento postoj alebo príbeh: {}?
+Jób=stratil všetko, a predsa neprestal veriť;milosrdný Samaritán=pomohol nepriateľskému cudzincovi;Šimon z Cyrény=pomohol niesť kríž;Veronika=podala Ježišovi šatku;Mária Magdaléna=prvá stretla Vzkrieseného;Ježiš v Getsemani=modlil sa v úzkosti;Lazárove sestry=vyčítali Ježišovi, že prišiel neskoro;malomocný Samaritán=jediný z desiatich sa vrátil poďakovať;žena pri studni=Ježiš s ňou hovoril, hoci bola Samaritánka;vdova v chráme=dala dve drobné mince, všetko, čo mala;Pilát=nechal odsúdiť nevinného;Nikodém=prišiel za Ježišom v noci
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Maximilián Kolbe=smrťou namiesto spoluväzňa;Edita Steinová=filozofiou a smrťou v Osvienčime;Oskar Romero=obranou chudobných v Salvádore;Dietrich Bonhoeffer=odporom proti nacizmu;Anton Srholec=pomocou bezdomovcom na Slovensku;Titus Zeman=prevádzaním saleziánov cez hranice;Anna Kolesárová=mučeníctvom vo Vysokej nad Uhom;Sára Salkaházi=ukrývaním Židov;Pavol Peter Gojdič=mučeníctvom gréckokatolíckeho biskupa;Vasiľ Hopko=väznením pre vieru;Ján Vojtaššák=väznením spišského biskupa;Matka Tereza=Nobelovou cenou za mier
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+zločin proti ľudskosti:holokaust;gulagy;genocída v Rwande;otroctvo;etnické čistky
+skutok ľudskosti:záchrana topiaceho;ukrytie prenasledovaného;darovanie obličky;prijatie siroty;ošetrenie nepriateľa
+predsudok:všetci bezdomovci sú leniví;cudzinci kradnú;ženy nevedia šoférovať;mladí sú nezodpovední
+prejav tolerancie:pozdravím suseda inej viery;vypočujem iný názor;zastanem sa vysmievaného;spoznávam zvyky iných národov
+# Práca a sociálna náuka
+@s | Čo sa týka prikázania: {}? | Ktorého prikázania sa týka: {}? | Čo sa NETÝKA prikázania: {}?
+Nezabiješ:ochrana nenarodených;odmietnutie eutanázie;ublíženie na zdraví;opitý vodič ohrozuje iných
+Nepokradneš:daňový podvod;nevyplatená mzda;krádež v obchode;poškodzovanie verejného majetku
+Nebudeš krivo svedčiť:falošná správa;ohováranie;krivá výpoveď;porušenie tajomstva
+Cti otca svojho i matku svoju:starostlivosť o chorých rodičov;poslušnosť detí;úcta k starým rodičom;vďačnosť rodine
+@t pápežský dokument alebo koncil a téma | O čom je alebo čím je známy {}? | Čo sa týka tejto témy: {}?
+Rerum novarum=práva robotníkov, rok 1891;Laudato si=ochrana spoločného domova, Zeme;Evangelium vitae=hodnota ľudského života;Fratelli tutti=bratstvo a sociálne priateľstvo;Druhý vatikánsky koncil=obnova Cirkvi v rokoch 1962 až 1965;Tridentský koncil=odpoveď Cirkvi na reformáciu;Nicejský koncil=vyznanie viery v roku 325;Humanae vitae=odovzdávanie ľudského života
+# Muž a žena, kultúra
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+kultúra života:starostlivosť o tehotnú v núdzi;hospic;transplantácia orgánov;ochrana prírody;mier medzi národmi
+kultúra smrti:terorizmus;obchod s drogami;vojna;týranie detí;obchodovanie s ľuďmi
+kresťanské umenie:gotická katedrála;ikona;gregoriánsky chorál;socha Pieta;oltár Majstra Pavla;Sixtínska kaplnka
+kresťanský vklad do vzdelania:kláštorné školy;prvé univerzity;prepisovanie kníh;slovanské písmo
+@s | Čo je typické pre {}? | Pre aký vzťah je typické: {}? | -
+zrelú lásku:vernosť;obetavosť;trpezlivosť;rešpekt;odpustenie;zodpovednosť za druhého
+sebecký vzťah:žiarlivé kontrolovanie;využívanie;vydieranie citmi;ponižovanie;podvádzanie;nezáujem o potreby druhého
+# Sviatosť chorých a nádej
+@q
+Kto môže prijať pomazanie chorých?|vážne chorý alebo oslabený starobou|len umierajúci|len kňaz|každý, kto má nádchu
+Kto vysluhuje pomazanie chorých?|kňaz|lekár|diakon|rehoľná sestra
+Čím sa pri pomazaní chorých maže?|posväteným olejom|vodou|vínom|medom
+Kedy je Svetový deň chorých?|11. februára|1. mája|1. novembra|24. decembra
+Ktoré časti tela kňaz pomaže?|čelo a ruky|oči a uši|kolená|chrbát
+Koľko sviatostí má Katolícka cirkev?|7|3|10|12
+Ktorá sviatosť sa prijíma len raz za život?|birmovanie|Eucharistia|zmierenie|pomazanie chorých
+@s | Čo patrí k sviatosti: {}? | Ku ktorej sviatosti patrí {}? | Čo NEPATRÍ k sviatosti: {}?
+pomazanie chorých:olej chorých na čele a rukách;posila v ťažkej chorobe;modlitba za uzdravenie
+Eucharistia:chlieb a víno;sväté prijímanie;obeta omše
+manželstvo:svedkovia sľubu;obrúčky;vernosť až do smrti
+posvätný stav:vkladanie rúk biskupa;kňazské rúcho;služba oltáru
+zmierenie:vyznanie hriechov;rozhrešenie;uložené pokánie

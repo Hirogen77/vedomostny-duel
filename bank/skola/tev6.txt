@@ -1,0 +1,42 @@
+# Pohybové schopnosti a testy
+@s | Ktorý test meria {}? | Čo meria test: {}? | Ktorý test NEMERIA {}?
+výbušnú silu nôh:skok do diaľky z miesta;výskok na mieste s dosahom
+statickú silu rúk:výdrž v zhybe;stisk dynamometra
+bežeckú rýchlosť a obratnosť:člnkový beh 10 x 5 m;slalom medzi kužeľmi na čas
+vytrvalosť:vytrvalostný člnkový beh;Cooperov test 12 minút
+silu brušných svalov:ľah-sed za 30 sekúnd;výdrž v predklone na chrbte so zdvihnutými nohami
+ohybnosť:predklon s dosahovaním v sede;dotyk rúk za chrbtom
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+kondičné schopnosti=sila, rýchlosť, vytrvalosť;koordinačné schopnosti=rovnováha, rytmus, orientácia, reakcia;hybridné schopnosti=výbušná sila a rýchlosť kombinované s koordináciou;kruhový tréning=stanovištia cvičené za sebou;intervalový tréning=striedanie záťaže a oddychu;séria=skupina opakovaní cviku;opakovanie=jedno vykonanie cviku;intenzita=miera námahy;objem=celkové množstvo tréningu;diagnostika=zisťovanie úrovne zdatnosti;norma=hodnota na porovnanie výkonu;plyometria=cvičenia s rýchlym odrazom;kompenzačné cvičenie=vyrovnáva svalovú nerovnováhu;svalová horúčka=bolesť svalov po nezvyčajnej námahe;tonizácia=posilnenie ochabnutého svalu
+@s | Ktorý cvik {}? | Čo robí so svalmi cvik: {}? | -
+posilňuje:kliky;drepy s výskokom;plank;zhyby;brušáky
+uvoľňuje alebo naťahuje:vytriasanie nôh;predklon s výdržou;krúženie ramenami voľne;mačací chrbát pomaly
+# Športové hry a funkcie
+@s | Ktorý hráčsky post patrí k hre: {}? | Ku ktorej hre patrí post: {}? | Ktorý post NEPATRÍ k hre: {}?
+futbal:stopér;krajný obranca;defenzívny záložník;hrotový útočník
+volejbal:libero;nahrávač;blokár;smečiar
+basketbal:rozohrávač;pivot;krídlo pod košom
+hádzaná:spojka;krídelník;pivotman na čiare bránkoviska
+ľadový hokej:center;brankár s lapačkou;ľavý obranca na modrej čiare
+bejzbal:nadhadzovač;pálkar;chytač s maskou
+@s | Ktorá činnosť patrí k hernej činnosti: {}? | K akej hernej činnosti patrí: {}? | -
+útočná činnosť jednotlivca:streľba;vedenie lopty;uvoľňovanie bez lopty;prihrávanie
+obranná činnosť jednotlivca:obsadzovanie hráča s loptou;blokovanie;odoberanie lopty;získanie odrazenej lopty
+herná kombinácia:prihraj a bež;clona;nabehnutie za chrbát obrancu
+herný systém:zónová obrana;osobná obrana na celom ihrisku;rýchly protiútok;rozostavenie 4-4-2
+# Olympizmus
+@y | V ktorom roku {}? | -
+sa konali prvé novoveké olympijské hry v Aténach=1896;sa konali prvé zimné olympijské hry v Chamonix=1924;získal Ondrej Nepela zlato v Sappore=1972;získala Věra Čáslavská štyri zlaté v Mexiku=1968;vyhrali slovenskí hokejisti majstrovstvá sveta v Göteborgu=2002;získal Michal Martikán prvé zlato pre samostatné Slovensko=1996;vyhral Peter Sagan prvý titul majstra sveta=2015;získala Petra Vlhová olympijské zlato v slalome=2022;získali slovenskí hokejisti bronz v Pekingu=2022;vyhrali československí futbalisti majstrovstvá Európy=1976;sa hrali prvé majstrovstvá sveta vo futbale=1930;získala Anastasia Kuzminová zlato vo Vancouveri=2010;získal Matej Tóth zlato v chôdzi v Riu=2016;sa konali olympijské hry v Londýne tretí raz=2012;sa konali olympijské hry v Paríži tretí raz=2024
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+kalokagatia=súlad krásy tela a dobra ducha;olympizmus=myšlienky mieru a zmierenia cez šport;fair play=čestné konanie v športe;MOV=Medzinárodný olympijský výbor;Pierre de Coubertin=obnoviteľ olympijských hier;Citius, altius, fortius=rýchlejšie, vyššie, silnejšie;olympijský mier=zákaz bojov počas antických hier;olympijský sľub=sľub športovcov dodržiavať pravidlá;pochodeň=prenáša olympijský oheň;Spyridon Louis=víťaz prvého novovekého maratónu
+# Úpoly a sebaobrana
+@s | Čo patrí k bojovému športu {}? | Ku ktorému bojovému športu patrí {}? | Čo NEPATRÍ k športu {}?
+džudo:kimono;ippon;tatami;hody cez bok;Kanó Džigoró
+box:rukavice;ring;knockout;gong medzi kolami
+šerm:fleuret;kord;šabľa;planžeta;maska z drôtenej sieťky
+zápasenie:žinenka s kruhom;grécko-rímsky štýl;víťazstvo položením na lopatky
+@q
+Čo je v sebaobrane najdôležitejšie?|vyhnúť sa konfliktu a ujsť|zaútočiť prvý|vysmiať sa útočníkovi|vytiahnuť nôž
+Čo zakričíme, keď nás niekto napadne?|výrazné volanie o pomoc|nič|pieseň|vtip
+Z ktorého štátu pochádza džudo?|z Japonska|z Kórey|z Číny|z Brazílie
+Z ktorého štátu pochádza taekwondo?|z Kórey|z Japonska|z Thajska|z USA

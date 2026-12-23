@@ -1,0 +1,35 @@
+# Zobrazovanie a dokumentácia
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+nárys=pohľad spredu;pôdorys=pohľad zhora;bokorys=pohľad zboku;pravouhlé premietanie=zobrazenie kolmo na priemetne;technologický postup=poradie pracovných operácií;kusovník=zoznam súčiastok výrobku;popisové pole=tabuľka s údajmi v rohu výkresu;axonometria=názorné zobrazenie telesa v priestore;tolerancia=dovolená odchýlka rozmeru;rez=zobrazenie vnútra rozrezaného telesa;CAD=kreslenie výkresov v počítači;súčiastka=jednotlivý diel stroja;montážny výkres=ukazuje zloženie dielov;rozpočet výrobku=odhad nákladov
+@t teleso a jeho pôdorys | Aký pôdorys má stojaci/a {}? | -
+valec=kruh;kocka=štvorec;guľa=kruh s rovnakým polomerom ako guľa;ihlan so štvorcovou podstavou=štvorec s uhlopriečkami;kužeľ=kruh so stredovým bodom;trojboký hranol=trojuholník;kváder=obdĺžnik;rúrka=medzikružie
+# Materiály a spracovanie
+@s | Ktorý postup patrí medzi {}? | Kam medzi postupy patrí {}? | Ktorý postup NEPATRÍ medzi {}?
+delenie materiálu:pílenie;strihanie;sekanie;rezanie laserom
+spájanie materiálu:zváranie;nitovanie;lepenie;skrutkovanie;spájkovanie
+tvárnenie:kovanie;ohýbanie;lisovanie;valcovanie;ťahanie drôtu
+obrábanie povrchu:brúsenie;leštenie;pilovanie;hobľovanie
+ochrana povrchu:lakovanie;pozinkovanie;smaltovanie;olejovanie
+@t materiál a vlastnosť | Čo je typické pre materiál {}? | Pre ktorý materiál je typické: {}?
+guma=pružnosť a nepriepustnosť;sklolaminát=sklenené vlákna v živici;uhlíkový kompozit=veľmi pevný a ľahký, na bicykle a lietadlá;keramika=odolnosť voči teplu a krehkosť;bavlna=savosť a priedušnosť;vlna=hreje a plstnatie;polyester=málo sa krčí a rýchlo schne;hodváb=jemné vlákno z kukiel;korok=ľahký a pláva;betón=pevný v tlaku;železobetón=betón vystužený oceľou;polykarbonát=priehľadný plast odolný proti nárazu;teflón=nič sa naň nelepí;kevlar=vlákno do nepriestrelných viest;minerálna vata=tepelná a zvuková izolácia
+@t náradie a účel | Na čo slúži {}? | Ktoré náradie slúži na toto: {}?
+rašpľa=hrubé opracovanie dreva;dláto=vyhĺbenie otvoru v dreve;hoblík=vyhladenie dosky tenkými trieskami;čapovka=presné priečne rezy dreva;pílka na kov=rezanie rúrok a tyčí;spájkovačka=spájanie vodičov cínom;kombinované kliešte=držanie, ohýbanie a štikanie drôtu;jamkár=vyznačenie stredu otvoru úderom;zverák=upnutie obrobku;stolárska svorka=stlačenie lepených dielov;momentový kľúč=doťahovanie presnou silou;imbusový kľúč=skrutky so šesťhranným otvorom;teplovzdušná pištoľ=ohrev plastu na ohýbanie;závitník=rezanie vnútorného závitu;posuvné meradlo=meranie hrúbky na desatiny milimetra
+# Stroje v domácnosti
+@s | Ktorý spotrebič slúži na {}? | Na čo slúži {}? | Ktorý spotrebič NESLÚŽI na {}?
+prípravu jedla:mixér;rúra;varná doska;kuchynský robot
+upratovanie:vysávač;parný mop;robotický vysávač
+starostlivosť o bielizeň:práčka;sušička;žehlička;šijací stroj
+chladenie a klímu:chladnička;mraznička;ventilátor;klimatizácia
+prácu v záhrade:kosačka;krovinorez;plotostrih;kultivátor
+@s | Čo k strojom doma {}? | Aké je správanie k stroju: {}? | -
+patrí ako správna údržba:odvápniť kanvicu;vyčistiť filter vysávača;prečítať návod;odpojiť pred čistením;objednať servis
+nepatrí, lebo je nebezpečné:strčiť ruku do bežiaceho mixéra;kosiť naboso;zakryť zapnutý ohrievač;odstrániť ochranný kryt píly
+# Svet práce
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+trh práce=stretnutie ponuky a dopytu po práci;kvalifikácia=vzdelanie a zručnosti na povolanie;životopis=prehľad vzdelania a praxe;motivačný list=prečo chcem pracovať práve tu;pohovor=stretnutie so zamestnávateľom;úrad práce=eviduje nezamestnaných a pomáha hľadať miesto;študijný odbor=končí sa maturitou;učebný odbor=končí sa výučným listom;rovnosť príležitostí=zákaz diskriminácie pri prijímaní;pracovná zmluva=písomná dohoda o práci;BOZP=bezpečnosť a ochrana zdravia pri práci;profesijná orientácia=výber povolania;rekvalifikácia=získanie nového odboru;zamestnávateľ=platí mzdu;zamestnanec=vykonáva prácu za mzdu;nezamestnanosť=stav bez práce, hoci ju človek hľadá
+@s | Ktoré povolanie vyžaduje najmä {}? | Čo vyžaduje najmä povolanie {}? | -
+technickú zručnosť:mechatronik;zvárač;elektrikár;CNC operátor
+prácu s ľuďmi:zdravotná sestra;sociálny pracovník;recepčný;učiteľka v škôlke
+umelecké nadanie:grafický dizajnér;reštaurátor;scénograf;zlatník
+prácu s prírodou:lesník;agronóm;včelár;záhradný architekt
+presnosť s číslami:účtovník;štatistik;bankový analytik;daňový poradca

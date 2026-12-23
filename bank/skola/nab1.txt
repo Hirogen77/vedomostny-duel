@@ -1,0 +1,73 @@
+# Boh Stvoriteľ
+@s | Čo stvoril {}? | Kto stvoril alebo vyrobil: {}? | Čo NEVZNIKLO tak, že to stvoril alebo vyrobil {}?
+Boh:slnko;hviezdy;more;ryby;kvety;ľudí;vtáky;mesiac
+stolár:stôl;stoličku;posteľ;skriňu;drevenú poličku
+krajčír:nohavice;sukňu;košeľu;kabát;šaty
+pekár:rožok;chlieb;vianočku;koláč;žemľu
+@q
+Kto je podľa viery Stvoriteľ sveta?|Boh|človek|anjel|kráľ
+Ako voláme Boha v modlitbe Otče náš?|Otec|strýko|kráľ Dávid|učiteľ
+Čo robíme, keď sa modlíme?|rozprávame sa s Bohom|spíme|čítame noviny|súťažíme
+Ktorým znakom začíname modlitbu?|znakom kríža|znakom ryby|mávaním|tlieskaním
+Ako sa volá Ježišova mama?|Mária|Marta|Alžbeta|Eva
+Ako sa volal Ježišov pestún?|Jozef|Peter|Dávid|Ján
+Aké slovo hovoríme na konci modlitby?|Amen|Ahoj|Prosím|Koniec
+Na koho sa podobá človek podľa Biblie?|na Boha|na anjela|na leva|na nikoho
+# Kostol a modlitba
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+veci v kostole:oltár;lavica;kríž;svätenička;zvon;krstiteľnica;spovednica;organ
+veci v škole:tabuľa;krieda;peračník;žiacka knižka;lavica pre žiakov;učebnica
+veci v kuchyni:hrniec;chladnička;varecha;panvica;sporák;hrnček
+veci na ihrisku:hojdačka;šmýkačka;pieskovisko;futbalová bránka;kolotoč
+@t vec alebo osoba v kostole a jej úloha | Na čo slúži alebo čo robí {}? | Čo alebo kto má v kostole túto úlohu: {}?
+oltár=stôl, pri ktorom sa slávi svätá omša;zvon=zvoláva ľudí do kostola;svätenička=nádobka so svätenou vodou pri dverách;krstiteľnica=miesto, kde sa krstí;organ=veľký nástroj, ktorý sprevádza spev;kňaz=slúži svätú omšu;miništrant=pomáha kňazovi pri oltári;kostolník=stará sa o kostol;organista=hrá na organe;svätostánok=ukrýva Eucharistiu;večné svetlo=pripomína, že je tu Ježiš;kazateľnica=miesto na kázanie;kríž=pripomína Ježišovu smrť;betlehem=pripomína narodenie Ježiša
+@t začiatok a pokračovanie modlitby | Ako pokračuje modlitba: {} …? | -
+Otče náš, ktorý si na nebesiach=posväť sa meno tvoje;Zdravas Mária, milosti plná=Pán s tebou;Sláva Otcu i Synu=i Duchu Svätému;V mene Otca i Syna=i Ducha Svätého. Amen;Anjeličku, môj strážničku=opatruj mi moju dušičku;Chlieb náš každodenný=daj nám dnes;Príď kráľovstvo tvoje=buď vôľa tvoja
+# Rodina a dobré skutky
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+dobrý skutok:pomôžem mame;potešíme chorú babku;podelím sa o koláč;pomodlím sa za kamaráta;odpustím bratovi;poďakujem za obed;utriem slzy sestričke
+zlý skutok:udriem kamaráta;klamem;vezmem cudziu hračku;kopnem do psa;závidím a robím napriek;posmievam sa chorému
+modlitba:poďakujem Bohu za deň;poprosím Boha o pomoc;poviem Otče náš;prežehnám sa;chválim Boha spevom
+bežná hra:staviam vežu z kociek;hrám sa na schovávačku;kopem do lopty;skladám puzzle;skáčem cez gumu
+# Vianoce a svätý Mikuláš
+@s | Čo patrí k sviatku {}? | Ku ktorému sviatku patrí {}? | Čo NEPATRÍ k sviatku {}?
+Vianoce:jasličky;betlehemská hviezda;pastieri;štedrá večera;koledy;vianočný stromček;Traja králi
+Veľká noc:zmŕtvychvstanie Ježiša;baránok;maľované vajíčka;prázdny hrob;paškál;Kvetná nedeľa
+Turíce:zoslanie Ducha Svätého;ohnivé jazyky;holubica;apoštoli vo večeradle
+sviatok svätého Mikuláša:biskupská čiapka;darčeky v čižmičkách;6. december;dobrý biskup z Myry
+@q
+Kde sa narodil Ježiš?|v Betleheme|v Jeruzaleme|v Ríme|v Nazarete
+Kto oznámil Márii, že bude Ježišovou matkou?|anjel Gabriel|pastier|kráľ Herodes|svätý Mikuláš
+Koho navštívila Mária po zvestovaní?|Alžbetu|Martu|Evu|Annu
+Kde ležal malý Ježiš po narodení?|v jasliach|v zlatej postieľke|na lodi|v kráľovskom paláci
+Čo viedlo mudrcov k Ježišovi?|hviezda|mapa|duha|holub
+Aké dary priniesli mudrci?|zlato, kadidlo a myrhu|chlieb, víno a soľ|ovcu, vola a osla|perly, hodváb a med
+Kto prišiel k jasličkám prvý?|pastieri|vojaci|rybári|mudrci
+Čím bol svätý Mikuláš?|biskupom|kráľom|rybárom|vojakom
+Komu pomáhal svätý Mikuláš?|chudobným|len bohatým|nikomu|vojakom vo vojne
+# Veľká noc a Cirkev
+@q
+Koho dcéru vzkriesil Ježiš?|Jairovu|Herodesovu|Pilátovu|Petrovu
+Kedy slávime Ježišovo zmŕtvychvstanie?|na Veľkú noc|na Vianoce|na Mikuláša|na Silvestra
+Ktorý deň v týždni je dňom Pána?|nedeľa|pondelok|streda|piatok
+Na čom zomrel Ježiš?|na kríži|na lodi|na koni|v posteli
+Čo našli ženy v nedeľu ráno?|prázdny hrob|poklad|zamknutú bránu|spiacich apoštolov pri stole
+Koho poslal Ježiš apoštolom na Turíce?|Ducha Svätého|vojakov|troch kráľov|Mojžiša
+S kým bojoval podľa legendy svätý Juraj?|s drakom|s vlkom|s levom|s obrom
+Ako voláme veľkú Božiu rodinu?|Cirkev|trieda|mesto|kráľovstvo
+Čo máme robiť v nedeľu?|ísť na svätú omšu a oddychovať|len pracovať|spať celý deň|nakupovať
+@t osoba zo Svätého písma a kto to bol | Kto bol alebo bola {}? | Kto to je: {}?
+Mária=mama Ježiša;Jozef=tesár, ktorý sa staral o Ježiša;Gabriel=anjel, ktorý priniesol zvesť;Alžbeta=mama Jána Krstiteľa;Herodes=zlý kráľ, ktorý chcel zabiť Ježiša;Peter=rybár a prvý z apoštolov;Adam=prvý muž;Eva=prvá žena;Jairus=otec dievčatka, ktoré Ježiš vzkriesil;Ján Krstiteľ=pokrstil Ježiša v Jordáne;Noe=postavil archu;Gašpar=jeden z Troch kráľov;svätý Martin=rozdelil svoj plášť so žobrákom;svätý Juraj=premohol draka
+@s | Čo máme robiť {}? | Kedy máme robiť toto: {}? | -
+v kostole:pokľaknúť pred svätostánkom;ticho sa modliť;spievať nábožné piesne;prežehnať sa svätenou vodou;počúvať kňaza
+pred jedlom:umyť si ruky;pomodliť sa za chlieb;zaželať dobrú chuť
+pred spaním:poďakovať Bohu za celý deň;obliecť si pyžamo;poprosiť o pokojnú noc;umyť si zuby
+@q
+Čo si pripomíname 6. januára?|Zjavenie Pána, Troch kráľov|narodenie Márie|Mikuláša|Nový rok
+Aký deň je 24. december?|Štedrý deň|Veľký piatok|Popolcová streda|Zelený štvrtok
+Kto je anjel strážca?|anjel, ktorý nás ochraňuje|kňaz v kostole|kráľ|vojak na veži
+Ako sa volá mesto, kde Ježiš vyrastal?|Nazaret|Rím|Betlehem|Bratislava
+Čo je Biblia?|kniha o Bohu a ľuďoch|kniha receptov|slovník|atlas
+Čo robíme, keď vojdeme do kostola?|prežehnáme sa svätenou vodou|zakričíme|zapneme rádio|behá sa medzi lavicami
+@t sviatok a dátum alebo čas | Kedy slávime {}? | Čo slávime, keď je {}?
+narodenie Ježiša=25. december;svätého Mikuláša=6. december;Troch kráľov=6. január;Všetkých svätých=1. november;svätých Cyrila a Metoda=5. júl;Sedembolestnú Pannu Máriu=15. september;svätého Štefana=26. december

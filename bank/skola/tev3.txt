@@ -1,0 +1,52 @@
+# Zdravý životný štýl
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+aktívny odpočinok:prechádzka;bicyklovanie s rodinou;plávanie;hry na ihrisku;turistika
+pasívny odpočinok:spánok;ležanie s knihou;počúvanie hudby;pozeranie filmu
+návyková látka:cigareta;alkohol;pervitín;marihuana
+potravina s dostatkom vitamínov:paprika;jablko;brokolica;pomaranč;kapusta
+potravina s veľa cukrom:lízanka;sladený nápoj;torta;čokoládová tyčinka
+@s | Čo sa v tele deje {}? | Kedy sa v tele deje toto: {}? | -
+pri behu:srdce bije rýchlejšie;dýchame častejšie;potíme sa;tvár sčervenie;svaly sa zahrejú
+v spánku:srdce bije pomalšie;svaly sa uvoľnia;telo naberá sily;dýchame pokojne
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+srdcová frekvencia=počet úderov srdca za minútu;zahriatie=príprava svalov na výkon;držanie tela=poloha chrbtice a hlavy;zdatnosť=schopnosť zvládnuť námahu bez veľkej únavy;tréning=pravidelné cvičenie;test=meranie výkonu;osobný rekord=môj najlepší výsledok;člnkový beh=beh tam a späť medzi métami;výdrž v zhybe=držanie brady nad hrazdou;skok z miesta=skok bez rozbehu;ľah-sed=test sily brucha za 30 sekúnd;bežecká abeceda=cvičenia na správnu techniku behu;akrobacia=kotúle, stojky a premety;úpoly=preťahovanie, pretláčanie a odpory;manipulácia s loptou=hádzanie, chytanie a driblovanie;obranca=bráni súperovi dať gól;útočník=snaží sa streliť gól;dribling=vedenie lopty odrážaním od zeme;prihrávka=poslanie lopty spoluhráčovi
+# Atletika
+@s | Ktorá disciplína patrí medzi {}? | Medzi čo v atletike patrí {}? | Ktorá disciplína NEPATRÍ medzi {}?
+behy:šprint na 60 metrov;maratón;štafeta 4 x 100 m;beh cez prekážky
+skoky:skok do diaľky;skok do výšky;trojskok;skok o žrdi
+hody a vrhy:hod oštepom;vrh guľou;hod diskom;hod kladivom
+@q
+Koľko metrov má jeden okruh atletickej dráhy?|400|100|1000|250
+Z ktorej polohy štartujú šprintéri?|z nízkeho štartu|z ľahu|zo sedu|z drepu na rukách
+Čo si odovzdávajú štafetoví bežci?|kolík|loptu|stuhu|medailu
+Koľko kilometrov má maratón približne?|42|10|21|100
+Čo znamená prešľap pri skoku do diaľky?|odraz za čiarou, skok neplatí|skok do výšky|najlepší skok|pád do piesku
+Koľko pokusov majú obyčajne deti pri hode loptičkou?|tri|pätnásť|žiadny|dvadsať
+# Športové hry
+@s | Čo je typické pre hru: {}? | Pre ktorú hru je typické: {}? | Čo NIE JE typické pre hru: {}?
+basketbal:streľba na kôš;driblovanie loptou;päť hráčov v poli;trojkový oblúk
+volejbal:vysoká sieť uprostred;odbíjanie prstami a bagrom;šesť hráčov na ihrisku;smeč
+futbal:jedenásť hráčov v mužstve;hra nohou;vhadzovanie z autu;penalta z 11 metrov
+hádzaná:hod rukou na bránku;bránkovisko do 6 metrov;sedem hráčov;trojkrokové pravidlo
+florbal:plastová dierovaná loptička;ľahké hokejky;mantinely v telocvični
+bedminton:košík s perím;ľahká raketa;hra cez vyššiu sieť bez odrazu od zeme
+# Tanec a gymnastika
+@s | Čo patrí k tancu alebo cvičeniu: {}? | K čomu patrí {}? | -
+polka:dvojdobý takt;poskočný krok vo dvojici
+valčík:trojdobý takt;plynulé krúženie vo dvojici
+aerobik:rýchla hudba a kroky step touch;cvičenie na kondíciu
+moderná gymnastika:stuha a kužele;cvičenie dievčat s hudbou
+ľudový tanec:kroj;karička;odzemok
+@s | Pred čím chráni {}? | Čo chráni pred týmto: {}? | -
+cyklistická prilba:úraz hlavy pri páde z bicykla
+chránič zubov:vyrazenie zubov pri boxe
+chrániče kolien:odreté kolená na korčuliach
+plavecké okuliare:štípanie očí v bazéne
+žinenka:tvrdý dopad pri kotúli
+záchranná vesta:utopenie na člne
+# Sezónne činnosti
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+zimná aktivita:bežkovanie;korčuľovanie;sánkovanie;snoubording;hokej
+vodná aktivita:kraul;potápanie;vodné pólo;splav na kanoe;prsia
+turistická výbava:ruksak;mapa;pevná obuv;pršiplášť;fľaša s vodou;píšťalka
+kolieskové športy:skejtbord;kolobežka;kolieskové korčule;bicykel

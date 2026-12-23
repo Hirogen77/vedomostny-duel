@@ -1,0 +1,26 @@
+# Orchester a zoskupenia
+@s | Ktorý nástroj patrí v orchestri medzi {}? | Medzi aké nástroje patrí {}? | Ktorý nástroj NEPATRÍ medzi {}?
+sláčikové:husle;viola;violončelo;kontrabas
+drevené dychové:priečna flauta;hoboj;klarinet;fagot;pikola
+plechové dychové:trúbka;trombón;lesný roh;tuba
+bicie:tympany;triangel;činely;gong;vibrafón
+@t zoskupenie a jeho zloženie | Čo tvorí {}? | Ako sa volá zoskupenie: {}?
+sláčikové kvarteto=dvoje huslí, viola, violončelo;klavírne trio=klavír, husle, violončelo;dychové kvinteto=flauta, hoboj, klarinet, fagot, lesný roh;symfonický orchester=všetky nástrojové skupiny s dirigentom;komorný orchester=asi 15 až 40 hráčov, prevažne sláčiky;cimbalovka=primáš, kontráš, cimbal, basa;big band=trúbky, trombóny, saxofóny a rytmika;miešaný zbor=soprán, alt, tenor, bas;dychovka=plechové, drevené nástroje a bubny
+@t skupina nástrojov a vznik zvuku | Čím vzniká zvuk nástroja typu {}? | Ktorý typ nástroja vydáva zvuk takto: {}?
+idiofón=chvením samotného telesa nástroja;membranofón=chvením napnutej blany;chordofón=chvením struny;aerofón=chvením vzduchového stĺpca;elektrofón=elektrickým signálom
+# Obdobia dejín hudby
+@s | Čo patrí do obdobia: {}? | Do ktorého obdobia hudby patrí {}? | Čo NEPATRÍ do obdobia: {}?
+barok:Johann Sebastian Bach;Antonio Vivaldi;Georg Friedrich Händel;fúga;čembalo;oratórium Mesiáš
+klasicizmus:Wolfgang Amadeus Mozart;Joseph Haydn;sonátová forma;Čarovná flauta;Viedeň ako centrum hudby
+romantizmus:Fryderyk Chopin;Franz Liszt;Robert Schumann;nokturno;Bedřich Smetana;národné školy
+20. storočie:Igor Stravinskij;Béla Bartók;Arnold Schönberg;dvanásťtónová hudba;Sergej Prokofiev
+@t dielo a skladateľ | Kto je autorom diela {}? | Ktoré dielo napísal {}?
+Mesiáš=Georg Friedrich Händel;Brandenburské koncerty=Johann Sebastian Bach;Figarova svadba=Wolfgang Amadeus Mozart;Stvorenie=Joseph Haydn;Mesačná sonáta=Ludwig van Beethoven;Nedokončená symfónia=Franz Schubert;Uhorské rapsódie=Franz Liszt;Carmen=Georges Bizet;Aida=Giuseppe Verdi;Predaná nevesta=Bedřich Smetana;Rusalka=Antonín Dvořák;Krútňava=Eugen Suchoň;Barbier zo Sevilly=Gioacchino Rossini;Valkýra=Richard Wagner
+# Hudobné formy a výraz
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+symfónia=veľká skladba pre orchester, zvyčajne štyri časti;sonáta=viacvetá skladba pre jeden alebo dva nástroje;koncert=skladba pre sólistu a orchester;suita=rad tancov alebo obrazov;fúga=viachlasná skladba, kde hlasy nastupujú s témou;kánon=prísne napodobňovanie hlasov;opera=hudobná dráma;oratórium=veľké dielo s duchovným námetom bez hrania;kantáta=skladba pre spev a orchester;ária=sólový spev v opere;recitatív=spev podobný reči;predohra=orchestrálny úvod opery;etuda=skladba na precvičenie techniky;pochod=skladba v párnom takte na kráčanie;symfonická báseň=orchestrálna skladba s dejom;polyfónia=viac samostatných hlasov súčasne;homofónia=jedna melódia so sprievodom
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+komponista:píše noty;vymýšľa melódiu;upravuje skladbu pre orchester;autor hudby
+interpret:hrá skladbu na pódiu;spieva áriu;dáva piesni vlastný výraz;nacvičuje part
+poslucháč:sedí v hľadisku;kupuje si lístok;tlieska po skončení;hodnotí zážitok
+choreograf:vymýšľa tanečné kroky;učí tanečníkov zostavu;tvorí balet

@@ -1,0 +1,59 @@
+# Stvorenie a raj
+@t deň stvorenia a čo Boh stvoril | Čo podľa Biblie stvoril Boh v {}? | -
+prvý deň=svetlo;druhý deň=oblohu;tretí deň=súš a rastliny;štvrtý deň=slnko, mesiac a hviezdy;piaty deň=ryby a vtáky;šiesty deň=zvieratá a človeka
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+živé tvory:pes;ryba;motýľ;orol;včela;kôň;slon
+rastliny:dub;ruža;tráva;pšenica;jabloň;púpava
+nebeské telesá:slnko;mesiac;hviezda;Zem;kométa
+veci vyrobené človekom:auto;dom;kniha;lampa;hodiny;most
+@q
+Kto boli prví ľudia podľa Biblie?|Adam a Eva|Abrahám a Sára|Mária a Jozef|Kain a Ábel
+Ako sa volala záhrada, kde žili prví ľudia?|raj|Betlehem|púšť|Olivová hora
+Kto zviedol Evu?|had|lev|vták|osol
+Čo znamená stvoriť?|urobiť niečo z ničoho|zlepiť dve veci|kúpiť v obchode|opraviť
+Čo znamená vytvoriť?|urobiť niečo z toho, čo už je|urobiť z ničoho|zničiť|nájsť
+Čo robil Boh siedmy deň?|odpočíval|stvoril more|stvoril človeka|stvoril hviezdy
+@s | Čo je {}? | Ako hodnotíme správanie k prírode: {}? | -
+ochrana Božieho stvorenia:zasadím strom;polejem kvety;nakŕmim vtáčiky;triedim odpad;šetrím vodou;zdvihnem odpadok
+ničenie Božieho stvorenia:lámem konáre;trápim zviera;hádžem plast do potoka;plytvám jedlom;ničím hniezdo;zapaľujem trávu
+# Abrahám a Jakub
+@t biblická postava a čo urobila | Čo vieme o osobe {}? | O kom z Biblie platí: {}?
+Abrahám=uveril Bohu a odišiel do novej krajiny;Sára=porodila syna vo vysokom veku;Izák=bol vytúžený syn Abraháma;Jakub=dostal otcovo požehnanie ľsťou;Ezau=predal prvorodenstvo za misu šošovice;Rebeka=pomohla Jakubovi oklamať otca;Mojžiš=vyviedol Izraelitov z Egypta;Áron=bol brat Mojžiša;faraón=nechcel prepustiť Izraelitov;Noe=zachránil zvieratá v arche;Lazár=žobrák, ktorý ležal pred bránou boháča;márnotratný syn=premárnil majetok a vrátil sa k otcovi;Mária=povedala Bohu áno;Ján Krstiteľ=pripravoval ľudí na príchod Ježiša;Kain=zabil svojho brata
+# Dôvera a rodina
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+dôvera:poviem mame tajomstvo;zverím kamarátovi kľúč;verím, že otec príde po mňa;modlím sa k Bohu;dám sa viesť za ruku;uverím sľubu priateľa
+nedôvera:kontrolujem každé kamarátovo slovo;schovávam hračky pred bratom;neverím, že mi vrátia knihu;bojím sa povedať pravdu;tajne počúvam za dverami
+pomoc núdznym:darujem oblečenie chudobným;nesiem polievku chorému;prispejem na Dobrú novinu;pozvem osamelého na obed;dám desiatu hladnému
+slušné slová:prosím;ďakujem;prepáč;dobrý deň;nech sa páči
+# Advent a krst
+@s | Čo patrí k {}? | K čomu patrí {}? | Čo NEPATRÍ k {}?
+adventu:adventný veniec;štyri sviece;roráty;fialová farba;očakávanie Vianoc
+krstu:voda;biele rúcho;krstná svieca;krížmo;krstní rodičia;meno dieťaťa
+nedeli:svätá omša;odpočinok;spoločný obed;sviatočné šaty
+pôstu:popolec;krížová cesta;odriekanie;40 dní prípravy
+@q
+Koľko sviec má adventný veniec?|4|3|7|12
+Na čo sa pripravujeme v advente?|na Vianoce|na Veľkú noc|na prázdniny|na Turíce
+Čím sa stávame pri krste?|členmi Cirkvi|kňazmi|anjelmi|kráľmi
+Čím sa krstí?|vodou|vínom|pieskom|medom
+Čo znamená biele rúcho pri krste?|čisté srdce|zimu|bohatstvo|smútok
+Kto najčastejšie krstí?|kňaz|lekár|učiteľ|organista
+# Desatoro
+@q
+Kde dostal Mojžiš Desatoro?|na hore Sinaj|v Betleheme|v Ríme|na Olivovej hore
+Na čom bolo napísané Desatoro?|na kamenných tabuliach|na papieri|na stene chrámu|na koži leva
+Kde boli Izraeliti otrokmi?|v Egypte|v Ríme|v Grécku|v Babylone
+Cez ktoré more prešli Izraeliti?|cez Červené|cez Čierne|cez Baltské|cez Severné
+Koľko prikázaní má Desatoro?|10|7|12|5
+Prečo nám dal Boh prikázania?|aby sme žili dobre a slobodne|aby sme sa báli|aby sme sa nudili|aby nás potrestal
+@s | Čo je {} prikázania Nepokradneš? | Vzťah správania k prikázaniu Nepokradneš – čo je: {}? | -
+zachovanie:vrátim nájdenú peňaženku;zaplatím za rožok;požičanú knihu vrátim;opýtam sa, kým si niečo vezmem
+porušenie:vezmem cudzie pero;ujdem bez zaplatenia;nechám si požičanú hru;vyberiem peniaze z maminej kabelky
+# Odpustenie
+@t časť príbehu o márnotratnom synovi a čo sa stalo | Čo sa v príbehu o márnotratnom synovi stalo: {}? | -
+na začiatku=mladší syn si vypýtal svoj podiel;v cudzine=premárnil všetky peniaze;keď prišiel hlad=pásol svine;keď sa spamätal=rozhodol sa vrátiť domov;pri návrate=otec mu bežal oproti a objal ho;na konci=otec vystrojil hostinu
+@q
+Čo znamená ľútosť?|mrzí ma, čo som zle urobil|som rád, že sa nič nestalo|hnevám sa na iných|bojím sa trestu
+Ako sa volá sviatosť, v ktorej Boh odpúšťa hriechy?|sviatosť zmierenia|krst|birmovanie|manželstvo
+Komu hovoríme pri spovedi hriechy?|kňazovi|učiteľovi|kamarátovi|lekárovi
+Čo urobil otec, keď sa syn vrátil?|odpustil mu|vyhnal ho|nespoznal ho|dal ho do väzenia

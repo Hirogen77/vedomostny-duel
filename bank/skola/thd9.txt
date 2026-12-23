@@ -1,0 +1,48 @@
+# Bytové inštalácie
+@s | Čo patrí k {}? | Ku ktorému rozvodu patrí {}? | Čo NEPATRÍ k {}?
+elektroinštalácii:istič;zásuvka;elektromer;rozvodná skriňa;prúdový chránič;kábel v stene
+vodovodu:vodomer;batéria na umývadle;hlavný uzáver vody;stúpačka so studenou vodou
+kanalizácii:sifón;odpadová rúra;splachovač;žumpa;revízna šachta
+plynovodu:plynomer;sporák s horákmi;detektor metánu;zapaľovací horák kotla
+kúreniu:radiátor;expanzná nádoba;termostatická hlavica;obehové čerpadlo;podlahové hady
+slaboprúdu:domový zvonček;internetový kábel;anténa;alarm
+@t porucha a riešenie | Čo urobíme, keď nastane: {}? | Pri ktorej poruche urobíme toto: {}?
+kvapkajúci kohútik=vymeníme tesnenie;upchaté umývadlo=vyčistíme sifón;zápach plynu=zavrieme uzáver, vetráme a voláme 0850 111 727;vypadnutý istič=odpojíme chybný spotrebič a istič zapneme;studený vrch radiátora=odvzdušníme ho;prasknuté potrubie=zavrieme hlavný uzáver vody;pretekajúce WC=nastavíme alebo vymeníme plavákový ventil;iskriaca zásuvka=vypneme istič a zavoláme elektrikára;hrdzavá voda=necháme odtiecť a informujeme vodárne;zatekajúce okno=obnovíme tesnenie;únik oxidu uhoľnatého=vyvetráme, opustíme byt a voláme 112
+@q
+Aké číslo má tiesňová linka plynu na Slovensku?|0850 111 727|155|18 300|116 111
+Prečo sa do zemného plynu pridáva zápach?|aby sme zistili únik|aby lepšie horel|aby bol lacnejší|kvôli farbe plameňa
+Čo je sifón?|ohnutá rúrka s vodou, ktorá bráni zápachu|druh batérie|poistka|plynový ventil
+Čo robí termostatická hlavica?|reguluje teplotu radiátora|meria plyn|čistí vodu|vypína svetlo
+Ako často má byť kontrolovaný komín od plynového spotrebiča?|pravidelne podľa predpisu, najmenej raz za rok až dva|nikdy|raz za 20 rokov|iba po požiari
+Ktorá farba plynového plameňa znamená správne horenie?|modrá|žltá|červená|zelená
+# Energia v dome
+@s | Čo energiu v dome {}? | Čo robí s energiou v dome toto: {}? | -
+šetrí:zateplená fasáda;tesné okná;LED osvetlenie;krátke intenzívne vetranie;práčka naplnená na plno;pokrievka na hrnci
+plytvá:celý deň vyklopené okno pri kúrení;televízor stále v pohotovostnom režime;zakrytý radiátor;tečúca teplá voda pri umývaní zubov;otvorená chladnička
+@s | Čo využíva {}? | Akú energiu využíva {}? | Čo NEVYUŽÍVA {}?
+slnečnú energiu:fotovoltický panel;solárny kolektor na vodu;pasívny dom s oknami na juh
+geotermálnu energiu:termálne kúpalisko;vykurovanie zo zemného vrtu;gejzírová elektráreň na Islande
+fosílne palivo:plynový kotol;uhoľná pec;naftový agregát
+biomasu:kotol na pelety;krb na drevo;bioplynová stanica
+vodnú energiu:prietoková elektráreň na Váhu;mlynské koleso;prečerpávacia elektráreň Čierny Váh
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+tepelné čerpadlo=odoberá teplo okoliu a odovzdáva ho domu;rekuperácia=vetranie so spätným získaním tepla;fotovoltika=výroba elektriny zo slnka;solárny kolektor=ohrev vody slnkom;kogenerácia=súčasná výroba tepla a elektriny;pasívny dom=dom s minimálnou potrebou kúrenia;energetický certifikát=doklad o hospodárnosti budovy;revízia=odborná kontrola zariadenia;diaľkové kúrenie=teplo z teplárne pre viac domov;kondenzačný kotol=využíva aj teplo spalín;bojler=zásobník na ohrev vody;klimatizácia=úprava teploty a vlhkosti vzduchu;inteligentná domácnosť=diaľkovo ovládané zariadenia;detektor CO=zariadenie, ktoré upozorní na jedovatý plyn bez zápachu
+# Strojové obrábanie
+@t obrábací stroj alebo metóda a princíp | Čo je princípom metódy alebo stroja {}? | Ktorá metóda alebo stroj má tento princíp: {}?
+sústruh=otáča sa obrobok a nôž sa posúva;fréza=otáča sa nástroj s viacerými zubmi;vŕtačka=otáčajúci sa vrták robí otvor;brúska=otáčajúci sa kotúč so zrnami;hobľovačka=priamočiary pohyb odoberá triesku z roviny;laser=rezanie zväzkom svetla;vodný lúč=rezanie vodou pod vysokým tlakom s pieskom;elektroerozia=úber iskrami medzi elektródou a kovom;CNC=riadenie stroja číslicovým programom;3D tlač=pridávanie materiálu po vrstvách;plazmové rezanie=tavenie kovu ionizovaným plynom;vstrekovanie plastov=roztavený plast vtlačený do formy;odlievanie=vyplnenie formy taveninou;valcovanie=stláčanie medzi valcami;ultrazvukové zváranie=spájanie kmitmi vysokej frekvencie
+@s | Aký tvar alebo výrobok vznikne najmä {}? | Čím vznikne najmä {}? | -
+sústružením:hriadeľ;kužeľový čap;drevená misa;šachová figúrka
+frézovaním:rovná drážka;ozubené koleso;plochá súčiastka zložitého tvaru
+vŕtaním:kruhový otvor pre skrutku;diera na kolík
+valcovaním a lisovaním:plech;koľajnica;kapota auta
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+výhoda robotizácie:presnosť bez únavy;nepretržitá prevádzka;menej nebezpečnej práce pre ľudí;rovnaká kvalita každého kusa
+nevýhoda robotizácie:vysoká obstarávacia cena;zánik niektorých pracovných miest;závislosť od elektriny a programu
+bezpečnosť pri stroji:ochranné okuliare;zopnuté vlasy;núdzové tlačidlo STOP;priliehavý odev bez prsteňov
+porušenie bezpečnosti:rukavice pri sústruhu;odstránený kryt remeňa;meranie obrobku za chodu;telefonovanie pri píle
+# Svet práce a podnikanie
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+hrubá mzda=mzda pred odvodmi a daňou;čistá mzda=suma vyplatená zamestnancovi;živnosť=podnikanie na základe oprávnenia;spoločnosť s ručením obmedzeným=firma s ručením do výšky vkladu;podnikateľský zámer=plán podnikania;dopyt=záujem kupujúcich;prijímacie konanie=výber žiakov na strednú školu;talentová skúška=overenie nadania pri umeleckých školách;duálne vzdelávanie=výučba v škole a u zamestnávateľa;maturita=skúška, ktorá otvára cestu na vysokú školu;Europass=jednotný európsky formát životopisu;home office=práca z domu;skúšobná doba=overenie pracovného vzťahu;výpoveď=ukončenie pracovného pomeru jednou stranou;minimálna mzda=najnižšia mzda určená štátom;výučný list=doklad o vyučení
+@s | Čo je pri pracovnom pohovore {}? | Aké je pri pohovore správanie: {}? | -
+vhodné:prísť o päť minút skôr;pripraviť si otázky;čistý upravený odev;poďakovať za prijatie;poznať činnosť firmy
+nevhodné:pozerať do mobilu;ohovárať bývalého šéfa;prísť v plavkách;klamať o praxi;žuť žuvačku

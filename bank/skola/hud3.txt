@@ -1,0 +1,27 @@
+# Hudobný zápis
+@t tón a jeho miesto v notovej osnove | Kde v osnove s husľovým kľúčom leží tón {}? | Ktorý tón leží v osnove s husľovým kľúčom {}?
+c1=na prvej pomocnej čiare pod osnovou;d1=pod prvou čiarou;e1=na prvej čiare;f1=v prvej medzere;g1=na druhej čiare;a1=v druhej medzere;h1=na tretej čiare;c2=v tretej medzere;d2=na štvrtej čiare
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+synkopa=presunutie prízvuku na neprízvučnú dobu;stupnica=rad tónov usporiadaných podľa výšky;interval=vzdialenosť dvoch tónov;oktáva=vzdialenosť ôsmich tónov;takt=úsek medzi dvoma taktovými čiarami;legato=viazane;staccato=krátko a oddelene;fermata=koruna, ktorá predĺži tón;burdon=držaný sprievodný tón;ostináto=stále opakovaný motív;motív=najmenšia hudobná myšlienka;partitúra=zápis všetkých hlasov skladby;libreto=text opery;balet=príbeh vyjadrený tancom;opera=divadlo, v ktorom sa spieva;muzikál=divadlo so spevom, tancom a hovoreným slovom;artikulácia=zreteľná výslovnosť;deklamácia=výrazný prednes textu
+@s | Ktoré označenie patrí k {}? | K čomu patrí označenie {}? | Ktoré označenie NEPATRÍ k {}?
+tempu:adagio;allegro;andante;presto;largo
+dynamike:piano;forte;mezzoforte;fortissimo;crescendo
+prednesu:cantabile;dolce;maestoso;espressivo
+# Druhy a funkcie hudby
+@s | Kde alebo kedy znie {}? | Aká hudba znie v situácii: {}? | -
+slávnostná hudba:vyhlásenie olympijského víťaza;inaugurácia prezidenta;promócie
+zábavná hudba:diskotéka;rodinná oslava;kolotoče
+úžitková hudba:zvučka televíznych správ;reklama v rádiu;hudba v čakárni
+duchovná hudba:omša v chráme;pohrebný obrad;púť
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+ľudová hudba:cimbalovka na svadbe;gajdoš na salaši;trávnice pri kosení;regrútska pieseň;kolísavka od starej mamy
+vážna hudba:symfónia;sonáta;opera;koncert pre husle a orchester
+populárna hudba:rockový koncert;pesnička z hitparády;rap;elektronická tanečná hudba
+filmová hudba:hudba k Perinbabe;melódia zo Star Wars;hudba k Harrymu Potterovi
+# Slovenské nástroje
+@s | Ktorý slovenský ľudový nástroj je {}? | Aký ľudový nástroj je {}? | Ktorý ľudový nástroj NIE JE {}?
+dychový nástroj:fujara;koncovka;gajdy;dvojačka;pastiersky roh
+strunový nástroj:cimbal;ninera;zlobcoky;ľudová basa
+bicí alebo štrkací nástroj:drumbľa;zvonce;rapkáč
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Eugen Suchoň=operou Krútňava;Ján Cikker=operou Mister Scrooge;Ladislav Kupkovič=modernou hudbou;Mikuláš Schneider-Trnavský=piesňou Ružičky;Alexander Moyzes=symfóniami a hudbou pre SĽUK;Tibor Frešo=detskou operou Martin a slnko;Wolfgang Amadeus Mozart=ako zázračné dieťa zo Salzburgu;Johann Sebastian Bach=skladbami pre organ;Antonio Vivaldi=Štyrmi ročnými obdobiami;Ludwig van Beethoven=Ódou na radosť;Bedřich Smetana=Vltavou;Peter Iľjič Čajkovskij=baletom Luskáčik;Johann Strauss mladší=valčíkom Na krásnom modrom Dunaji;Pavol Hammel=piesňou Učiteľka tanca

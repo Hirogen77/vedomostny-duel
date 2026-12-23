@@ -1,0 +1,39 @@
+# Celoživotný pohyb
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+rekreačný šport:nedeľná cyklotúra;futbal s priateľmi;plávanie pre radosť;beh v parku
+vrcholový šport:reprezentácia na olympiáde;dvojfázový tréning denne;profesionálna zmluva;príprava na majstrovstvá sveta
+školský šport:olympiáda mládeže okresu;medzitriedny turnaj;školský krúžok florbalu;kros školy
+zdravotná telesná výchova:cviky pri skolióze;oslobodení žiaci s náhradným programom;dychové cvičenia pri astme;cvičenie po operácii
+negatívny jav v športe:chuligánstvo na tribúne;ovplyvňovanie zápasov za peniaze;doping;rasistické pokriky
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+tréningový plán=rozvrh cvičenia na obdobie;mikrocyklus=tréningový týždeň;makrocyklus=ročný tréningový cyklus;ladenie formy=príprava na vrchol sezóny;tréner=odborne vedie prípravu;asistent rozhodcu=máva zástavkou pri čiare;delegát zápasu=dohliada na organizáciu stretnutia;video VAR=pomoc rozhodcom z obrazovky;play-off=vyraďovacia časť súťaže;kvalifikácia=boj o postup;handicap=vyrovnanie šancí súperov;amatér=športuje bez zárobku;profesionál=šport je jeho zamestnaním;sponzor=finančne podporuje športovca;derby=zápas susedných rivalov;hosťovanie=dočasný prestup hráča;wild card=voľná karta na turnaj
+@s | Ktorý cieľ dosiahneme najmä {}? | Ako dosiahneme najmä: {}? | -
+silovým tréningom:väčšia svalová hmota;pevnejšie väzy;vyššia maximálna sila
+vytrvalostným tréningom:nižší pokojový tep;lepšie hospodárenie s kyslíkom;spaľovanie tukov
+strečingom a jogou:väčší rozsah kĺbov;uvoľnenie napätia chrbta;lepšia pohyblivosť
+tréningom rovnováhy:istejší postoj na lyžiach;menej pádov;stabilita na slackline
+# Športový svet
+@s | Ktorá súťaž patrí k športu: {}? | Ku ktorému športu patrí {}? | Ktorá súťaž NEPATRÍ k športu: {}?
+tenis:Wimbledon;Roland Garros;Davisov pohár;US Open
+cyklistika:Tour de France;Giro d’Italia;Vuelta;Okolo Slovenska
+futbal:Liga majstrov;Copa América;Premier League;El Clásico
+hokej:Stanley Cup;Spenglerov pohár;KHL;Zimná klasika NHL
+beh:Medzinárodný maratón mieru v Košiciach;Bostonský maratón;Národný beh Devín – Bratislava;Berlínsky maratón
+motoršport:Veľká cena Monaka;Rely Monte Carlo;24 hodín Le Mans;Indy 500
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Vladimír Weiss=trénerstvom slovenskej futbalovej reprezentácie na MS 2010;Ján Filc=hokejovým trénerstvom zlatého tímu 2002;Miroslav Šatan=zlatom z Göteborgu a gólmi v NHL;Peter Bondra=víťazným gólom vo finále MS 2002;Jozef Golonka=hokejom šesťdesiatych rokov;Anton Tkáč=zlatom v dráhovej cyklistike v Montreale;Ján Zachara=boxerským zlatom z Helsínk;Július Torma=boxerským zlatom z Londýna 1948;Eva Šuranová=skokom do diaľky;Martina Moravcová=plaveckými medailami zo Sydney;Peter Hámor=výstupom na všetky osemtisícovky;Karol Polák=športovou žurnalistikou;Muhammad Ali=boxom a postojom proti vojne;Michael Jordan=basketbalom v Chicagu Bulls
+# Teória hier
+@s | Čo je {}? | Čím je v taktike {}? | -
+obranný prvok:presing;zónová obrana;dvojblok;odstavenie súpera od koša
+útočný prvok:protiútok;clona a odskok;narážačka;rýchly stred
+štandardná situácia:rohový kop;vhadzovanie;trestný hod;pokutový kop
+komunikácia v tíme:oddychový čas;signál prstami za chrbtom nahrávača;výkrik „mám“;porada v kruhu
+@y | V ktorom roku {}? | -
+vyhlásili pravidlá basketbalu=1891;vznikla FIFA=1904;vznikol Medzinárodný olympijský výbor=1894;sa hral prvý ročník Medzinárodného maratónu mieru=1924;získali československí hokejisti prvý titul majstrov sveta=1947;vyhral Slovan Bratislava Pohár víťazov pohárov=1969;získal Anton Tkáč zlato v Montreale=1976;zabehol Usain Bolt 100 m za 9,58 s=2009;získala Elena Kaliská zlato v Aténach=2004;postúpilo Slovensko prvý raz na futbalové MS=2010;sa hrali hokejové majstrovstvá sveta na Slovensku prvý raz=2011;vyhrali Slovenky Billie Jean King Cup, tenisový Fed Cup=2002;sa konali olympijské hry v Berlíne=1936;sa konali olympijské hry v Mníchove=1972;sa konali olympijské hry v Pekingu=2008
+# Zásady pri pohybe
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+zásada pri posilňovaní:cvičím s vystretým chrbtom;záťaž pridávam postupne;pri námahe vydychujem;striedam svalové partie
+zásada pri behu:mám vhodnú obuv;začínam pomaly;večer nosím reflexné prvky;pijem priebežne
+zásada pri plávaní:nejdem do vody sám;pred skokom overím hĺbku;ochladím sa pred vstupom;rešpektujem vlajky plavčíka
+zásada pri lezení:kontrolujem uzol a istenie;nosím prilbu;istič sa nerozptyľuje;nelezím na mokrej skale
+zásada fanúšika:povzbudzujem slušne;rešpektujem súpera;nehádžem predmety na plochu;zatlieskam peknej akcii oboch

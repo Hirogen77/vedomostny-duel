@@ -1,0 +1,44 @@
+# Kresba a proporcie
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+pozitív=tvar, ktorý vidíme ako plný;negatív=prázdny priestor po tvare;proporcia=pomer častí k celku;modelácia=vyjadrenie objemu svetlom a tieňom;lavírovanie=rozmývanie tušu vodou;šrafovanie=tieňovanie rovnobežnými čiarami;odlievanie=výroba sochy vyliatím formy;šablóna=vystrihnutý tvar na obkresľovanie;ex libris=značka majiteľa knihy;logo=grafický znak firmy;ornament=ozdobný opakujúci sa vzor;vlys=ozdobný vodorovný pás;tempera=farba spojená vajíčkom alebo lepidlom;akvarel=priesvitná vodová farba;pastel=mäkká farebná kriedová tyčinka;freska=maľba do mokrej omietky;inštalácia=dielo zaberajúce celý priestor;interiér=vnútorný priestor;exteriér=vonkajší priestor
+@s | Ktorá technika patrí medzi {}? | Medzi aké techniky patrí {}? | Ktorá technika NEPATRÍ medzi {}?
+kresliarske techniky:kresba ceruzkou;kresba uhlíkom;perokresba;kresba rudkou
+maliarske techniky:akvarel;olejomaľba;gvaš;tempera;freska
+grafické techniky:linoryt;drevoryt;lept;litografia;sieťotlač
+sochárske techniky:odlievanie z bronzu;tesanie do kameňa;rezbárstvo;modelovanie hliny
+# Kubizmus, surrealizmus, abstrakcia
+@s | Čo patrí k smeru: {}? | Ku ktorému smeru patrí {}? | Čo NEPATRÍ k smeru: {}?
+kubizmus:Pablo Picasso;Georges Braque;Avignonské slečny;geometrizácia zátišia;Juan Gris
+surrealizmus:Salvador Dalí;René Magritte;Max Ernst;roztekajúce sa hodiny;Toto nie je fajka
+abstraktné umenie:Vasilij Kandinskij;Piet Mondrian;Kazimir Malevič;Čierny štvorec;František Kupka
+impresionizmus:Claude Monet;Auguste Renoir;Edgar Degas;maľba v plenéri;Lekná
+# Neskorá antika a Byzancia
+@t pojem alebo pamiatka a opis | Čo vystihuje pojem {}? | Ktorý pojem alebo pamiatku vystihuje: {}?
+mozaika=obraz z farebných kamienkov alebo skla;ikona=posvätný obraz na dreve;Ravenna=talianske mesto s byzantskými mozaikami;Hagia Sofia=veľký chrám v Carihrade;bazilika=pozdĺžna stavba s viacerými loďami;katakomby=podzemné pohrebiská prvých kresťanov;ryba=tajný znak prvých kresťanov;Dobrý pastier=mladý Kristus s ovečkou na pleciach;zlaté pozadie=znak nebeského svetla na ikonách;ikonostas=stena s ikonami v chráme;apsida=polkruhový záver chrámu;baptistérium=samostatná krstná kaplnka
+# Galéria a architektúra
+@t galéria alebo múzeum a mesto | V ktorom meste je {}? | -
+Louvre=Paríž;Prado=Madrid;Ermitáž=Petrohrad;Uffizi=Florencia;Britské múzeum=Londýn;Múzeum moderného umenia MoMA=New York;Múzeum moderného umenia Andyho Warhola=Medzilaborce;Slovenská národná galéria=Bratislava;Rijksmuseum=Amsterdam;Danubiana=Čunovo pri Bratislave;Tatranská galéria=Poprad;Galéria Miloša Alexandra Bazovského=Trenčín
+@s | Čo patrí do miestnosti: {}? | Kam patrí {}? | Čo NEPATRÍ do miestnosti: {}?
+spálňa:posteľ;nočný stolík;šatník;prikrývka
+kuchyňa:sporák;drez;pracovná doska;digestor
+detská izba:písací stôl;hračky;poschodová posteľ;nástenka s kresbami
+trieda:tabuľa;katedra;lavice;projektor na výklad
+# Fotografia, film, animácia
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+záber=nepretržite nasnímaný úsek filmu;sekvencia=rad súvisiacich záberov;makro=režim na fotenie drobných vecí;zoom=približovanie obrazu;hľadáčik=okienko, cez ktoré fotograf vidí záber;expozícia=množstvo svetla dopadajúce na snímač;camera obscura=temná komora s malým otvorom;daguerrotypia=stará fotografia na kovovej doštičke;rozlíšenie=počet bodov obrazu;skener=zariadenie na prevod obrázka do počítača;fáza animácie=jeden obrázok pohybu;kinematograf=prístroj bratov Lumièrovcov;statív=trojnožka pod fotoaparát;blesk=krátke umelé osvetlenie
+@s | Čo ovplyvní {}? | Čo sa zmení vplyvom: {}? | -
+veľkosť motívu na fotke:priblíženie zoomom;krok bližšie k predmetu;zmena objektívu
+jas fotografie:zapnutý blesk;dlhšia expozícia;otvorená clona
+náladu filmu:hudba;farebné ladenie;tempo strihu
+uhol pohľadu:kľaknutie si pri fotení;fotografovanie z rebríka;pohľad spod mosta
+# Hrnčiarstvo a drotárstvo
+@s | Čo patrí k remeslu: {}? | Ku ktorému remeslu patrí {}? | Čo NEPATRÍ k remeslu: {}?
+hrnčiarstvo:hrnčiarsky kruh;vypaľovacia pec;glazúra;hlina;džbán
+drotárstvo:oplietanie nádob;kliešte a drôt;krošňa na chrbte;Veľké Rovné;opravy črepníkov
+čipkárstvo:paličky;Solivar;Špania Dolina;herduľa;jemná niť
+modrotlač:indigo;drevené formy;Púchov;biele vzory na modrom plátne
+@q
+Ktoré mesto na Slovensku je známe majolikou?|Modra|Detva|Snina|Skalica
+Kto bol tradičný drotár?|podomový remeselník opravujúci hrnce|výrobca lodí|kráľovský sluha|maliar kostolov
+Ktorá povrchová úprava dáva keramike lesk?|glazúra|šrafovanie|omietka|lak na nechty
+Kto zobrazoval na obrazoch drotárov a Slovákov z hôr v 20. storočí?|Martin Benka|Rembrandt|Edgar Degas|Andy Warhol

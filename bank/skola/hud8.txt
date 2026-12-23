@@ -1,0 +1,27 @@
+# Populárna hudba
+@s | Čo patrí k žánru: {}? | K akému žánru patrí {}? | Čo NEPATRÍ k žánru: {}?
+jazz:Louis Armstrong;New Orleans;improvizácia sóla;Miles Davis;swing;Ella Fitzgeraldová
+rock:Queen;Led Zeppelin;The Rolling Stones;skreslená elektrická gitara;Pink Floyd
+hip-hop:rap;DJ s gramofónmi;Bronx;beatbox;Eminem
+blues:dvanásťtaktová schéma;B. B. King;smutné piesne čiernych robotníkov;Mississippi
+elektronická hudba:techno;Kraftwerk;syntetizátor a sekvencer;Jean-Michel Jarre;trance
+country:Johnny Cash;Nashville;banjo a slide gitara;Dolly Partonová
+reggae:Bob Marley;Jamajka;rytmus na ľahkú dobu;rastafariáni
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Elvis Presley=ako kráľ rokenrolu;The Beatles=piesňou Yesterday;Michael Jackson=albumom Thriller;Freddie Mercury=spevom v skupine Queen;Bob Marley=reggae;Louis Armstrong=trúbkou a piesňou What a Wonderful World;ABBA=víťazstvom na Eurovízii s Waterloo;Madonna=ako kráľovná popu;Bob Dylan=Nobelovou cenou za literatúru;Jimi Hendrix=hrou na elektrickej gitare;Frank Sinatra=piesňou My Way;Marián Varga=organom v Collegium Musicum;Jaroslav Filip=spoluprácou s Júliusom Satinským;Miroslav Žbirka=piesňou Biely kvet;Jožo Ráž=spevom v skupine Elán;Peter Lipa=slovenským jazzom;Karel Gott=ako český Slávik
+# Opera, muzikál, film
+@t muzikál, opera alebo film a skladateľ | Kto je autorom hudby k dielu {}? | -
+Fantóm opery=Andrew Lloyd Webber;West Side Story=Leonard Bernstein;My Fair Lady=Frederick Loewe;Star Wars=John Williams;Pán prsteňov=Howard Shore;Leví kráľ=Hans Zimmer a Elton John;Porgy a Bess=George Gershwin;Perinbaba=Petr Hapka;Na skle maľované=Katarzyna Gärtnerová;Tosca=Giacomo Puccini;Komedianti=Ruggero Leoncavallo;Veselá vdova=Franz Lehár;Netopier=Johann Strauss mladší;Kráska a zviera=Alan Menken
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+opereta=veselé divadlo so spevom a hovoreným slovom;muzikál=divadlo spájajúce spev, tanec a dialóg;soundtrack=hudba z filmu;scénická hudba=hudba k divadelnej hre;cover verzia=nová úprava známej piesne;remix=prepracovaná nahrávka;sampling=použitie úryvku inej nahrávky;playback=spev alebo hra na vopred nahranú hudbu;riff=opakovaný gitarový motív;bridge=spojovacia časť piesne;hit=mimoriadne úspešná skladba;autorské práva=ochrana tvorcu skladby;SOZA=organizácia, ktorá chráni autorov hudby;streaming=počúvanie hudby cez internet bez sťahovania;karaoke=amatérsky spev na hudobný podklad;mixážny pult=zariadenie na miešanie zvukov;akustický koncert=hranie bez elektrických nástrojov;underground=tvorba mimo hlavného prúdu
+# Vývoj nahrávania a dejiny
+@y | V ktorom roku {}? | -
+vynašiel Edison fonograf=1877;sa odohrala premiéra Predanej nevesty=1866;mala premiéru opera Krútňava=1949;vznikla Slovenská filharmónia=1949;založili súbor Lúčnica=1948;vydali prvé CD albumy=1982;sa konal festival Woodstock=1969;zomrel John Lennon=1980;zomrel Freddie Mercury=1991;zomrel Mozart=1791;zomrel Beethoven=1827;zomrel Johann Sebastian Bach=1750;mala premiéru Beethovenova Deviata symfónia=1824;zaznelo prvýkrát Svätenie jari=1913;vysielala prvý raz stanica MTV=1981;vznikla skupina Elán=1968;zomrel Elvis Presley=1977
+@s | Čo patrí k {}? | K čomu patrí {}? | -
+umeniu s hodnotou:originálny nápad;majstrovské zvládnutie nástroja;nadčasové posolstvo;hĺbka citu
+gýču:lacný efekt;napodobňovanie bez nápadu;prehnaná sladkosť;masová výroba suvenírov
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+hudobný nosič:vinylová platňa;magnetofónová kazeta;kompaktný disk;USB kľúč s nahrávkami
+prehrávacie zariadenie:gramofón;walkman;MP3 prehrávač;hifi veža
+profesia v hudbe:zvukový technik;textár;dirigent;korepetítor;hudobný kritik
+škodlivý vplyv hluku:pískanie v ušiach;strata sluchu;podráždenosť;nespavosť

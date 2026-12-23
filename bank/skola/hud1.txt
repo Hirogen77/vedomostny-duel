@@ -1,0 +1,53 @@
+# Zvuky a tóny
+@s | Ktorý zvuk je {}? | Aký je zvuk: {}? | Ktorý zvuk NIE JE {}?
+tichý:šepkanie;padajúci sneh;tikanie hodiniek;chôdza mačky;šuchot papiera
+hlasný:hrom;siréna;píšťalka rozhodcu;zbíjačka;trúbenie vlaku;ohňostroj
+@s | Kto alebo čo vydáva {}? | Aký hlas alebo tón vydáva {}? | Kto alebo čo NEVYDÁVA {}?
+vysoký tón:vtáčik;píšťalka;malý zvonček;myška;komár
+hlboký tón:medveď;bubon veľký;kontrabas;starý veľký zvon;lodná siréna
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+spev=hudba, ktorú tvoríme hlasom;pieseň=text s melódiou;zbor=veľa spevákov spolu;sólo=spieva alebo hrá jeden;orchester=veľa hudobníkov spolu;dirigent=riadi orchester alebo zbor;skladateľ=vymýšľa hudbu;ticho=keď nič neznie;rytmus=striedanie krátkych a dlhých tónov;melódia=to, čo si z piesne zanôtime;refrén=časť piesne, ktorá sa opakuje;koncert=vystúpenie hudobníkov pred ľuďmi;uspávanka=pieseň na zaspávanie;koleda=vianočná pieseň;riekanka=krátka veršovaná hra so slovami;notová osnova=päť čiar na zapisovanie nôt;potlesk=poďakovanie publika;notový zošit=píšeme doň noty;prestávka=oddych počas koncertu;huslista=hrá na husliach;hudobná škola=učíme sa tam hrať na nástroji
+# Hudobné nástroje
+@s | Ktorý nástroj je {}? | Aký nástroj je {}? | Ktorý nástroj NIE JE {}?
+Orffov nástroj, na ktorý ťukáme alebo ním štrkáme:drevený blok;triangel;paličky;tamburína;činelky;rumba gule
+nástroj so strunami:husle;gitara;harfa;basa
+nástroj, do ktorého fúkame:flauta;trúbka;fujara;klarinet;píšťalka zobcová
+nástroj s klávesmi:klavír;akordeón;organ;keyboard
+@t nástroj a ako naň hráme | Ako hráme na {}? | -
+husle=sláčikom po strunách;flautu=fúkaním a prstami;bubon=paličkami;klavír=prstami po klávesoch;gitaru=brnkaním na struny;triangel=kovovou paličkou;akordeón=naťahovaním mecha;tamburínu=úderom ruky a trasením
+# Piesne a pohyb
+@t začiatok detskej piesne a pokračovanie | Ako pokračuje pieseň: {} …? | -
+Prší, prší=len sa leje;Maličká som=husi pasiem;Tancuj, tancuj=vykrúcaj;Kohútik jarabý=nechoď do záhrady;Skákal pes=cez oves, cez zelenú lúku;Ja som malý=hudobníček;Kukulienka, kde si bola=keď tá zima trvala;Zahrajte mi takú notu=čo sa mladým páči;Mám ja koňa=faku;Pec nám spadla=kto nám ju postaví;Medveďku=daj labku;Kolo, kolo mlynské=za štyri rýnske;Išla Marína=do cintorína;Anička, dušička=kde si bola
+@s | Akým pohybom vyjadríme {}? | Čo v hudbe vyjadríme takto: {}? | -
+pomalú hudbu:pomalá chôdza;vlnenie rukami;kolísanie
+rýchlu hudbu:rýchly beh;poskakovanie na mieste;rýchle tlieskanie
+pochod:rázny krok ľavá, pravá;dupanie do rytmu ako vojaci
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+hra na tele:tlieskanie;dupanie;lúskanie prstami;plieskanie po stehnách
+hra na hudobnom nástroji:úder do bubna;brnknutie na strunu;fúknutie do flauty;stlačenie klávesu
+spievanie:hmkanie melódie;spoločný spev v kruhu;spev sóla;nácvik koledy
+tanec:krok sun krok;otočka vo dvojici;kruhový tanec;poskok do rytmu
+@q
+Ako sedíme alebo stojíme pri speve?|vzpriamene|zhrbene|v ľahu na bruchu|s hlavou na stole
+Čo robíme pred spevom frázy?|nadýchneme sa|zapcháme si uši|napijeme sa|zakričíme
+Čo škodí hlasu?|krik|vlažný čaj|oddych|spánok
+Ako sa správame na koncerte?|ticho počúvame a potom tlieskame|rozprávame sa|telefonujeme|behá sa po sále
+Koľko čiar má notová osnova?|5|4|6|3
+Ktorá rytmická slabika znamená štvrťovú notu?|ta|ti-ti|tá-á|šš
+Ktoré slabiky znamenajú dve osminové noty?|ti-ti|ta|tá-á|nič
+Ktorý hudobný kľúč píšeme na začiatku osnovy?|husľový|dverový|francúzsky|zlatý
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+ľudia pri hudbe:klavirista;huslista;bubeník;speváčka;dirigent;gitarista
+veci pri hudbe:noty;sláčik;paličky na bubon;stojan na noty;mikrofón;reproduktor
+miesta pre hudbu:koncertná sieň;pódium;hudobná škola;festival;amfiteáter
+@q
+Kto hrá na husliach?|huslista|klavirista|bubeník|organista
+Kto hrá na klavíri?|klavirista|flautista|trubkár|gitarista
+Koľko strún majú husle?|4|6|2|8
+Koľko strún má bežná gitara?|6|4|3|10
+@q
+Čo je na hudobnej prehliadke spoločné pre spevákov v zbore?|spievajú spolu|každý spieva inú pieseň|mlčia|behajú
+Aká je uspávanka?|pomalá a tichá|rýchla a hlasná|veľmi smiešna|bez melódie
+Čo robí dirigent?|ukazuje rytmus a nástupy|predáva lístky|opravuje klavír|kreslí noty na stenu
+Ktorý nástroj má čierne a biele klávesy?|klavír|bubon|husle|triangel
+Čím udierame na bubon?|paličkami|sláčikom|perom|ústami

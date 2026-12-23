@@ -1,0 +1,31 @@
+# Telo a záťaž
+@t sval a cvik, ktorý ho posilňuje | Ktorý cvik posilňuje najmä {}? | Čo posilňuje najmä cvik: {}?
+prsné svaly=klik;brušné svaly=skracovačka v ľahu;štvorhlavý sval stehna=drep;široký sval chrbta=zhyb nadhmatom;lýtkový sval=výpon na špičky;trojhlavý sval ramena=klik na bradlách;dvojhlavý sval ramena=ohyb ramena s činkou;sedacie svaly=zdvih panvy v ľahu;vzpriamovače trupu=zdvih trupu v ľahu na bruchu;deltový sval=upažovanie s činkami
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+VO2max=najväčší príjem kyslíka pri záťaži;pokojový tep=meraný ráno v ľahu;kyslíkový dlh=chýbajúci kyslík po intenzívnom výkone;glykogén=zásoba cukru vo svaloch a pečeni;pretrénovanie=vyčerpanie z nadmernej záťaže;agonista=sval, ktorý vykonáva pohyb;antagonista=sval s opačným pôsobením;izometrické cvičenie=sval pracuje bez pohybu;skolióza=vybočenie chrbtice do strany;hyperkyfóza=zväčšené vyklenutie hrudnej chrbtice;hyperlordóza=nadmerné prehnutie v krížoch;ploché nohy=pokles klenby;funkčný tréning=cvičenia napodobňujúce bežný pohyb;HIIT=krátke intenzívne intervaly;endorfíny=hormóny dobrej nálady
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+aeróbna záťaž:hodinový bicykel miernym tempom;dlhé plávanie;bežky na 10 km;rýchla chôdza
+anaeróbna záťaž:šprint na 100 m;vzpieranie;výskoky do únavy;beh do prudkého kopca na 15 sekúnd
+regenerácia:spánok;masáž;sauna;ľahké vyplávanie;strečing po výkone
+príznak pretrénovania:zvýšený pokojový tep;nechuť trénovať;nespavosť;pokles výkonnosti
+# Prvá pomoc
+@t stav a postup | Čo urobíme, keď nastane: {}? | Pri akom stave postupujeme takto: {}?
+zástava srdca=stláčame hrudník 100 až 120-krát za minútu;dospelý bez dychu=30 stlačení a 2 vdychy;bezvedomie s normálnym dýchaním=otočíme ho na bok;popálenina=chladíme čistou vodou 10 až 20 minút;šok=položíme postihnutého, zdvihneme nohy, udržujeme teplo;podozrenie na zlomenú chrbticu=nehýbeme ním a voláme 155;cudzie teleso v hrdle=údery medzi lopatky a Heimlichov hmat;epileptický záchvat=chránime hlavu a nič nevkladáme do úst;silné krvácanie z tepny=tlakový obväz alebo škrtidlo;omrzlina=pomalé zahrievanie, nič netrieť;hypoglykémia diabetika=podáme cukor, ak je pri vedomí;poranenie kĺbu=princíp pokoj, ľad, stlačenie, zvýšená poloha
+# Športové hry a rozhodovanie
+@s | Čo hodnotíme pri výkone: {}? | K akému výkonu patrí údaj: {}? | -
+basketbalista:percento streľby z trestných hodov;doskoky;asistencie
+volejbalista:esá;úspešnosť prihrávky;body z bloku
+futbalista:prebehnuté kilometre;presnosť prihrávok;strely na bránu
+brankár v hokeji:úspešnosť zákrokov v percentách;počet nulových zápasov
+bežec:medzičas;kadencia krokov;dĺžka kroku
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+kolektívne športy:futbal;volejbal;hádzaná;ragby;vodné pólo;basketbal
+individuálne športy:gymnastika;atletika;golf;skoky do vody;lukostreľba
+technicko-estetické športy:krasokorčuľovanie;synchronizované plávanie;moderná gymnastika na hudbu;akrobatické lyžovanie
+motoristické športy:Formula 1;rely Dakar;motokros;motokáry
+bojové športy:džudo;karate;box;taekwondo;šerm
+@t šport a krajina vzniku | V ktorej krajine vznikol v dnešnej podobe {}? | -
+basketbal=USA;futbal=Anglicko;džudo=Japonsko;taekwondo=Kórea;ľadový hokej=Kanada;florbal=Švédsko;capoeira=Brazília;golf=Škótsko
+# Moderné pohybové aktivity
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+zumba=cvičenie na latinskoamerické rytmy;joga=cvičenie a dych z Indie;crossfit=kombinácia vzpierania, gymnastiky a behu;parkur=plynulé prekonávanie prekážok v meste;street workout=cvičenie na hrazdách vonku;slackline=chôdza po napnutom popruhu;bouldering=lezenie na nízkych skalách bez lana;lezenie s istením=výstup na lane so spolulezcom;ultimate frisbee=tímová hra s lietajúcim tanierom;squash=hra raketou proti stene;padel=raketová hra medzi sklenenými stenami;paddleboard=pádlovanie postojačky na doske;ferrata=zaistená cesta s oceľovým lanom;nordic walking=chôdza s palicami;geocaching=hľadanie skrýš podľa GPS;aquaaerobik=cvičenie na hudbu vo vode

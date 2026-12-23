@@ -61,9 +61,10 @@ Tým vznikne nový `public/questions.json` a priečinok `public/skola`. Reštart
 
 ### Otázky pre základnú školu
 
-- Zoznam predmetov a ročníkov je v `public/skola.js`: 13 predmetov, 63 dvojíc ročník a predmet, každá má viac ako 1000 otázok, spolu vyše 76 000.
+- Zoznam predmetov a ročníkov je v `public/skola.js`: 20 predmetov, 114 dvojíc ročník a predmet, každá má viac ako 1000 otázok, spolu vyše 132 000.
 - Témy sa riadia inovovaným štátnym vzdelávacím programom a rámcovým učebným plánom s delením po ročníkoch ([ŠPÚ](https://www.statpedu.sk)). Vzdelávací program platný od 1. 9. 2026 delí učivo na cykly, nie na ročníky.
-- Výchovy (etická, náboženská, hudobná, výtvarná, telesná), technika a pracovné vyučovanie zatiaľ nie sú zahrnuté.
+- Náboženská výchova vychádza zo štandardu Katolíckej cirkvi. Štandard telesnej výchovy je spoločný pre celý stupeň, rozdelenie do ročníkov je vlastné.
+- Výchovy, technika a pracovné vyučovanie majú od druhého roka výučby aj celok Opakovanie so 100 až 250 otázkami z nižšieho ročníka.
 - Tabuľky faktov sú v `bank/skola/{predmet}{ročník}.txt`, úlohy s výpočtami a gramatikou tvoria `tools/skola-*.mjs`. `npm run build` skončí chybou, ak má niektorý predmet 1000 otázok alebo menej.
 - V týchto súboroch znamená `# Názov` tematický celok, `@t označenie | otázka {} | opačná {}` dvojice, `@s | patrí {} | kam {} | nepatrí {}` skupiny, `@y` letopočty, `@v` slovíčka a `@q` samostatné otázky.
 

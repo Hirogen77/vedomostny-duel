@@ -1,0 +1,43 @@
+# Zdravie a jeho poruchy
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+civilizačné ochorenie:obezita;cukrovka 2. typu;vysoký krvný tlak;infarkt srdca
+infekčné ochorenie:chrípka;angína;ovčie kiahne;osýpky
+športové poranenie:vyvrtnutý členok;natiahnutý sval;odrenina;vykĺbené rameno
+prevencia zranenia:rozcvičenie;chrániče;správna technika;kontrola náradia;dopomoc
+hygienická zásada:sprcha po cvičení;čisté ponožky;vlastný uterák;vetranie telocvične
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+stabilizovaná poloha=poloha na boku pre človeka v bezvedomí, ktorý dýcha;resuscitácia=oživovanie stláčaním hrudníka a vdychmi;protišokové opatrenia=ticho, teplo, tíšenie bolesti a privolanie pomoci;dlaha=znehybní zlomeninu;tlakový obväz=zastaví silné krvácanie;aeróbna aktivita=dlhší pohyb s dostatkom kyslíka;anaeróbna aktivita=krátky výkon na kyslíkový dlh;superkompenzácia=zvýšenie výkonnosti po odpočinku;adaptácia=prispôsobenie tela záťaži;regenerácia=obnova síl po výkone;strečing=naťahovanie svalov;laktát=látka, ktorá vzniká vo svaloch pri vysokej námahe;fyzioterapeut=pomáha s nápravou pohybu;dehydratácia=nedostatok vody v tele
+# Atletika
+@s | Čo patrí k disciplíne: {}? | Ku ktorej disciplíne patrí {}? | Čo NEPATRÍ k disciplíne: {}?
+šprint:nízky štart;štartové bloky;dobehnutie s náklonom;vyznačená dráha pre každého
+skok do diaľky:odrazová doska;doskočisko s pieskom;meranie od čiary odrazu;rozbeh a dopad znožmo
+skok do výšky:latka;flop;žinenkové doskočisko;tri neúspešné pokusy vyraďujú
+štafeta:odovzdávka kolíka;odovzdávacie územie;štyria bežci;rozostavenie na úsekoch
+vrh guľou:kruh s priemerom 2,135 m;železná guľa pri krku;výseč na dopad
+@t povel alebo fáza a význam | Čo sa deje pri atletickom pokyne alebo fáze „{}“? | Pri čom v atletike sa deje toto: {}?
+Pripravte sa!=bežec si kľakne do blokov;Pozor!=bežec zdvihne panvu a znehybní;výstrel=bežec vyráža;rozbeh=naberanie rýchlosti;odraz=prechod do letovej fázy;let=pohyb nad zemou;dopad=ukončenie skoku;finiš=zrýchlenie pred cieľom
+# Gymnastika
+@s | Ktorý cvik sa cvičí na náradí: {}? | Na ktorom náradí sa cvičí {}? | Ktorý cvik sa NECVIČÍ na náradí: {}?
+hrazda:výmyk;toč jazdmo;prešvih únožmo;zoskok podmetom
+preskok cez kozu:roznožka;skrčka;odraz z mostíka
+kladina:chôdza po špičkách na úzkom náradí;obrat na jednej nohe v rovnováhe;váha predklonmo vo výške
+kruhy:vis strmhlav;kmihanie;vis vznesmo
+prostné na koberci:premet bokom;kotúľ letmo;stojka na rukách;akrobatická séria
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+výmyk=prechod z visu do vzporu s pretočením;premet bokom=hviezda;stojka na rukách=telo kolmo hore, opora o ruky;roznožka=preskok s nohami od seba;zostava=viac cvikov za sebou;moderná gymnastika=cvičenie so švihadlom, obručou, loptou, kužeľmi a stuhou;športový aerobik=súťažná zostava na rýchlu hudbu;gymteam=skupinové cvičenie;záchrana=zachytenie cvičenca pri páde;mostík=pružná odrazová plocha
+# Športové hry
+@s | Ktoré pravidlo patrí k hre: {}? | Ku ktorej hre patrí pravidlo: {}? | Ktoré pravidlo NEPATRÍ k hre: {}?
+futbal:ofsajd;hra rukou je faul;červená karta;priamy kop;zápas 2 x 45 minút
+basketbal:kroky;dvojitý dribling;24 sekúnd na útok;5 osobných chýb;kôš z diaľky za tri body
+volejbal:najviac tri dotyky družstva;set do 25 bodov;rotácia hráčov;zákaz dotyku siete
+hádzaná:sedemmetrový hod;hráč nesmie stáť v bránkovisku;vylúčenie na 2 minúty;pasívna hra
+tenis:pätnásť, tridsať, štyridsať;výhoda;tajbrejk;dvojchyba pri podaní
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+futbalisti:Marek Hamšík;Lionel Messi;Pelé;Cristiano Ronaldo;Diego Maradona
+hokejisti:Peter Šťastný;Zdeno Chára;Marián Hossa;Wayne Gretzky;Peter Bondra
+tenisti:Dominika Cibulková;Rafael Nadal;Roger Federer;Miloslav Mečíř;Serena Williamsová
+cyklisti:Peter Sagan;Tadej Pogačar;Eddy Merckx
+lyžiari:Petra Vlhová;Mikaela Shiffrinová;Marcel Hirscher;Veronika Velez-Zuzulová
+# Plávanie a sezónne športy
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+obrátka=otočenie pri stene bazéna;splývanie=nehybný šmyk po hladine;dýchanie do vody=výdych pod hladinou;technika prsia=jediný spôsob, kde ide súčasný kop ako žaba;polohový pretek=motýlik, znak, prsia, kraul;bežky=úzke lyže na rovinatú trať;zjazd=najrýchlejšia lyžiarska disciplína;slalom=prejazd medzi tyčami s krátkymi oblúkmi;biatlon=beh na lyžiach a streľba;krasokorčuľovanie=skoky a piruety na ľade;orientačný beh=beh s mapou a buzolou;lavína=masa snehu rútiaca sa zo svahu

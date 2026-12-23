@@ -1,0 +1,44 @@
+# Viera a krst
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+viera=dôvera Bohu;zázrak=znamenie Božej moci;podobenstvo=príbeh, ktorým Ježiš niečo vysvetľuje;krst=sviatosť, ktorou sa staneme kresťanmi;hriech=vedomé prestúpenie Božieho prikázania;svedomie=hlas v srdci, ktorý rozlišuje dobro a zlo;spytovanie svedomia=premýšľanie, čo som urobil zle;ľútosť=bolesť nad tým, že som urobil zle;pokánie=skutok, ktorým naprávam zlo;Eucharistia=Ježiš prítomný v chlebe a víne;Apoštolské vyznanie viery=modlitba, ktorá sa začína Verím v Boha;hostia=okrúhly nekvasený chlieb pri omši;apoštol=Ježišov učeník poslaný ohlasovať;Pascha=židovský sviatok vyslobodenia z Egypta;manna=pokrm, ktorý dal Boh ľudu na púšti;Mesiáš=zasľúbený Záchranca
+@t krstný symbol a význam | Čo pri krste znamená {}? | Ktorý krstný symbol má význam: {}?
+voda=očistenie a nový život;biele rúcho=čistota duše;horiaca svieca=Kristus je svetlo;krížmo=posilnenie a patrenie Kristovi;znak kríža na čele=patrím Ježišovi
+@q
+K čomu prirovnal Ježiš Božie kráľovstvo pre jeho malý začiatok?|k horčičnému semienku|k orechu|k jablku|k perle v oceáne
+Čo vyrastie z horčičného semienka v podobenstve?|veľký strom pre vtáky|tráva|kaktus|nič
+Kto sľubuje pri krste malého dieťaťa vieru?|rodičia a krstní rodičia|lekár|starosta|spolužiaci
+# Ježiš uzdravuje
+@s | Koho Ježiš {}? | Čo Ježiš urobil pre osobu: {}? | -
+uzdravil:slepý Bartimej;ochrnutý spustený cez strechu;človek s vyschnutou rukou;hluchonemý;desať malomocných;Petrova svokra;stotníkov sluha
+vzkriesil z mŕtvych:Jairova dcéra;Lazár z Betánie;syn vdovy z Naimu
+povolal za apoštola:Peter;Ondrej;Jakub;Ján;Matúš;Tomáš;Filip
+@s | Čo je {}? | Čo z Ježišovho života predstavuje: {}? | Čo NIE JE {}?
+zázrak:premena vody na víno;rozmnoženie chlebov;utíšenie búrky;chôdza po mori;zázračný rybolov;uzdravenie slepého
+podobenstvo:márnotratný syn;milosrdný Samaritán;horčičné zrno;stratená ovca;rozsievač;dom na skale
+udalosť Veľkej noci:posledná večera;modlitba v Getsemani;súd pred Pilátom;ukrižovanie;zmŕtvychvstanie;vjazd do Jeruzalema
+udalosť Ježišovho detstva:narodenie v Betleheme;útek do Egypta;klaňanie mudrcov;dvanásťročný v chráme;obetovanie v chráme
+# Zachej a odpustenie
+@q
+Kto bol Zachej?|bohatý mýtnik|rybár|vojak|kňaz
+Prečo vyliezol Zachej na strom?|bol malý a chcel vidieť Ježiša|zbieral ovocie|bál sa psa|stavil sa
+Na aký strom vyliezol Zachej?|na planý figovník|na dub|na palmu|na smrek
+Ako sa Zachej zmenil?|vrátil, čo ukradol, a pomohol chudobným|odišiel z mesta|nezmenil sa|stal sa kráľom
+Ako sa volalo Zachejovo mesto?|Jericho|Betlehem|Rím|Nazaret
+@t krok sviatosti zmierenia a čo robíme | Čo robíme pri kroku „{}“? | Ktorý krok sviatosti zmierenia je toto: {}?
+spytovanie svedomia=rozmýšľam, čo som urobil zle;ľútosť=mrzí ma, že som urobil zle;predsavzatie=rozhodnem sa polepšiť;vyznanie hriechov=poviem hriechy kňazovi;zadosťučinenie=vykonám uložené pokánie
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+ťažký hriech:vražda;lúpež veľkého majetku;nevera v manželstve;vedomé vynechanie nedeľnej omše bez dôvodu
+ľahký hriech:drobná neposlušnosť;malé klamstvo;hádka so sestrou;zjedená bratova čokoláda;lenivosť pri modlitbe
+dobrý skutok:návšteva chorého;odpustenie kamarátovi;almužna;ochrana slabšieho;pravdivé priznanie
+pokušenie:chuť vziať cudziu hračku;nápad odpísať písomku;myšlienka pomstiť sa;lákanie na podvod
+# Vyslobodenie z Egypta
+@t osoba alebo vec a jej úloha v príbehu | Akú úlohu má v príbehu o vyslobodení {}? | Čo alebo kto má v príbehu o vyslobodení túto úlohu: {}?
+Mojžiš=vodca ľudu, ktorého Boh povolal z horiaceho kríka;faraón=vládca, ktorý držal ľud v otroctve;baránok=jeho krvou označili dvere domov;nekvasený chlieb=jedli ho v rýchlosti pred odchodom;Červené more=rozostúpilo sa pred utekajúcimi;manna=sýtila ľud na púšti;hora Sinaj=miesto zmluvy s Bohom;oblačný stĺp=ukazoval cestu cez deň;ohnivý stĺp=svietil v noci;Áron=hovoril za Mojžiša;kôš z trstiny=zachránil malého Mojžiša na Níle;egyptské rany=presvedčili faraóna prepustiť ľud
+# Svätá omša
+@s | Čo patrí k časti omše: {}? | Do ktorej časti omše patrí {}? | Čo NEPATRÍ k časti omše: {}?
+úvodné obrady:znak kríža a pozdrav;úkon kajúcnosti;Pane, zmiluj sa;Sláva Bohu na výsostiach
+bohoslužba slova:prvé čítanie;žalm;evanjelium;homília;vyznanie viery;prosby veriacich
+bohoslužba obety:prinášanie darov;premenenie;Otče náš;sväté prijímanie;znak pokoja
+záverečné obrady:požehnanie;prepustenie ľudu;oznamy
+@t predmet pri omši a použitie | Na čo slúži pri omši {}? | Ktorý predmet slúži pri omši na toto: {}?
+kalich=nádoba na víno;paténa=miska na hostiu;lekcionár=kniha s čítaniami;misál=kniha s modlitbami omše;cibórium=nádoba na premenené hostie;ornát=vrchné liturgické rúcho kňaza;zvonček=upozorňuje na premenenie;kadidlo=voňavý dym na úctu Bohu;ambóna=miesto na čítanie Božieho slova;oltár=stôl obety

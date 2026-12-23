@@ -1,0 +1,41 @@
+# Elektrické spotrebiče
+@s | Ktorý spotrebič premieňa elektrinu najmä na {}? | Na čo premieňa elektrinu najmä {}? | Ktorý spotrebič NEPREMIEŇA elektrinu najmä na {}?
+teplo:žehlička;varná kanvica;hriankovač;prietokový ohrievač;elektrický radiátor
+pohyb:vysávač;ventilátor;mixér;vŕtačka;práčka pri odstreďovaní
+svetlo:LED lampa;žiarivka;reflektor;stolová lampa
+zvuk:reproduktor;zvonček;rádio;siréna
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+príkon=výkon, ktorý spotrebič odoberá zo siete, vo wattoch;energetický štítok=ukazuje triedu spotreby A až G;kilowatthodina=jednotka spotreby elektrickej energie;istič=samočinne vypne obvod pri preťažení;prúdový chránič=vypne pri úniku prúdu cez človeka;uzemnenie=vodivé spojenie so zemou;elektroodpad=vyradené spotrebiče;pohotovostný režim=spotrebič odoberá prúd aj vypnutý ovládačom;transformátor=mení veľkosť striedavého napätia;termostat=udržiava nastavenú teplotu;kompresor=stláča chladivo v chladničke;magnetrón=vytvára mikrovlny v rúre;indukčná doska=ohrieva priamo dno hrnca;elektromer=meria spotrebu elektriny;LED=úsporný polovodičový zdroj svetla
+@q
+Aké napätie je v slovenskej zásuvke?|230 V|12 V|110 V|400 V
+Aká je frekvencia striedavého prúdu v našej sieti?|50 Hz|60 Hz|100 Hz|5 Hz
+Akú farbu má ochranný vodič?|zeleno-žltú|čiernu|červenú|bielu
+Akú farbu má neutrálny vodič?|svetlomodrú|hnedú|zeleno-žltú|oranžovú
+Kam odovzdáme starú chladničku?|na zberný dvor alebo predajcovi|do kontajnera na plasty|do lesa|do zmesového odpadu
+Ktorá energetická trieda je najúspornejšia?|A|G|D|F
+# Elektronika
+@t súčiastka alebo snímač a funkcia | Čo robí {}? | Ktorá súčiastka alebo snímač robí toto: {}?
+dióda=prepúšťa prúd len jedným smerom;tranzistor=zosilňuje alebo spína signál;kondenzátor=krátkodobo uchová náboj;rezistor=obmedzuje prúd;integrovaný obvod=obsahuje tisíce súčiastok na čipe;fotorezistor=mení odpor podľa svetla;termistor=mení odpor podľa teploty;mikrofón=mení zvuk na elektrický signál;reproduktor=mení elektrický signál na zvuk;PIR snímač=zaznamená pohyb teplého telesa;LED dióda=svieti pri prechode prúdu;potenciometer=plynule reguluje napätie;relé=spína elektromagnetom;solárny článok=mení svetlo na elektrinu;gyroskop=zisťuje natočenie zariadenia;dotykový displej=sníma polohu prsta
+@s | Ktorý signál alebo zariadenie patrí k {}? | K čomu patrí {}? | -
+analógovému prenosu:gramofónová platňa;ručičkový tlakomer;rádio FM;ortuťový teplomer
+digitálnemu prenosu:CD;Wi-Fi;DVB-T vysielanie;QR kód;optický internet
+@t zariadenie a snímač | Aký snímač používa {}? | -
+automatické dvere=pohybový;svetlo na chodbe, ktoré reaguje na tmu=svetelný;parkovací asistent=ultrazvukový;dymový hlásič=optický na dym;digitálna váha=tenzometrický na silu;kúrenie s termostatom=teplotný;odomykanie prstom=odtlačkový;platba kartou pri termináli=bezkontaktný NFC
+# Technická tvorba a predaj
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+konštruktér=navrhuje stroje a výrobky;dizajnér=navrhuje vzhľad a používanie výrobku;technológ=určuje postup výroby;marketing=spôsoby, ako výrobok predať;cenová kalkulácia=výpočet nákladov a ceny;leták=krátky reklamný tlačený materiál;prototyp=funkčná skúšobná verzia;3D tlačiareň=vytvára predmet po vrstvách;ergonómia=prispôsobenie nástroja človeku;inovácia=zlepšenie výrobku;zisk=rozdiel ceny a nákladov;živnosť=podnikanie jednotlivca;záruka=povinnosť opraviť chybný výrobok v lehote;ochranná známka=chránené meno alebo logo výrobku;CNC stroj=stroj riadený počítačovým programom
+@s | Čo patrí pri výrobku medzi {}? | Kam pri výrobku zaradíme: {}? | -
+materiálové náklady:drevo;skrutky;lak;farba
+mzdové náklady:odmena stolára;plat brigádnika;mzda účtovníka
+prevádzkové náklady:elektrina v dielni;nájom dielne;oprava stroja
+propagáciu:leták;reklama na internete;vzorka zadarmo
+# Voľba povolania
+@s | Čo patrí medzi {}? | Kam pri voľbe povolania zaradíme: {}? | Čo NEPATRÍ medzi {}?
+osobné vlastnosti:trpezlivosť;spoľahlivosť;vytrvalosť;presnosť
+schopnosti a zručnosti:programovanie;znalosť nemčiny;ručná zručnosť;vedenie auta
+záujmy:modelárstvo;fotografovanie;turistika;varenie pre zábavu
+zdravotné obmedzenia:farbosleposť;alergia na múku;závraty vo výškach;astma
+príjmy iné než mzda:výhra;dar od babky;úrok z vkladu;dedičstvo;sociálna dávka
+zrážky zo mzdy:daň z príjmu;odvod na zdravotné poistenie;odvod na sociálne poistenie
+@t povolanie a pracovná činnosť | Čo je hlavnou činnosťou povolania {}? | Ktoré povolanie má túto hlavnú činnosť: {}?
+geodet=meria pozemky;statik=počíta pevnosť stavieb;logistik=plánuje dopravu tovaru;optik=vyrába a prispôsobuje okuliare;inštalatér=montuje rozvody vody;pokrývač=kladie strešnú krytinu;klampiar=vyrába odkvapy a plechové diely;tester softvéru=hľadá chyby v programoch;výhybkár=prestavuje koľajové výhybky;dispečer=riadi prevádzku na diaľku;kalkulant=počíta ceny zákaziek;revízny technik=kontroluje bezpečnosť zariadení;personalista=vyberá nových zamestnancov;audítor=preveruje účtovníctvo

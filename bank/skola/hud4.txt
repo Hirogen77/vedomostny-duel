@@ -1,0 +1,28 @@
+# Orchester a zbory
+@s | Kto alebo čo patrí k telesu {}? | Ku ktorému telesu patrí {}? | Čo NEPATRÍ k telesu {}?
+symfonický orchester:husle a violy;hoboj;fagot;tympany;harfa;lesný roh
+ľudová cimbalová hudba:cimbal;primáš;kontráš;ľudová basa
+dychová hudba:tuba;krídlovka;veľký bubon s činelami;barytón;tenorový roh
+rocková kapela:elektrická gitara;basgitara;bicia súprava;spevák s mikrofónom;syntetizátor
+@t ľudský hlas a jeho opis | Čo je {}? | Ktorý hlas je {}?
+soprán=vysoký ženský hlas;alt=nízky ženský hlas;tenor=vysoký mužský hlas;bas=najnižší mužský hlas;barytón=stredný mužský hlas;mezzosoprán=stredný ženský hlas
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+komorná hudba=hudba pre malý počet hráčov;duo=dvaja hráči;trio=traja hráči;kvarteto=štyria hráči;kvinteto=piati hráči;sláčikové kvarteto=dvoje huslí, viola a violončelo;primáš=vedúci ľudovej hudby;koncertný majster=prvý huslista orchestra;partitúra=noty, podľa ktorých diriguje dirigent;taktovka=palička dirigenta;akordy=súzvuk aspoň troch tónov;dvojhlas=dva rôzne hlasy naraz;a cappella=spev bez nástrojov;forma AB=dve rozdielne časti;forma ABA=prvá časť sa na konci vráti;rondo=hlavná téma sa stále vracia;variácie=obmeny jednej témy
+# Hudba okolo nás
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Wolfgang Amadeus Mozart=operou Čarovná flauta;Ludwig van Beethoven=symfóniou Osudová;Johann Sebastian Bach=Toccatou a fúgou d mol;Joseph Haydn=symfóniou S úderom kotlov;Franz Schubert=piesňou Pstruh;Fryderyk Chopin=klavírnymi mazúrkami;Antonín Dvořák=Novosvetskou symfóniou;Edvard Grieg=suitou Peer Gynt;Modest Musorgskij=Obrázkami z výstavy;Nikolaj Rimskij-Korsakov=Letom čmeliaka;Ján Levoslav Bella=operou Kováč Wieland;Eugen Suchoň=cyklom Obrázky zo Slovenska;Dežo Ursiny=rockovou hudbou;Meky Žbirka=piesňou Atlantída;Karol Duchoň=piesňou V dolinách
+@t folklórny tanec alebo región a znak | Čo je typické pre {}? | Pre čo je typické: {}?
+odzemok=mužský tanec so skokmi a drepmi;čardáš=párový tanec z pomalého do rýchleho;karička=dievčenský kruhový tanec;verbunk=tanec regrútov;valaška=pastierska sekerka v tanci;Detva=folklórne slávnosti pod Poľanou;Východná=najstarší celoslovenský folklórny festival;Terchová=terchovská muzika;Lúčnica=umelecký súbor z Bratislavy;SĽUK=Slovenský ľudový umelecký kolektív
+# Tvorivosť a zvuk
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+hudobný nástroj z odpadu:fľaša s ryžou ako hrkálka;hrniec ako bubon;gumičky na škatuli;poháre s vodou;kľúče na šnúrke
+elektronický zdroj hudby:syntetizátor;rádio;mobilný telefón;hudobný program v počítači;gramofón
+zvuk prírody:spev slávika;šum lesa;žblnkot potoka;hukot vetra;cvrčanie cvrčkov
+zvuk mesta:klaksón auta;zvonenie električky;hluk stavby;hlásenie na stanici
+@s | Čo patrí {}? | Kam patrí {}? | -
+k hygiene hlasu:rozospievanie pred spevom;šetrenie hlasu pri chorobe;pitie vlažných nápojov;pravidelné dýchanie
+k poškodzovaniu hlasu:krik na štadióne;fajčenie;spev pri zápale hrdla;hlasné rozprávanie v zime
+@s | Čo patrí k umeniu, ktorým je {}? | Kam patrí {}? | -
+opera:Krútňava;Rusalka;ária;orchester v jame a spievané dialógy
+balet:Labutie jazero;baletné špičky;choreograf;Luskáčik
+muzikál:Mačky;Na skle maľované;Cyrano z predmestia

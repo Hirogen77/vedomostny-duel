@@ -1,0 +1,40 @@
+# Sloboda a Exodus
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+exodus=východ Izraelitov z Egypta;sloboda=schopnosť rozhodnúť sa pre dobro;otroctvo hriechu=stav, keď človeka ovláda zlo;Desatoro=pravidlá slobody dané na Sinaji;autonómna morálka=konám dobro z vlastného presvedčenia;heteronómna morálka=konám podľa príkazu zvonka;závislosť=strata slobody voči látke alebo činnosti;svedomie=súd rozumu o dobre a zle;zodpovednosť=odpovedám za následky rozhodnutia;anarchia=odmietanie každej autority;hierarchia=usporiadanie podľa úloh a stupňov;pokánie=obrátenie a náprava života;rozhrešenie=slová, ktorými kňaz odpúšťa hriechy;sekta=skupina pod kontrolou vodcu, odtrhnutá od spoločnosti;zjavené náboženstvo=náboženstvo, v ktorom sa Boh sám dáva poznať;blahoslavenstvá=Ježišove výroky o ceste k šťastiu
+@t egyptská rana alebo udalosť a opis | Čo sa stalo pri udalosti: {}? | Ktorá udalosť Exodu je to: {}?
+prvá rana=voda sa zmenila na krv;druhá rana=krajinu zaplavili žaby;deviata rana=nastala trojdňová tma;desiata rana=zomreli prvorodení;prechod cez more=vody sa rozostúpili;zlaté teľa=ľud si urobil modlu;medený had=uzdravil uštipnutých;dobytie Jericha=hradby padli za zvuku trúb;smrť Mojžiša=uvidel zasľúbenú zem z hory Nebo;Jozue=priviedol ľud do zasľúbenej zeme
+@s | Čo človeka {}? | Čo spôsobuje: {}? | -
+oslobodzuje:odpustenie;pravda;modlitba;zodpovedné rozhodnutie;láska k blížnemu;priznanie viny
+zotročuje:drogy;hazard;nenávisť;túžba po peniazoch za každú cenu;klamstvo;slepé napodobňovanie iných
+# Vina a odpustenie
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+sviatostná forma pokánia:osobná spoveď;rozhrešenie od kňaza;vykonanie uloženého pokánia
+mimosviatostná forma pokánia:pôst;almužna;modlitba;zmierenie s blížnym;skutky lásky
+ospravedlňovanie zla:všetci to robia;nikto ma nevidel;on si začal;bola to len maličkosť;bol som unavený
+prejav odpustenia:podám ruku;prestanem sa mstiť;modlím sa za toho, kto mi ublížil;nehovorím o krivde stále dookola
+@t biblická osoba a jej rozhodnutie | Ako sa rozhodol alebo rozhodla {}? | Kto z Biblie sa rozhodol takto: {}?
+Mária=prijala Božiu vôľu;Peter=oplakal zapretie Ježiša;Judáš=zradil za peniaze;Pilát=umyl si ruky, hoci vedel o nevine;Zachej=rozdal polovicu majetku;bohatý mladík=odišiel smutný, lebo mal veľký majetok;Samaritán=zastavil sa pri zranenom;Jozef Egyptský=odpustil bratom;Lótova žena=obzrela sa späť;lotor po pravici=poprosil Ježiša o milosť;Jonáš=utekal pred Bohom;Rút=zostala verná svokre
+# Svetové náboženstvá
+@s | Čo patrí k náboženstvu: {}? | Ku ktorému náboženstvu patrí {}? | Čo NEPATRÍ k náboženstvu: {}?
+judaizmus:Tóra;synagóga;šabat;Múr nárekov;rabín;košer jedlo;chanuka
+islam:Korán;Mohamed;Mekka;ramadán;mešita;Alah;imám
+hinduizmus:kasty;Višnu;rieka Ganga;posvätná krava;Védy;Šiva
+budhizmus:nirvána;osemdielna cesta;dalajláma;meditácia mnícha;Siddhártha Gautama;stúpa
+kresťanstvo:Ježiš Kristus;krst;Eucharistia;Nový zákon;pápež;Veľká noc
+@t náboženstvo a počet alebo vznik | Čo platí o náboženstve {}? | O ktorom náboženstve platí: {}?
+kresťanstvo=má najviac veriacich na svete;islam=vzniklo v 7. storočí v Arábii;judaizmus=najstaršie náboženstvo viery v jedného Boha;budhizmus=vzniklo v Indii v 6. až 5. storočí pred n. l.;hinduizmus=najviac vyznávačov má v Indii
+# Cirkev na Slovensku
+@t diecéza alebo eparchia a jej sídlo | V ktorom meste sídli {}? | -
+Bratislavská arcidiecéza=Bratislava;Trnavská arcidiecéza=Trnava;Nitrianska diecéza=Nitra;Banskobystrická diecéza=Banská Bystrica;Žilinská diecéza=Žilina;Košická arcidiecéza=Košice;Spišská diecéza=Spišská Kapitula;Rožňavská diecéza=Rožňava;Prešovská archieparchia=Prešov
+@t cirkevný úrad a jeho úloha | Kto je {}? | Ako sa volá {}?
+pápež=najvyšší predstaviteľ Katolíckej cirkvi;kardinál=volí pápeža v konkláve;biskup=vedie diecézu;arcibiskup=stojí na čele arcidiecézy;farár=vedie farnosť;kaplán=pomáha farárovi;diakon=prvý stupeň posvätného stavu;nuncius=veľvyslanec pápeža;opát=predstavený kláštora;katechéta=učí náboženstvo;dekan=vedie viac farností v dekanáte;laik=pokrstený, ktorý nie je kňaz ani rehoľník
+@t mariánske alebo pútnické miesto a známosť | Čím je známe pútnické miesto {}? | Ktoré pútnické miesto je známe týmto: {}?
+Šaštín=bazilikou Sedembolestnej Panny Márie;Levoča=Mariánskou horou;Lurdy=zjavením svätej Bernadete vo Francúzsku;Fatima=zjavením trom deťom v Portugalsku;Santiago de Compostela=hrobom svätého Jakuba;Rím=hrobmi Petra a Pavla;Jeruzalem=Božím hrobom;Nitra=najstarším biskupstvom u nás;Marianka=najstarším pútnickým miestom na Slovensku;Litmanová=gréckokatolíckou horou Zvir
+# Blahoslavenstvá
+@t začiatok blahoslavenstva a prisľúbenie | Čo je prisľúbené v blahoslavenstve: Blahoslavení {} …? | Komu je v blahoslavenstvách prisľúbené: {}?
+chudobní v duchu=lebo ich je nebeské kráľovstvo;plačúci=lebo oni budú potešení;tichí=lebo oni budú dedičmi zeme;lační a smädní po spravodlivosti=lebo oni budú nasýtení;milosrdní=lebo oni dosiahnu milosrdenstvo;čistého srdca=lebo oni uvidia Boha;tí, čo šíria pokoj=lebo ich budú volať Božími synmi
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+služobná autorita:rodič, ktorý sa obetuje;kňaz medzi chorými;učiteľ, ktorý povzbudzuje;tréner, ktorý ide príkladom
+zneužitá autorita:diktátor;šéf, ktorý ponižuje;vodca sekty;starší žiak, ktorý vydiera
+angažovanosť v Cirkvi:spev v zbore;miništrovanie;vedenie detského stretka;zbierka Dobrá novina;upratovanie kostola
+angažovanosť v obci:dobrovoľný hasič;výsadba stromov v parku;účasť vo voľbách;pomoc v knižnici

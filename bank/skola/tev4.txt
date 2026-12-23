@@ -1,0 +1,43 @@
+# Pohyb a zdravie
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+správne držanie tela:brada mierne pri krku;plecia dole a vzad;zatiahnuté brucho;vystretý chrbát
+chybné držanie tela:guľatý chrbát;odstávajúce lopatky;hlava v predklone;vystrčené brucho
+prejav únavy:zrýchlené dýchanie;červená tvár;zakopávanie;silné potenie;strata sústredenia
+prejav dobrej kondície:rýchle upokojenie pulzu;ľahké vybehnutie schodov;chuť hýbať sa;dobrý spánok
+@t úraz pri športe a prvá pomoc | Čo urobíme, keď nastane {}? | Pri akom úraze pomôže: {}?
+vyvrtnutý členok=pokoj, chladenie, stiahnutie a noha hore;zlomenina ruky=znehybníme ju a zavoláme lekára;tržná rana=pritlačíme sterilný obväz;bezvedomie s dýchaním=stabilizovaná poloha;omrznuté prsty=pomaly ich zohrejeme, netrieme snehom;kŕč v lýtku=sval natiahneme a jemne vymasírujeme;úder do hlavy s vracaním=voláme 155;prehriatie=presun do tieňa a ochladzovanie
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+energia=získavame ju z jedla;kalória=jednotka energie v potrave;bielkoviny=stavebný materiál svalov;sacharidy=rýchly zdroj energie;obezita=chorobná nadváha;tep v pokoji=meriame ho ráno po zobudení;rozcvičenie=zníži riziko zranenia;kompenzačné cvičenie=vyrovnáva jednostrannú záťaž;koordinácia=súhra pohybov;reakcia=rýchla odpoveď na signál;kondícia=celková telesná pripravenosť;doping=zakázané látky na zvýšenie výkonu;olympionik=účastník olympijských hier;reprezentant=športovec, ktorý súťaží za svoj štát;rekord=doteraz najlepší výkon;diskvalifikácia=vylúčenie zo súťaže;handicapovaný športovec=súťaží aj s postihnutím;paralympiáda=hry športovcov s postihnutím
+# Hry a taktika
+@s | Ktorá činnosť patrí k {}? | K čomu v športovej hre patrí {}? | Ktorá činnosť NEPATRÍ k {}?
+útoku:streľba na bránku;prihrávka dopredu;uvoľnenie sa s loptou;nájazd na kôš
+obrane:bránenie súpera;blokovanie strely;zachytenie prihrávky súpera;stavanie múra pri priamom kope
+úlohe rozhodcu:ukázanie žltej karty;písknutie faulu;uznanie gólu;meranie času prerušenia
+úlohe trénera:striedanie hráčov;rada počas prestávky;príprava tréningu;výber zostavy
+@t šport a začiatok alebo spôsob hry | Ako sa začína alebo pokračuje hra v športe {}? | V ktorom športe sa robí: {}?
+futbal=výkop zo stredu ihriska;basketbal=rozskok;volejbal=podanie spoza zadnej čiary;ľadový hokej=vhadzovanie puku;tenis=servis do protiľahlého poľa;stolný tenis=loptička sa pri podaní odrazí na oboch stranách stola;šach=prvý ťahá biely
+# Olympijské hry
+@s | Čo patrí k {}? | K čomu patrí {}? | Čo NEPATRÍ k {}?
+antickým hrám:Olympia;Zeus;vavrínový alebo olivový veniec;preteky vozov;súťažili len muži
+novovekým hrám:Pierre de Coubertin;Atény 1896;olympijská vlajka s kruhmi;zlatá medaila;zimné hry v Chamonix
+@q
+Koľko kruhov je na olympijskej vlajke?|5|4|6|7
+Čo znamenajú olympijské kruhy?|spojenie svetadielov|päť medailí|päť športov|päť víťazov
+Aké je olympijské heslo?|Rýchlejšie, vyššie, silnejšie, spoločne|Jeden za všetkých|Víťaz berie všetko|Hrajme sa
+Kde sa zapaľuje olympijský oheň?|v gréckej Olympii|v Paríži|v Ríme|v New Yorku
+Po koľkých rokoch sa konajú letné olympijské hry?|po štyroch|po dvoch|po piatich|každý rok
+Ktorú medailu získa druhý v poradí?|striebornú|bronzovú|zlatú|drevenú
+Ktorú medailu získa tretí v poradí?|bronzovú|striebornú|zlatú|platinovú
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Petra Vlhová=zlatom v slalome v Pekingu 2022;Peter Sagan=tromi titulmi majstra sveta v cestnej cyklistike;Anastasia Kuzminová=tromi zlatými v biatlone;Matej Tóth=zlatom v chôdzi na 50 km v Riu 2016;Michal Martikán=zlatom v kanoistike v Atlante 1996;Elena Kaliská=dvoma zlatými v kajaku;Pavol a Peter Hochschornerovci=tromi zlatými v deblkanoe;Marek Hamšík=futbalom v Neapole;Zuzana Rehák Štefečeková=zlatom v trape v Tokiu;Dominika Cibulková=finále Australian Open;Henrieta Farkašová=paralympijským lyžovaním;Jozef Gönci=olympijskou medailou v streľbe;Zdeno Chára=ako vysoký hokejový obranca z Bostonu;Ondrej Nepela=zlatom v krasokorčuľovaní 1972
+# Plávanie, turistika, korčule
+@s | Čo je pri kúpaní {}? | Aké je pri kúpaní správanie: {}? | -
+správne:pred vstupom sa osprchujem;plávam len tam, kde je plavčík;po jedle počkám;keď mi je zima, vyjdem von
+nebezpečné:skočím do neznámej vody;zatláčam kamaráta pod hladinu;plávam počas búrky;behám po mokrom okraji bazéna
+@t plavecký spôsob a opis | Ako sa pláva {}? | Ktorý plavecký spôsob je to: {}?
+kraul=na bruchu striedavo rukami, najrýchlejší;prsia=žabie nohy a oblúk rukami;znak=na chrbte striedavo rukami;motýlik=obe ruky naraz nad vodou a vlnenie tela
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+správanie v horách:idem po značke;oznámim, kam idem;pri búrke zostupujem;pozdravím turistov;beriem si mapu
+značka alebo číslo pomoci:112;18 300 Horská záchranná služba;155 záchranka
+cvičenie na náradí:rovnovážna chôdza na lavičke;lezenie po rebrinách;preskok debny;vis na hrazde
+cvičenie s náčiním:hádzanie obruče;preskoky švihadla;krúženie stuhou;cviky s fitloptou

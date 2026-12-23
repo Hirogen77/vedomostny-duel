@@ -1,0 +1,42 @@
+# Pravda a klamstvo
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+pravdivosť:priznám svoju chybu;opravím nepresnú správu;svedčím na súde podľa skutočnosti;splním, čo som sľúbil;poviem svoj skutočný vek
+ohováranie:rozprávam o skutočnej chybe človeka bez dôvodu;prezradím susedovu hanbu;riešim cudzie hriechy pri káve;vynášam rodinné spory von
+osočovanie:vymyslím si, že spolužiak kradne;falošne obviním učiteľa;šírim lož o susede;napíšem o niekom nepravdu na internet
+zachovanie tajomstva:kňaz nevyzradí spoveď;lekár mlčí o diagnóze;advokát chráni klienta;kamarátovo trápenie si nechám pre seba
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+8. Božie prikázanie=Nebudeš krivo svedčiť proti svojmu blížnemu;klamstvo=vedomé hovorenie nepravdy;krivá prísaha=lož potvrdená prísahou;spovedné tajomstvo=úplná mlčanlivosť kňaza o spovedi;pretvárka=predstieranie, že som iný;lichotenie=neúprimné chválenie;mýtus=starobylý príbeh o bohoch a vzniku sveta;inšpirácia Písma=Boh viedol pisateľov Biblie;prvotný hriech=neposlušnosť prvých ľudí voči Bohu;mravný zákon=poznanie dobra a zla vpísané v srdci;sociálny hriech=nespravodlivosť zakorenená v spoločnosti;zlaté pravidlo=čo chcete, aby ľudia robili vám, robte aj vy im
+# Stvorenie a pád
+@s | Ktorý výrok patrí k téme: {}? | K čomu patrí výrok alebo pojem: {}? | -
+biblický pohľad na stvorenie:Na počiatku stvoril Boh nebo a zem;človek je Boží obraz;všetko bolo veľmi dobré;siedmy deň odpočinku
+vedecký pohľad na vznik sveta:teória veľkého tresku;vývoj druhov;vek vesmíru 13,8 miliardy rokov;skúmanie skamenelín
+staroveké mýty:Enuma eliš;boj bohov Marduka a Tiamat;Epos o Gilgamešovi;zem na chrbte korytnačky
+@t osoba alebo vec z príbehu a význam | Aký význam má v príbehu o páde človeka {}? | Čo má v príbehu o páde človeka tento význam: {}?
+strom poznania dobra a zla=hranica, ktorú človek nemal prekročiť;had=obraz pokušiteľa;zakázané ovocie=znak neposlušnosti;skrývanie sa=prejav viny a hanby;vyhnanie z raja=strata blízkosti s Bohom;oblečenie z koží=Božia starostlivosť aj po hriechu;Adam=meno znamená človek zo zeme;Eva=meno znamená matka žijúcich;cherubíni s mečom=strážia cestu k stromu života
+@t biblická postava a príbeh | Čo platí o osobe {}? | O ktorej osobe platí: {}?
+Kain=zavraždil brata zo závisti;Ábel=pastier, ktorého obetu Boh prijal;Jakub=vydával sa za svojho brata;Ezau=lovec, ktorý prišiel o požehnanie;Lában=oklamal Jakuba pri svadbe;Ráchel=milovaná žena Jakuba;Lea=prvá žena Jakuba;Noe=spravodlivý v skazenom svete;Set=tretí syn Adama a Evy;Izák=oklamaný slepý otec
+# Proroci a Ježiš učiteľ
+@s | Čo sa týka proroka: {}? | Ktorého proroka sa týka: {}? | Čo sa NETÝKA proroka: {}?
+Izaiáš:žeravý uhlík na perách;Tu som, mňa pošli;proroctvo o Emanuelovi;pieseň o trpiacom služobníkovi
+Ezechiel:videnie údolia suchých kostí;zjedol zvitok;pôsobil v babylonskom zajatí;nové srdce namiesto kamenného
+Jeremiáš:hlinený džbán;Som ešte mladý, neviem hovoriť;plač nad Jeruzalemom;hodili ho do cisterny
+Jonáš:útek loďou do Taršiša;veľká ryba;kázanie v Ninive;ricínový ker
+Eliáš:oheň na hore Karmel;kŕmili ho havrany;ohnivý voz;vánok na hore Horeb
+@t Ježišov výrok a pokračovanie | Ako pokračuje Ježišov výrok: {} …? | -
+Vaše áno nech je áno=a vaše nie nech je nie;Ja som cesta=pravda a život;Blahoslavení chudobní v duchu=lebo ich je nebeské kráľovstvo;Milujte svojich nepriateľov=a modlite sa za tých, čo vás prenasledujú;Kto je z vás bez hriechu=nech prvý hodí kameň;Dávajte cisárovi, čo je cisárovo=a Bohu, čo je Božie;Proste a dostanete=hľadajte a nájdete;Ja som svetlo sveta=kto mňa nasleduje, nebude chodiť v tmách;Nesúďte=aby ste neboli súdení;Pravda vás=oslobodí
+# Apoštoli
+@s | Čo sa týka apoštola alebo mučeníka: {}? | Koho sa týka: {}? | Čo sa NETÝKA osoby: {}?
+Peter:trikrát zaprel Ježiša;pôvodne sa volal Šimon;rybár z Kafarnauma;ukrižovali ho dolu hlavou;dostal kľúče od nebeského kráľovstva
+Pavol:prenasledoval kresťanov;obrátil sa pri Damasku;tri misijné cesty;pochádzal z Tarzu;napísal list Korinťanom
+Štefan:prvý kresťanský mučeník;ukameňovali ho;patril medzi siedmich diakonov;modlil sa za svojich vrahov
+Judáš:zradil Ježiša za 30 strieborných;spravoval spoločnú pokladnicu;bozkom označil Ježiša;vrátil peniaze veľkňazom
+Tomáš:neveril, kým nevidel rany;povedal Pán môj a Boh môj;podľa tradície kázal v Indii
+@t dar Ducha Svätého alebo pojem birmovania a význam | Čo znamená pri birmovaní {}? | Čo má pri birmovaní tento význam: {}?
+krizma=posvätený olej;birmovný rodič=svedok a sprievodca vo viere;biskup=riadny vysluhovateľ;dar múdrosti=vidieť svet Božími očami;dar rady=vedieť sa správne rozhodnúť;dar sily=vytrvať v dobrom aj v ťažkostiach;bázeň voči Bohu=úcta, aby som neurazil Boha;birmovné meno=meno svätca ako vzoru
+# Skutky lásky
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+skutok telesného milosrdenstva:hladných nasýtiť;smädných napojiť;nahých zaodiať;pocestných prichýliť;chorých navštevovať;väzňov navštevovať;mŕtvych pochovávať
+skutok duchovného milosrdenstva:hriešnikov napomínať;nevedomých poúčať;pochybujúcim dobre radiť;zarmútených tešiť;krivdu trpezlivo znášať;ubližujúcim odpúšťať;za živých a mŕtvych sa modliť
+kardinálna čnosť:rozvážnosť;spravodlivosť;mravná sila;miernosť
+teologálna čnosť:viera;nádej;láska
+hlavný hriech:pýcha;lakomstvo;smilstvo;závisť;obžerstvo;hnev;lenivosť

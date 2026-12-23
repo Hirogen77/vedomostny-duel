@@ -1,0 +1,43 @@
+# Pozdrav, prosba, poďakovanie
+@s | Čo povieme, keď ide o: {}? | Na čo slúžia slová: {}? | Čo NEPOVIEME, keď ide o: {}?
+pozdrav:Dobrý deň;Dobré ráno;Ahoj;Dobrý večer;Dovidenia;Dobrú noc
+prosbu:Prosím si vodu;Mohol by si mi pomôcť?;Požičiaš mi pero?;Smiem si prisadnúť?;Podáš mi, prosím, knihu?;Môžem sa hrať s vami?
+poďakovanie:Ďakujem;Ďakujem za pomoc;Vďaka, potešil si ma;Ďakujem, bolo to dobré;Som ti vďačný;Ďakujem za darček
+ospravedlnenie:Prepáč, nechcel som;Mrzí ma to;Prepáčte, že meškám;Bola to moja chyba;Ospravedlňujem sa;Prepáč, že som kričal
+blahoželanie:Všetko najlepšie;Gratulujem k víťazstvu;Veselé Vianoce;Šťastný nový rok;Všetko dobré k meninám;Blahoželám ti
+# Ja a druhí ľudia
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+dobré vlastnosti:usilovný;láskavý;odvážny;čestný;trpezlivý;štedrý;poslušný
+zlé vlastnosti:lenivý;lakomý;pyšný;závistlivý;hrubý;klamár;zlomyseľný
+vzhľad človeka:hnedé vlasy;modré oči;vysoká postava;pehy na nose;krátke vlasy;okrúhla tvár
+čo viem alebo rád robím:kreslenie;bicyklovanie;spev;čítanie;plávanie;skladanie puzzle
+@t slovo a jeho opak | Čo je opakom vlastnosti „{}“? | -
+usilovný=lenivý;štedrý=lakomý;odvážny=bojazlivý;pravdovravný=klamár;veselý=smutný;trpezlivý=netrpezlivý;poriadny=neporiadny;skromný=pyšný;zdvorilý=nezdvorilý;pokojný=hádavý
+# Pravidlá v triede
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+správne správanie v triede:prihlásim sa, keď chcem hovoriť;odložím si veci;počúvam pani učiteľku;pomôžem spolužiakovi;hodím papier do koša;počkám, kým som na rade;požičiam farbičky
+nesprávne správanie v triede:skáčem do reči;beriem cudzie veci;behám po laviciach;posmievam sa;čarbem po stole;kričím na hodine;strkám sa v rade
+správne správanie doma:upracem si izbu;pomôžem prestrieť stôl;poviem, kam idem;zaželám rodičom dobrú noc;polejem kvety;podelím sa so sestrou o koláč
+nebezpečné správanie:hrám sa so zápalkami;vbehnem na cestu;otvorím cudziemu dvere;strkám prsty do zásuvky;vykláňam sa z okna;idem niekam s neznámym človekom
+# Rodina
+@t člen rodiny a kto to je | Kto je {}? | Ako voláme člena rodiny: {}?
+starý otec=otec mojej mamy;teta=sestra môjho otca;strýko=brat mojej mamy;sesternica=dcéra mojej tety;brat=syn mojich rodičov;sestra=dcéra mojich rodičov;bratranec=syn mojej tety;prababka=mama mojej babky
+@s | Kto patrí medzi ľudí {}? | Kam zaradíme: {}? | Kto NEPATRÍ medzi ľudí {}?
+v rodine:mama;otec;babka;dedko;brat;sestra
+v škole:pani učiteľka;spolužiak;pani riaditeľka;školník;pani vychovávateľka;pani kuchárka v jedálni
+v obchode:predavačka;pokladník;zákazník;skladník
+v nemocnici:lekár;zdravotná sestra;pacient;sanitár
+@q
+Kto má v rodine pomáhať?|všetci|len mama|len otec|nikto
+Čo potrebuje každé dieťa najviac?|lásku a bezpečie|nový telefón|veľa sladkostí|drahé hračky
+Komu povieme, keď nás niečo trápi?|rodičom alebo pani učiteľke|nikomu|neznámemu na ulici|bábike
+Čo je úcta?|správame sa k druhému pekne a vážime si ho|bojíme sa druhého|smejeme sa z druhého|nevšímame si nikoho
+Čo je sebaovládanie?|nahnevám sa, ale nikoho neudriem|robím všetko, čo ma napadne|kričím najhlasnejšie|bijem sa
+Čo urobíš, keď niekomu nechtiac šliapneš na nohu?|ospravedlním sa|zasmejem sa|utečiem|šliapnem ešte raz
+Čo urobíš, keď nájdeš cudziu hračku?|odovzdám ju pani učiteľke|nechám si ju|rozbijem ju|schovám ju
+# Čo cítim
+@s | Kedy cítime {}? | Čo asi cítime, keď sa stane toto: {}? | Kedy zvyčajne NECÍTIME {}?
+radosť:dostanem darček;príde kamarát;vyhráme zápas;ideme na výlet;pochváli ma učiteľka;narodí sa bábätko
+smútok:ochorie mi psík;rozbije sa mi hračka;kamarát sa odsťahuje;prehrám súťaž;babka je v nemocnici;nikto sa so mnou nehrá
+strach:som sám v tme;hrmí a blýska sa;vrčí na mňa veľký pes;stratím sa v obchode;prisnil sa mi zlý sen;stojím na okraji skaly
+hnev:niekto mi zoberie loptu;brat mi počarbe výkres;niekto sa mi vysmieva;spolužiak ma sotí;sestra mi zničí stavbu z kociek

@@ -1,0 +1,45 @@
+# Bezpečnosť a materiály
+@s | Čo patrí medzi {}? | Medzi aké materiály patrí {}? | Čo NEPATRÍ medzi {}?
+prírodné materiály:gaštan;šiška;list;kamienok;kôra;mušľa;hlina
+technické materiály:papier;kartón;drôt;textil;polystyrén;plastová fólia
+odpad vhodný na tvorenie:prázdny téglik od jogurtu;rolka od toaletného papiera;škatuľka od zápaliek;vrchnák z fľaše;stará ponožka
+potraviny:múka;maslo;jablko;syr;vajce
+@t nástroj a použitie | Na čo používame {}? | Čím robíme toto: {}?
+nožnice=strihanie papiera a látky;ihla=šitie;kliešte=štikanie a ohýbanie drôtu;lepidlo=spájanie papiera;pravítko=meranie dĺžky;šablóna=obkresľovanie tvaru;kladivo=zatĺkanie klincov;náprstok=ochrana prsta pri šití;dierovač=robenie otvorov do papiera;zošívačka=spájanie listov sponkou;krajčírsky meter=meranie obvodu pásu;nožík na papier=rezanie kartónu pod dozorom
+@s | Ako pracujeme {}? | Aká je takáto práca: {}? | -
+bezpečne:nožnice podávam rúčkou dopredu;po práci upracem stôl;nosím pracovnú zásteru;ostrý predmet odložím do puzdra;poranenie ihneď hlásim
+nebezpečne:behám s ihlou v ruke;skúšam ostrie prstom;strihám smerom k tvári;nechám ihlu na stoličke;dotýkam sa zástrčky mokrou rukou
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+papier=vyrába sa z dreva a starého papiera;origami=skladanie z papiera bez strihania;koláž=lepenie rôznych kúskov;kartón=hrubý tuhý papier;textil=látky z vlákien;predný steh=ihla ide hore a dole dopredu;zadný steh=pevný steh, vracia sa späť;recyklácia=nové použitie odpadu;druhotná surovina=odpad, ktorý sa dá znova spracovať;visačka na odeve=hovorí, ako prať a žehliť;vystrihovačka=model, ktorý vystrihneme a zlepíme;celulóza=vláknina na výrobu papiera
+# Doprava a bicykel
+@s | Čo patrí k {}? | K čomu patrí {}? | Čo NEPATRÍ k {}?
+cestnej doprave:autobus;nákladné auto;kamión;trolejbus
+koľajovej doprave:vlak;električka;metro;zubačka
+vodnej doprave:loď;trajekt;kompa;ponorka
+leteckej doprave:lietadlo;vrtuľník;vzducholoď;balón
+zdvíhaniu bremien:žeriav;výťah;kladka;vysokozdvižný vozík
+@t časť bicykla a účel | Na čo slúži na bicykli {}? | Ktorá časť bicykla slúži na toto: {}?
+brzda=spomalenie a zastavenie;zvonček=upozornenie chodcov;reťaz=prenáša silu na zadné koleso;pedále=šliapanie nohami;riadidlá=zmena smeru;predné svetlo=osvetlenie cesty;zadné červené svetlo=aby nás videli zozadu;odrazky=odrážajú svetlo áut;sedlo=sedenie;blatník=ochrana pred striekajúcou vodou;pneumatika=pruženie a priľnavosť;pumpa=hustenie kolies;rám=drží bicykel pokope
+# Kuchyňa a jedlo
+@s | Čo patrí v kuchyni medzi {}? | Medzi čo v kuchyni patrí {}? | Čo NEPATRÍ medzi {}?
+elektrické spotrebiče:mixér;chladnička;rýchlovarná kanvica;mikrovlnná rúra;hriankovač
+riad na varenie:hrniec;panvica;pekáč;tlakový hrniec
+príbor:vidlička;nôž;lyžica;lyžička
+náradie na prípravu:strúhadlo;varecha;doska na krájanie;metlička;cedidlo
+@s | Kde skladujeme {}? | Čo z hľadiska skladovania potrebuje {}? | -
+v chladničke:mlieko;jogurt;šunka;maslo
+v mrazničke:zmrzlina;mrazený hrášok;rybie filé
+v suchej komore:múka;cukor;cestoviny;ryža
+v chladnej tmavej pivnici:zemiaky;cibuľa;zavárané uhorky
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+správne stolovanie:prestriem si obrúsok;jem so zatvorenými ústami;poprosím o podanie soli;počkám, kým začnú všetci;poďakujem za jedlo
+nesprávne stolovanie:mľaskám;hrám sa s mobilom;rozprávam s plnými ústami;opieram lakte a hojdám sa;oblizujem nôž
+hygiena pri varení:umyjem si ruky;zopnem si vlasy;umyjem zeleninu;použijem čistú dosku;oddelím surové mäso
+# Ľudové tradície
+@s | Čo patrí k {}? | K čomu z ľudových zvykov patrí {}? | Čo NEPATRÍ k {}?
+Veľkej noci:kraslice;korbáč;baránok;oblievačka
+Vianociam:betlehem;oplátky s medom;koledovanie;vianočná ikebana
+fašiangom:masky;šišky;sprievod s medveďom;pochovávanie basy
+dožinkám:veniec z obilia;kosci;posledný snop
+@t remeselník a výrobok | Čo vyrába {}? | Ktorý remeselník vyrába toto: {}?
+hrnčiar=misky z hliny;drotár=ozdoby z drôtu;tkáč=plátno na krosnách;košikár=koše z prútia;kováč=podkovy;stolár=nábytok;medovnikár=zdobené medovníky;čipkárka=paličkovanú čipku;výšivkárka=vyšívané obrusy;debnár=sudy;garbiar=spracované kože;mlynár=múku;krajčír=šaty;obuvník=topánky;včelár=med

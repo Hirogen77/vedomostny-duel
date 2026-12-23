@@ -1,0 +1,65 @@
+# Práca a vynálezy
+@t vynález a jeho prínos | Čo nám umožnil vynález: {}? | Ktorý vynález nám umožnil toto: {}?
+koleso=ľahší prevoz nákladov;žiarovka=svietiť elektrinou;telefón=hovoriť na diaľku;kníhtlač=rýchlo vyrábať veľa kníh;parný stroj=poháňať továrne a vlaky;chladnička=dlhšie uchovať potraviny;práčka=prať bez ručného drhnutia;počítač=rýchlo spracovať údaje;padák=bezpečne zoskočiť z výšky;ďalekohľad=vidieť vzdialené veci;mikroskop=vidieť drobné veci;röntgen=vidieť kosti v tele;internet=spojiť počítače na celom svete;lietadlo=rýchlo cestovať vzduchom
+@s | Kto pracuje najmä s: {}? | S čím pracuje najmä {}? | Kto NEPRACUJE najmä s: {}?
+ľudia a ich potreby:lekár;učiteľ;kaderník;sociálna pracovníčka
+stroje a technika:automechanik;elektrikár;zvárač;programátor robotov
+príroda a zvieratá:lesník;veterinár;záhradník;poľnohospodár
+jedlo:kuchár;pekár;cukrár;mäsiar
+stavebný materiál:murár;tesár;obkladač;pokrývač
+# Technické materiály
+@s | Ktorá vlastnosť patrí materiálu: {}? | Ktorému materiálu patrí vlastnosť: {}? | Ktorá vlastnosť NEPATRÍ materiálu: {}?
+papier:ľahko sa trhá;nasiakne vodou a rozpadne sa;dá sa skladať;vyrába sa z celulózy
+textil:hreje;krčí sa a dá sa žehliť;šije sa ihlou;utká sa z nití
+drevo:má letokruhy;dá sa rezať pílou;pláva na vode;horí v krbe
+sklo:je priehľadné;ľahko sa rozbije;taví sa z piesku;nehorí
+kov:lesne sa;vedie elektrinu;dá sa kuť;hrdzavie, ak je zo železa
+plast:nehnije stovky rokov;dá sa farebne odlievať;je z ropy;je ľahký a nepremokavý
+@s | Ktorý strom alebo rastlina patrí medzi {}? | Medzi aké dreviny patrí {}? | Ktorý NEPATRÍ medzi {}?
+ihličnaté stromy:smrek;borovica;jedľa;smrekovec;tis
+listnaté stromy:dub;lipa;buk;breza;javor;topoľ
+kríky:lieska;šípka;baza čierna;orgován;zlatý dážď
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+krížikový steh=dva prekrížené stehy;stonkový steh=šikmé stehy za sebou, napríklad na stopku kvetu;gombík=zapína odev;spínadlo=zapína odev, napríklad zips alebo patentka;záplata=kúsok látky na diere;strih=papierová predloha na odev;krík=drevina rozvetvená hneď pri zemi;strom=drevina s kmeňom a korunou;preglejka=doska zlepená z tenkých vrstiev dreva;pilník=vyhladzuje hrany;brúsny papier=vyhladzuje drevo;moridlo=farbí drevo;lak=chráni drevo pred vlhkom;zverák=pevne drží materiál;krosná=stroj na tkanie
+# Konštruovanie a elektrina
+@s | Čo patrí v elektrickom obvode medzi {}? | Čím je v elektrickom obvode {}? | -
+zdroj:batéria;akumulátor;zásuvka v stene;dynamo bicykla
+spotrebič:žiarovka;zvonček;motorček;hriankovač
+spájacia a ovládacia časť:vodič;spínač;objímka
+@s | Ktorý zdroj energie je {}? | Aký zdroj energie je {}? | Ktorý zdroj NIE JE {}?
+obnoviteľný:slnko;vietor;tečúca voda;biomasa;teplo zo zeme
+neobnoviteľný:uhlie;ropa;zemný plyn;urán
+@s | Ako sa s elektrinou správame {}? | Aké je správanie s elektrinou: {}? | -
+správne:vypínam svetlo pri odchode;ťahám za zástrčku;poškodený kábel ukážem dospelému;nenabíjam mobil pod vankúšom
+nesprávne:ťahám za kábel;používam fén vo vani;strkám drôt do zásuvky;opravujem zapnutý hriankovač
+@s | Ktoré spojenie na diaľku je {}? | Aké je toto spojenie: {}? | -
+historické:dymové signály;poštový holub;telegraf;posol na koni;bubnovanie správ
+moderné:e-mail;SMS správa;videohovor;mobilný telefón;sociálna sieť
+@t stavba a jej typ konštrukcie alebo účel | Čo je typické pre stavbu {}? | Ktorá stavba má toto: {}?
+most=spája dva brehy;priehrada=zadržiava vodu;maják=svieti lodiam;vysielač=šíri signál;rozhľadňa=umožňuje výhľad;vodojem=zásobuje obec vodou;veterná elektráreň=vrtuľa vyrába elektrinu;silo=uskladňuje obilie;skleník=chráni rastliny pred chladom;tunel=vedie cestu cez horu
+# Pohostenie
+@s | Aké jedlo sa hodí na {}? | Kam sa hodí {}? | Čo sa NEHODÍ na {}?
+kúpalisko v horúčave:melón;zeleninový šalát;voda s citrónom;cestovinový šalát bez majonézy
+narodeninovú oslavu:torta;jednohubky;ovocný punč;pudingový dezert
+celodennú túru:celozrnný sendvič;orechy;sušené ovocie;čaj v termoske
+štedrú večeru:kapustnica;ryba so zemiakovým šalátom;oplátky;bobáľky s makom
+@t krajina a jedlo alebo zvyk pri stole | Čo je typické pre kuchyňu alebo stolovanie: {}? | Kde je typické: {}?
+Slovensko=bryndzové halušky;Taliansko=pizza a cestoviny;Japonsko=sushi a jedenie paličkami;Maďarsko=perkelt;Francúzsko=bageta a syry;Mexiko=tortilla s fazuľou;India=jedenie pravou rukou a karí;Anglicko=čaj o piatej;Grécko=olivy a tzatziki;Česko=svíčková s knedľou;USA=hamburger;Švajčiarsko=syrové fondue;Španielsko=paella;Rakúsko=viedenský rezeň
+@s | Kde na slávnostnom stole leží alebo stojí: {}? | Čo na slávnostnom stole patrí na toto miesto: {}? | -
+nôž:vpravo od taniera, ostrím dnu
+vidlička:vľavo od taniera
+pohár:nad špičkou noža
+dezertná lyžička:nad tanierom
+# Tradície a remeslá
+@s | Ktorý zvyk patrí k dňu: {}? | Ku ktorému dňu patrí zvyk: {}? | Ktorý zvyk NEPATRÍ k dňu: {}?
+Mikuláš:čistenie čižmičiek;darček v čižme;sprievod s čertom a anjelom
+Lucia:biele postavy s pierkom;vymetanie kútov;najdlhšia noc podľa starého kalendára
+Štedrý deň:krájanie jablka;púšťanie orechových škrupiniek so sviečkou;kríž medom na čelo;zlaté prasiatko
+prvý máj:stavanie májov;bozk pod rozkvitnutým stromom;stuhy na vysokom strome
+Kvetná nedeľa:svätenie bahniatok;vynášanie Moreny;letečko s vajíčkami
+@s | Čo patrí k remeslu: {}? | Ku ktorému remeslu patrí {}? | Čo NEPATRÍ k remeslu: {}?
+tkáčstvo:krosná;člnok;útok a osnova;ľan
+hrnčiarstvo:kruh;pec;glazúra;džbán
+výšivkárstvo:plátno napnuté v ráme;krivá ihla;farebné bavlnky;kroj z Detvy
+drotárstvo:drôt;pasca na myši;oplietané hrnce;kliešte
+rezbárstvo:dláto;lipové drevo;črpák;betlehem

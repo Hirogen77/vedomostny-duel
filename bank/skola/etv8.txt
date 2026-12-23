@@ -1,0 +1,33 @@
+# Zdroje etiky
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+etika=náuka o morálke;morálka=súhrn pravidiel o dobre a zle;mravná norma=pravidlo, ako sa správať;svedomie=vnútorný sudca našich činov;hodnota=to, čo považujeme za dôležité;rebríček hodnôt=usporiadanie hodnôt podľa dôležitosti;cnosť=trvalý sklon konať dobro;neresť=trvalý sklon konať zlo;etická dilema=voľba medzi dvoma ťažkými možnosťami;zákon=pravidlo vynútené štátom;profesijná etika=mravné pravidlá povolania;Hippokratova prísaha=mravný záväzok lekárov;eutanázia=usmrtenie chorého na jeho žiadosť;interrupcia=umelé prerušenie tehotenstva;génová manipulácia=zásah do dedičnej informácie;klonovanie=vytvorenie geneticky zhodného jedinca
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+mravné hodnoty:čestnosť;spravodlivosť;láska;pravdovravnosť;vernosť;úcta k životu
+materiálne hodnoty:peniaze;auto;dom;šperky;mobil;pozemok
+životné hodnoty:zdravie;odpočinok;telesná sila;vitalita;čistý vzduch
+kultúrne hodnoty:umenie;literatúra;hudba;veda;ľudové tradície
+@t náboženstvo alebo mysliteľ a etický odkaz | Aký etický odkaz má {}? | Kto alebo čo má tento etický odkaz: {}?
+kresťanstvo=miluj blížneho ako seba samého;judaizmus=Desatoro;islam=pomoc chudobným almužnou;budhizmus=neubližovať živým bytostiam;hinduizmus=dobré skutky ovplyvnia ďalší život;Konfucius=úcta k rodičom a poriadok;Sokrates=poznaj sám seba;Immanuel Kant=konaj tak, aby sa tvoje konanie mohlo stať zákonom pre všetkých;Albert Schweitzer=úcta k životu
+# Život a zdravie
+@s | Čo zdraviu {}? | Ako pôsobí na zdravie: {}? | -
+prospieva:pestrá strava;pravidelný spánok;pohyb;priateľstvá;preventívne prehliadky;otužovanie;oddych bez obrazoviek;očkovanie
+škodí:fajčenie;alkohol;stres bez oddychu;prejedanie;drogy;nedostatok spánku;sedenie celý deň;samoliečba bez lekára
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+etické konanie:lekár povie pacientovi pravdu;novinár si overí správu;firma prizná chybu výrobku;vedec uvedie skutočné výsledky;učiteľ hodnotí spravodlivo;obchodník upozorní na poškodený tovar
+neetické konanie:úradník prijme úplatok;firma vypúšťa jedy do rieky;športovec užíva doping;žiak opíše cudziu prácu;predajca zamlčí poruchu auta;médium zverejní vymyslenú správu
+psychohygiena:rozhovor s priateľom;relaxácia;prechádzka v prírode;rozvrhnutie času;záľuby;dostatok spánku
+rizikové správanie:jazda bez pásu;skok do neznámej vody;experiment s drogou;hladovka kvôli postave;hranie hier celú noc;jazda autom s opitým vodičom
+# Ekonomické hodnoty
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+konzumizmus=nadmerné nakupovanie nepotrebných vecí;solidarita=pomoc silnejších slabším;charita=organizovaná pomoc núdznym;dobrovoľníctvo=práca pre druhých bez mzdy;súkromné vlastníctvo=majetok jednotlivca;verejné vlastníctvo=majetok štátu alebo obce;šetrnosť=rozumné zaobchádzanie s peniazmi;lakomstvo=chorobné hromadenie majetku;márnotratnosť=bezhlavé míňanie;korupcia=zneužitie moci pre vlastný prospech;sociálna nerovnosť=veľké rozdiely v majetku ľudí;spravodlivý obchod=férová odmena pestovateľom z chudobných krajín;reklamácia=uplatnenie nároku pri chybnom tovare;crowdfunding=zbierka peňazí na projekt cez internet;filantrop=bohatý človek, ktorý podporuje dobré veci
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+manipulácia v reklame:zázračné schudnutie za tri dni;herec v lekárskom plášti;posledný kus, objednajte ihneď;bez tohto nebudete obľúbení;cena 9,99 namiesto 10;drobné písmo s podmienkami
+právo spotrebiteľa:reklamovať chybný tovar;dostať doklad o kúpe;vrátiť tovar z e-shopu do 14 dní;poznať zloženie potraviny;vidieť konečnú cenu
+nemateriálna hodnota:priateľstvo;dôvera;voľný čas s rodinou;vzdelanie;dobré svedomie;zdravie
+materiálny statok:oblečenie;bicykel;počítač;nábytok;hodinky;byt
+# Pravda a dobré meno
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+pravda=zhoda výroku so skutočnosťou;lož=vedomé hovorenie nepravdy;milosrdná lož=nepravda povedaná zo súcitu;polopravda=zamlčanie časti skutočnosti;ohováranie=šírenie zlých rečí za chrbtom;osočovanie=vedomé šírenie nepravdy o niekom;dobré meno=povesť čestného človeka;profesijné tajomstvo=mlčanlivosť lekára alebo advokáta;kritické myslenie=overovanie a posudzovanie informácií;argument=dôvod podporujúci tvrdenie;demagógia=získavanie ľudí klamlivými sľubmi;plagiátorstvo=vydávanie cudzieho diela za vlastné;predsudok=úsudok bez poznania veci;hoax=poplašná nepravdivá správa;konšpirácia=príbeh o tajnom sprisahaní bez dôkazov
+@s | Čo pri overovaní správy {}? | Čo spraví s našou istotou o správe: {}? | -
+zvyšuje dôveryhodnosť:uvedený autor;odkaz na výskum;zhoda viacerých nezávislých zdrojov;dátum vydania;vyjadrenie odborníka z odboru;možnosť opravy chýb
+znižuje dôveryhodnosť:chýbajúci autor;krikľavý titulok s výkričníkmi;prosba Rýchlo zdieľaj;upravená fotografia;tvrdenie, že médiá všetko taja;množstvo pravopisných chýb

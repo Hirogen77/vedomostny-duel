@@ -1,0 +1,48 @@
+# Hygiena a oblečenie na cvičenie
+@s | Čo si na telocvik {}? | Čo spravíme na telocviku s vecou: {}? | -
+oblečieme:tričko;tepláky;ponožky;tenisky;krátke nohavice
+dáme dolu:náušnice;hodinky;retiazka;náramok;šál
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+hygiena po cvičení:umyjem si ruky;osprchujem sa;prezlečiem si spotené tričko;osuším sa uterákom
+zdravé jedlo a pitie športovca:voda;jablko;jogurt;celozrnný chlieb;mrkva
+nezdravé jedlo a pitie:cukríky;sladená limonáda;čipsy;hranolčeky;energetický nápoj
+bezpečné správanie v telocvični:počkám na svoj rad;počúvam pokyny;mám zaviazané šnúrky;poviem, keď ma niečo bolí
+nebezpečné správanie v telocvični:žuvačka v ústach;strkanie na lavičke;lezenie na bránku;skákanie zo stojana bez dovolenia
+# Povely a nástupy
+@t povel a pohyb | Čo urobíme na povel „{}“? | Na ktorý povel urobíme toto: {}?
+Pozor=stojíme vzpriamene a nehýbeme sa;Pohov=uvoľníme sa a dáme nohu bokom;Vpravo v bok=otočíme sa doprava;Vľavo v bok=otočíme sa doľava;Čelom vzad=otočíme sa dozadu;Rozchod=voľne sa rozídeme;Nástup=zoradíme sa;Štart=vybehneme;Stop=zastavíme
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+rad=stojíme vedľa seba;zástup=stojíme za sebou;kruh=stojíme dookola;dvojica=dvaja spolu;družstvo=skupina, ktorá súťaží spolu;kapitán=vedúci družstva;rozhodca=dozerá na pravidlá;súper=ten, proti komu hráme;spoluhráč=hráč z môjho družstva;štart=miesto, kde sa začína;cieľ=miesto, kde sa končí;pravidlo=čo v hre smieme a nesmieme;rozcvička=príprava tela na cvičenie;gól=lopta v bránke;remíza=nikto nevyhral;fair play=čestná hra;naháňačka=hra, v ktorej jeden chytá ostatných;fanúšik=povzbudzuje športovcov
+# Pohyby
+@s | Ktorý pohyb robíme najmä {}? | Čím robíme najmä: {}? | Ktorý pohyb NEROBÍME najmä {}?
+nohami:beh;skok;kopnutie do lopty;chôdza po schodoch;poskakovanie na jednej nohe
+rukami:hod loptou;chytanie;tlieskanie;kotúľanie lopty po lavičke;šplhanie po lane
+celým telom:kotúľ;plávanie;prevaľovanie sudov;plazenie
+@s | Ako sa pohybuje pri cvičení na zvieratká {}? | Ktoré zvieratko napodobňujeme pohybom: {}? | -
+žabka:skok z drepu do drepu
+had:plazenie po bruchu
+medveď:chôdza po rukách a nohách
+kačka:chôdza v podrepe
+bocian:stoj na jednej nohe
+klokan:skoky znožmo s rukami pri hrudi
+zajačik:krátke poskoky s rukami ako uši
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+náčinie, s ktorým cvičíme v rukách:lopta;švihadlo;obruč;stuha;krátka tyč;šatka
+náradie, na ktorom cvičíme:lavička;rebriny;debna;žinenka;kladina;preliezka
+zimné športy:lyžovanie;sánkovanie;korčuľovanie na ľade;hokej;bobovanie
+letné športy:plávanie;kúpanie a vodné hry;bicyklovanie;kolobežka;plážový volejbal
+# Hry a športy
+@s | Čo patrí k športu {}? | Ku ktorému športu patrí {}? | Čo NEPATRÍ k športu {}?
+futbal:bránka so sieťou na tráve;kopačky;brankár v rukaviciach;kop do lopty
+hokej:puk;hokejka;ľad;prilba s mriežkou
+plávanie:plavky;bazén;plavecké okuliare;plavecká čiapka
+lyžovanie:svah;lyžiarske palice;vlek;lyžiarky
+tenis:raketa;malá žltá loptička;kurt;podanie cez sieť
+cyklistika:pedále;prilba s otvormi;bicykel;reťaz
+@q
+Ktorá hra sa hrá v kruhu so šatkou?|Vysadla kotka na okno alebo Chodí pešiak|futbal|tenis|hokej
+Prečo sa pred cvičením rozcvičujeme?|aby sme si neublížili|aby sme zaspali|aby sme sa najedli|aby bola zima
+Čo robíme, keď prehráme?|podáme ruku víťazovi|plačeme a kričíme|vezmeme loptu a odídeme|obviníme kamaráta
+Ako správne sedíme?|s rovným chrbtom|zhrbene|s nohami na stole|v predklone k zemi
+Čo pijeme pri športe najradšej?|vodu|kávu|colu|horúcu čokoládu
+Koľko hodín denne by sa dieťa malo hýbať?|aspoň jednu|žiadnu|päť minút|len v nedeľu

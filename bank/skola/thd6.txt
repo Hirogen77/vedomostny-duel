@@ -1,0 +1,43 @@
+# Vynálezy
+@s | Čo je {}? | Čím je z hľadiska techniky {}? | -
+vynález:žiarovka;kníhtlač;parný stroj;padák;telefón
+objav:gravitácia;penicilín;röntgenové žiarenie;zemské magnetické pole;Amerika v roku 1492
+@t vynálezca a vynález | Čo vynašiel alebo zdokonalil {}? | Kto vynašiel alebo zdokonalil: {}?
+James Watt=parný stroj;Thomas Alva Edison=žiarovku a fonograf;Štefan Banič=padák;Ján Bahýľ=vrtuľník na motorový pohon;Jozef Murgaš=bezdrôtovú telegrafiu tónovou sústavou;Aurel Stodola=parné a plynové turbíny;Jozef Maximilián Petzval=fotografický objektív;Wolfgang Kempelen=hovoriaci stroj a šachový automat;Jozef Karol Hell=vodnostĺpcový čerpací stroj;Štefan Jedlik=dynamo a výrobu sódovej vody;Nikola Tesla=motor na striedavý prúd;Karl Benz=automobil so spaľovacím motorom;Alessandro Volta=elektrický článok;Ján Gutenberg=kníhtlač;Rudolf Diesel=vznetový motor;Alexander Bell=telefón
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+vynález=nové technické riešenie;objav=zistenie niečoho, čo už v prírode existuje;patent=úradná ochrana vynálezu;priemyselná revolúcia=prechod k strojovej výrobe;náčrt=kresba voľnou rukou s rozmermi;technický výkres=presné zobrazenie podľa noriem;kóta=údaj o rozmere na výkrese;mierka=pomer kresby a skutočnosti;nárys=pohľad na teleso spredu;priemetňa=rovina, na ktorú zobrazujeme;rezivo=drevo napílené na dosky a hranoly;preglejka=doska z nepárneho počtu dýh;drevotrieska=doska zo zlepených triesok;zliatina=spojenie viacerých kovov;oceľ=zliatina železa s malým množstvom uhlíka;liatina=krehká zliatina železa s vyšším obsahom uhlíka;monočlánok=chemický zdroj napätia 1,5 V;prevod=mechanizmus na prenos otáčania
+# Technické kreslenie
+@t druh čiary a použitie | Na čo sa na výkrese používa {}? | Ktorá čiara sa na výkrese používa na toto: {}?
+hrubá plná čiara=viditeľné hrany;tenká plná čiara=kótovacie a pomocné čiary;čiarkovaná čiara=zakryté hrany;bodkočiarkovaná čiara=osi súmernosti;tenká čiara voľnou rukou=prerušenie obrazu
+@q
+V akých jednotkách sa na strojárskom výkrese píšu kóty?|v milimetroch|v centimetroch|v metroch|v palcoch
+Čo znamená značka Ø pred kótou?|priemer|polomer|dĺžku|uhol
+Čo znamená písmeno R pred kótou?|polomer|priemer|rovinu|hrúbku
+Aká je mierka zmenšenia?|1 : 5|5 : 1|2 : 1|1 : 1
+Aká je mierka zväčšenia?|2 : 1|1 : 2|1 : 10|1 : 1
+Aký formát má bežný kancelársky papier?|A4|A0|B1|C6
+# Drevo, kovy, plasty
+@s | Ktorá činnosť sa robí najmä pri práci s materiálom: {}? | Pri ktorom materiáli je typické: {}? | Ktorá činnosť NIE JE typická pre: {}?
+drevo:hobľovanie;dlabanie;rašpľovanie;morenie;spájanie na čap
+kov:strihanie nožnicami na plech;nitovanie;spájkovanie;pilovanie jemným pilníkom;kovanie
+plast:ohýbanie nad horúcim vzduchom;zváranie fólie teplom;lisovanie granulátu;vákuové tvarovanie
+@s | Čo patrí medzi {}? | Medzi čo patrí {}? | Čo NEPATRÍ medzi {}?
+železné kovy:oceľ;liatina;surové železo;nehrdzavejúca oceľ
+neželezné kovy:hliník;meď;zinok;olovo;cín;mosadz
+plasty:polyetylén;polystyrén;PVC;polypropylén;PET
+listnaté dreviny:dub;buk;jaseň;lipa;orech
+ihličnaté dreviny:smrek;borovica;jedľa;smrekovec
+@t materiál a využitie | Na čo sa v praxi využíva najmä {}? | Ktorý materiál sa využíva najmä na toto: {}?
+meď=elektrické vodiče;hliník=ľahké časti lietadiel a alobal;zinok=ochrana ocele pred hrdzou;cín=spájka;zlato=šperky a kontakty v elektronike;volfrám=vlákno klasickej žiarovky;PET=fľaše na nápoje;polystyrén=tepelná izolácia;PVC=okenné rámy a rúrky;dub=parkety a sudy;smrek=stavebné hranoly a hudobné nástroje;lipa=rezbárske práce;guma=pneumatiky;liatina=radiátory a poklopy
+# Elektrina
+@t prvok obvodu a úloha | Akú úlohu má v obvode {}? | Ktorý prvok má v obvode túto úlohu: {}?
+batéria=dodáva napätie;vodič=vedie prúd;spínač=zapína a vypína obvod;žiarovka=mení elektrinu na svetlo;elektromotor=mení elektrinu na pohyb;rezistor=obmedzuje prúd;poistka=preruší obvod pri preťažení;ampérmeter=meria prúd;voltmeter=meria napätie;zvonček=mení elektrinu na zvuk;akumulátor=dá sa opakovane nabíjať
+@s | Čo je pri elektrickom prúde {}? | Aké je z hľadiska bezpečnosti: {}? | -
+správne:vypnúť istič pred výmenou žiarovky;použiť suchú drevenú tyč pri záchrane;volať 155;odovzdať batérie do zberu
+nebezpečné:chytiť zasiahnutého holou rukou;hasiť zapnutý spotrebič vodou;liezť na stĺp vysokého napätia;nahradiť poistku drôtom
+# Jednoduché stroje
+@s | Čo pracuje na princípe: {}? | Na akom princípe pracuje {}? | Čo NEPRACUJE na princípe: {}?
+páka:nožnice;fúrik;hojdačka;kliešte;otvárač na fľaše
+naklonená rovina a klin:rampa;sekera;skrutka;šmykľavka
+kladka a koleso na hriadeli:žeriav;rumpál nad studňou;vlajkový stožiar;volant
+prevody:prehadzovačka na bicykli;hodinový strojček;ručný šľahač;prevodovka auta

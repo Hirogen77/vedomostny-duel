@@ -1,0 +1,54 @@
+# Čiara a symetria
+@s | Aká čiara je typická pre: {}? | Čo pripomína alebo vyjadruje {}? | -
+pokojné more:vodorovná čiara;jemne zvlnená čiara
+blesk a hnev:lomená ostrá čiara;cikcaková čiara
+špirálu ulity:stočená čiara;čiara, ktorá sa krúti dovnútra
+dážď:krátke šikmé čiarky;prerušované zvislé čiary
+@s | Čo je {}? | Aké je z hľadiska súmernosti {}? | Čo NIE JE {}?
+symetrické:motýľ;ľudská tvár spredu;snehová vločka;list javora;písmeno A;lienka;okuliare
+asymetrické:oblak;rozbitý črep;mláka;písmeno F;kopa kameňov;ulita slimáka;konár
+@t pomôcka a stopa | Čo nakreslíme pomôckou {}? | Čím nakreslíme: {}?
+pravítko=rovnú čiaru;kružidlo=presnú kružnicu;uhlík=mäkkú čiernu stopu;pero=tenkú atramentovú čiaru;krieda=stopu na tabuli;voskovka=mastnú farebnú stopu;ceruzka=sivú stopu, ktorú možno vygumovať
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+línia=čiara;kompozícia=usporiadanie tvarov na ploche;os súmernosti=čiara, podľa ktorej sú strany rovnaké;rytmus=pravidelné opakovanie tvarov;ornament=ozdobný vzor;abstrakcia=obraz bez skutočných predmetov;koláž=obraz z nalepených kúskov;asambláž=priestorový obraz z nalepených predmetov;land art=umenie v krajine z prírodných materiálov;surrealizmus=umenie snov a fantázie;performancia=umenie predvádzané naživo;živá socha=človek, ktorý nehybne stojí ako socha;pedestál=podstavec pod sochou;klobučník=vyrába klobúky;kostým=oblečenie pre postavu vo filme;hračkár=vyrába hračky;písmo=znaky na zápis reči
+# Egypt a písmo
+@s | Čo patrí k umeniu, ktoré tvorili {}? | Kto vytvoril: {}? | Čo NEPATRÍ k umeniu, ktoré tvorili {}?
+Egypťania:pyramídy;sfinga;hieroglyfy;zlatá maska Tutanchamóna;maľby v hrobkách
+pravekí ľudia:jaskynné maľby bizónov;venuše z hliny;odtlačky rúk;menhiry
+Gréci:chrám so stĺpmi;maľované vázy;socha hádzača diskom;amfiteáter
+Číňania:Veľký múr;znakové písmo;porcelán;terakotová armáda
+@q
+Ako kreslili Egypťania postavu?|hlavu zboku a plecia spredu|len zozadu|bez rúk|hore nohami
+Čo znamenajú hieroglyfy?|obrázkové písmo|druh pyramídy|farbu|egyptské číslo sto
+Na čo slúžili pyramídy?|ako hrobky faraónov|ako sklady hračiek|ako školy|ako trhoviská
+Ktorá farba bola v Egypte symbolom života a znovuzrodenia?|zelená|sivá|ružová|hnedá
+# Sochy a stavby
+@s | Z čoho sa zvyčajne vyrába {}? | Aké dielo sa zvyčajne vyrába z materiálu {}? | -
+socha:mramor;bronz;pieskovec;drevo lipy
+maľba:tempera;akvarel;plátno;pigment
+stavba:tehla;betón;kamenné kvádre;strešná škridla
+odev:vlna;ľanové plátno;bavlna;hodváb
+@t časť stavby a jej úloha | Na čo slúži alebo čo je {}? | Ktorá časť stavby je toto: {}?
+stĺp=podopiera strechu;oblúk=klenie sa nad vchodom;strecha=chráni pred dažďom;schody=spájajú poschodia;brána=veľký vchod;okno=vpúšťa svetlo;základy=držia stavbu v zemi;komín=odvádza dym;stena=oddeľuje miestnosti;balkón=plošina pred oknom;strop=vrchná časť miestnosti;preklad=trám nad dverami;kupola=okrúhla strecha
+# Fotografia, film, hračky
+@s | Čo zobrazuje {}? | Aká fotografia zobrazuje toto: {}? | -
+portrétna fotografia:tvár starého otca;usmiate dieťa zblízka;tvár herečky
+fotografia krajiny:Vysoké Tatry pri východe slnka;lúka s potokom;zasnežené pole
+fotografia architektúry:Bratislavský hrad;most cez Dunaj;kostolná veža
+makrofotografia:oko muchy;kvapka rosy zblízka;peľ na tyčinke
+športová reportáž:gólová radosť;cyklisti v cieli;skok do výšky
+@s | Ktorá hračka je {}? | Aká hračka je {}? | Ktorá hračka NIE JE {}?
+mechanická:naťahovacie autíčko;kolotoč na kľúčik;skákajúca žabka na pružinu;vláčik na koľajniciach
+statická:handrová bábika;drevený koník bez kolies;plyšový medveď;olovený vojačik
+@s | Aká pokrývka hlavy patrí osobe: {}? | Kto nosí: {}? | -
+kráľ:koruna
+kuchár:biela vysoká čiapka
+hasič:prilba s chráničom
+rytier:helma s hľadím
+kovboj:klobúk so širokou krempou
+pirát:trojrohý klobúk
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+prírodný materiál na tvorbu:šiška;gaštan;mušľa;list;kamienok;konárik
+umelý materiál na tvorbu:plastový vrchnák;alobal;polystyrén;celofán;igelitové vrecko
+práca s písmom v počítači:zmena veľkosti písma;kláves Shift na veľké písmeno;tučný rez;farba písma
+práca s papierom:strihanie;skladanie harmoniky;trhanie;krčenie;dierovanie

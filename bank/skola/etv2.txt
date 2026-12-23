@@ -1,0 +1,39 @@
+# Spolupráca a počúvanie
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+spolupráca:spolu staviame snehuliaka;rozdelíme si úlohy v skupine;spoločne upraceme triedu;hráme divadlo celá trieda;dvaja nesieme ťažkú tašku;štafetový beh družstva;spolu maľujeme plagát
+pozorné počúvanie:pozerám sa na toho, kto hovorí;neskáčem do reči;opýtam sa na to, čomu nerozumiem;prikyvujem;odložím hračku, keď mi niekto rozpráva;zopakujem, čo som počul
+narušenie spolupráce:hádame sa, kto bude prvý;robím si len po svojom;beriem druhým pomôcky;nechám všetku robotu na kamaráta;pokazím stavbu ostatným;urazím sa a odídem
+samostatná práca:píšem diktát;čítam si potichu;kreslím vlastný obrázok;riešim úlohu do zošita;učím sa báseň naspamäť;balím si tašku
+# Práva a povinnosti
+@s | Čo je {}? | Čím je pre dieťa: {}? | Čo NIE JE {}?
+právo dieťaťa v škole:učiť sa;opýtať sa, keď nerozumiem;cítiť sa bezpečne;mať prestávku;povedať svoj názor;dostať pomoc
+povinnosť žiaka v škole:nosiť si pomôcky;prísť na vyučovanie načas;písať domáce úlohy;dodržiavať školský poriadok;prezúvať sa;šetriť učebnice
+právo dieťaťa doma:mať čas na hru;byť milované;dostať jesť;mať kde spať;chodiť k lekárovi, keď je choré;tráviť čas s rodičmi
+povinnosť dieťaťa doma:upratať si hračky;pomáhať pri stole;počúvať rodičov;umývať si zuby;postarať sa o svoje zvieratko;povedať, kam ide von
+# Tvorivosť a iniciatíva
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+tvorivosť:vymyslím nový koniec rozprávky;vyrobím darček z papiera;zložím vlastnú pesničku;postavím robota zo škatúľ;nakreslím vymyslené zviera;vymyslím novú hru;ozdobím obyčajný hrnček
+iniciatíva:sám ponúknem pomoc;prvý oslovím nového spolužiaka;navrhnem zbierku papiera;bez vyzvania zotriem tabuľu;zorganizujem hru cez prestávku;prihlásim sa do súťaže
+lenivosť:čakám, že to urobí niekto iný;nechce sa mi nič;odkladám úlohu na zajtra;predstieram, že nepočujem;celý deň len ležím;nechám taniere na stole
+škodlivý nápad:prilepím spolužiakovi stoličku lepidlom;vymyslím posmešnú prezývku;počarbem lavičku v parku;schovám kamarátovi topánky;vymyslím klamstvo o spolužiačke;pokreslím stenu
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+talent=niečo, čo mi ide od narodenia ľahko;fantázia=schopnosť vymyslieť si niečo v hlave;vytrvalosť=nevzdám sa, aj keď je to ťažké;originalita=niečo nové, čo ešte nikto nevymyslel;pozornosť=sústredím sa na jednu vec;pantomíma=hra bez slov, len pohybom;ochota=chcem pomôcť bez reptania;odvaha=prekonám strach;pochvala=pekné slová za dobrú prácu;pravidlo=dohoda, ktorú všetci dodržiavajú;spolužiak=chodí so mnou do triedy;súdržnosť=držíme spolu;dôvera=viem, že ma druhý nesklame;tajomstvo=vec, ktorú nehovorím ďalej;sľub=slovo, ktoré mám dodržať
+# City
+@s | Ktorá situácia zvyčajne vyvolá {}? | Čo asi vyvolá situácia: {}? | Ktorá situácia zvyčajne NEVYVOLÁ {}?
+hrdosť:naučím sa plávať;zvládnem ťažkú úlohu;pomôžem malému dieťaťu;prečítam prvú celú knihu;moje družstvo vyhrá vďaka spolupráci
+hanbu:prichytia ma pri klamstve;roztrhnú sa mi nohavice pred triedou;zabudnem báseň na vystúpení;poviem škaredé slovo pred babkou;zistia, že som odpisoval
+závisť:kamarát má krajší bicykel;sestra dostala väčší darček;spolužiak má viac nálepiek;iný dostal úlohu, ktorú som chcel;sused má bazén a my nie
+ľútosť:nechtiac som ublížil kamarátovi;vidím zranené vtáčatko;starký zostal sám doma;zabudol som na sestrine narodeniny;spolužiakovi zomrel pes
+prekvapenie:nečakaná oslava;teta príde bez ohlásenia;v škatuli je mačiatko;v júni padá sneh;kúzelník vytiahne králika
+@t výraz tváre alebo pohyb a cit | Čo zvyčajne vyjadruje {}? | -
+úsmev=radosť;slzy=smútok;zamračené čelo=hnev;červené líca a sklopené oči=hanbu;triaška a schovávanie sa=strach;otvorené ústa a veľké oči=prekvapenie;tlieskanie=nadšenie;objatie=lásku;zívanie=únavu;pokrčené plecia=neviem
+# Naša trieda
+@s | Aké správanie je v triede {}? | Aké je správanie: {}? | -
+vhodné:zavolám do hry aj tichého spolužiaka;utešíme plačúceho kamaráta;privítame nového žiaka;poďakujeme za pomoc;podelím sa o desiatu;povzbudím kamaráta pred písomkou;zastanem sa slabšieho
+nevhodné:vylúčime niekoho z hry;žalujem každú maličkosť;ohováram;vysmievam sa z okuliarov;beriem desiatu;podkladám nohy;kreslím druhému do zošita
+@q
+Čo urobíš, keď spolužiak sedí cez prestávku sám?|pozvem ho do hry|zasmejem sa mu|nevšímam si ho|poviem ostatným, aby naňho nehovorili
+Ako vyjadríš hnev slušne?|poviem: Hnevá ma, keď mi berieš veci|udriem|kričím nadávky|hodím stoličku
+Prečo máme v triede pravidlá?|aby sa všetci cítili dobre a bezpečne|aby sme sa báli|aby bol niekto potrestaný|aby bola nuda
+Čo povieš spolužiačke, ktorá pekne spievala?|Spievala si krásne|Ja spievam lepšie|Už nespievaj|Bolo to dlhé
+Čo je dôležité, keď prehráme?|zablahoželáme víťazovi|obviníme rozhodcu|rozplačeme súpera|odídeme bez slova

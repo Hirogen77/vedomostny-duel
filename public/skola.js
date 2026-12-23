@@ -14,6 +14,13 @@ export const PREDMETY = {
   che: { nazov: 'Chémia', od: 7, do: 9, ikona: 'Veda a technika' },
   obn: { nazov: 'Občianska náuka', kratko: 'Občianska', od: 6, do: 9, ikona: 'Osobnosti' },
   inf: { nazov: 'Informatika', od: 3, do: 8, ikona: 'Veda a technika' },
+  etv: { nazov: 'Etická výchova', kratko: 'Etická', od: 1, do: 9, ikona: 'Osobnosti', vychova: true },
+  nab: { nazov: 'Náboženská výchova', kratko: 'Náboženská', od: 1, do: 9, ikona: 'Literatúra', vychova: true },
+  hud: { nazov: 'Hudobná výchova', kratko: 'Hudobná', od: 1, do: 8, ikona: 'Hudba', vychova: true },
+  vyt: { nazov: 'Výtvarná výchova', kratko: 'Výtvarná', od: 1, do: 9, ikona: 'Umenie a architektúra', vychova: true },
+  tev: { nazov: 'Telesná výchova', kratko: 'Telesná', od: 1, do: 9, ikona: 'Šport', vychova: true },
+  pvc: { nazov: 'Pracovné vyučovanie', kratko: 'Pracovné', od: 3, do: 4, ikona: 'Veda a technika', vychova: true },
+  thd: { nazov: 'Technika', od: 5, do: 9, ikona: 'Veda a technika', vychova: true },
 };
 export const ROCNIKY = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 export const predmety = r => Object.keys(PREDMETY).filter(p => PREDMETY[p].od <= r && r <= PREDMETY[p].do);

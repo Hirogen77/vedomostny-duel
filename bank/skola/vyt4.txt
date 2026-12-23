@@ -1,0 +1,50 @@
+# Výtvarná reč
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+textúra=povrch materiálu;štruktúra=vnútorné usporiadanie;šrafovanie=tieňovanie čiarami;perspektíva=zobrazenie priestoru na ploche;detail=malá časť zblízka;celok=celý motív na obraze;pozadie=to, čo je za hlavným motívom;popredie=to, čo je najbližšie k divákovi;rez predmetom=pohľad dovnútra;kresba=obraz z čiar;maľba=obraz z farieb;grafika=obraz odtlačený z matrice;linoryt=tlač z vyrytého linolea;originál=pôvodné dielo;kópia=napodobnenina diela;reprodukcia=tlačený obrázok diela;reštaurátor=opravuje staré diela;kurátor=pripravuje výstavy;vernisáž=slávnostné otvorenie výstavy
+@s | Čo cítime na povrchu {}? | Aký povrch má {}? | Čo NEMÁ povrch {}?
+hladký:sklo;zrkadlo;plastový pohár;naleštený kameň;ľad
+drsný:šmirgľový papier;kôra duba;tehla;betónový múr;pilník
+mäkký a huňatý:mačacia srsť;vata;plyšová hračka;vlnený sveter;mach
+lepkavý:med;živica;žuvačka;lepiaca páska
+# Moderné umenie
+@s | Čo je typické pre: {}? | Pre aký smer je typické: {}? | Čo NIE JE typické pre: {}?
+impresionizmus:svetlo a nálada chvíle;krátke škvrny farby;Claude Monet;maľovanie vonku
+expresionizmus:výkrik citov;Edvard Munch;zdeformované tváre;silné nepokojné farby
+kubizmus:predmety rozložené na hranoly;Pablo Picasso;viac pohľadov naraz;Georges Braque
+pop-art:Andy Warhol;motívy z reklamy;komiksové bodky;Roy Lichtenstein
+surrealizmus:Salvador Dalí;roztekajúce sa hodiny;snové spojenia vecí;René Magritte
+@t obraz alebo socha a autor | Kto vytvoril dielo {}? | Ktoré dielo vytvoril {}?
+Mona Lisa=Leonardo da Vinci;Slnečnice=Vincent van Gogh;Výkrik=Edvard Munch;Dávid=Michelangelo;Guernica=Pablo Picasso;Mysliteľ=Auguste Rodin;Dievča s perlou=Jan Vermeer;Vták v priestore=Constantin Brâncuși;Impresia, východ slnka=Claude Monet;Bozk=Gustav Klimt;Po žatve=Martin Benka;Zrodenie Venuše=Sandro Botticelli;Nočná hliadka=Rembrandt;Perzistencia pamäti=Salvador Dalí
+# Stredovek
+@s | Čo je typické pre sloh: {}? | Pre ktorý sloh je typické: {}? | Čo NIE JE typické pre sloh: {}?
+románsky:malé okná s polkruhovým oblúkom;hrubé múry;rotunda;ťažká masívna stavba
+gotický:lomený oblúk;farebné vitráže;vysoké štíhle veže;oltár Majstra Pavla;chrliče v tvare príšer
+barokový:cibuľovité veže;zlaté ozdoby a anjeli;bohato maľované stropy;dramatické svetlo a tieň
+@q
+Kto vyrábal v stredoveku ručne písané knihy?|mnísi|rytieri|baníci|pastieri
+Ako sa volajú obrázky v stredovekých knihách?|iluminácie|karikatúry|komiksy|plagáty
+Z čoho je oltár Majstra Pavla v Levoči?|z lipového dreva|z mramoru|z bronzu|zo skla
+Čo je erb?|znak rodu alebo mesta|druh meča|rytierska prilba|hradná veža
+Čo je vitráž?|obraz z farebného skla|socha z ľadu|kniha z pergamenu|koberec na stene
+# Architektúra a remeslá
+@t časť hradu a účel | Na čo slúžila časť hradu {}? | Ktorá časť hradu slúžila na toto: {}?
+donžon=hlavná obytná a obranná veža;padací most=vstup cez priekopu;priekopa=prekážka s vodou okolo hradu;hradby=ochrana pred útokom;kaplnka=modlitba hradného pána;hladomorňa=väzenie;strieľňa=úzky otvor na streľbu;studňa=zásoba vody;nádvorie=priestor uprostred hradu;cimburie=zubaté zakončenie múru
+@s | Čo vyrába {}? | Kto vyrába: {}? | Čo NEVYRÁBA {}?
+hrnčiar:hlinený džbán;misa na polievku;kvetináč;keramický tanier
+drotár:opletený hrniec;drôtený košík;pasca na myši;svietnik z drôtu
+rezbár:drevená soška;betlehem z dreva;zdobený črpák;forma na oštiepok
+tkáč:ľanové plátno;pokrovec;koberec z handričiek;gobelín
+kováč:mreža;podkova;kovaná brána;sekera
+@s | Čo je znakom kroja alebo výšivky z oblasti {}? | Odkiaľ pochádza {}? | -
+Detva:krivá ihla;krátka košeľa po pás
+Čičmany:biele ornamenty na dreveniciach;geometrické vzory z malieb na domoch
+Modra:ľudová majolika;maľovaná keramika s kvetmi
+Važec:vysoký dievčenský čepiec;dievčatá na fotografiách Karola Plicku
+# Foto, film a pohyb
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+filmový záber zblízka:detail oka;ruka na kľučke;padajúca slza
+filmový záber z diaľky:karavána na púšti;celé mesto zhora;armáda na poli
+animovaný film:Pat a Mat;Krtko;Shrek;Maťko a Kubko
+hraný film:Perinbaba;Tisícročná včela;Sám doma;Soľ nad zlato
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+animácia=rozpohybovanie obrázkov;scenár=text, podľa ktorého sa nakrúca;strih=spájanie záberov;komiks=príbeh v obrázkoch s bublinami;storyboard=nakreslený plán filmu;negatív=opačné svetlé a tmavé miesta;fotomontáž=spojenie viacerých fotografií;selfie=fotografia seba samého;flipbook=listovacia knižka s pohybom;plagát=veľký oznam s obrázkom;logo=obrázkový znak firmy;piktogram=jednoduchý obrázkový pokyn;kaligrafia=krásne písanie

@@ -1,0 +1,39 @@
+# Dialóg a kompromis
+@s | Čo dialóg {}? | Ako pôsobí v dialógu: {}? | -
+podporuje:vecné argumenty;vypočutie do konca;otázka na vysvetlenie;zhrnutie názoru druhého;pokojný tón;uznanie dobrého argumentu;hľadanie zhody;priznanie omylu
+ničí:osobný útok;zosmiešňovanie;prekrikovanie;odbiehanie od témy;zovšeobecňovanie Vy všetci;lživé tvrdenia;vyhrážky;demonštratívny odchod
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+dialóg=výmena názorov s cieľom porozumieť si;diskusia=rozhovor viacerých ľudí o probléme;debata=riadená súťaž argumentov dvoch strán;hádka=rozhovor plný emócií a útokov;monológ=reč jediného človeka;kompromis=dohoda, pri ktorej obaja ustúpia;konsenzus=zhoda všetkých zúčastnených;kompliment=úprimné ocenenie druhého;lichôtka=neúprimná pochvala pre vlastný prospech;moderátor=človek, ktorý riadi diskusiu;mediácia=riešenie sporu s nestranným sprostredkovateľom;asertivita=presadenie názoru bez ubližovania;argument=zdôvodnenie tvrdenia;empatické počúvanie=počúvam aj pocity druhého
+@s | Ktorá reakcia na kompliment je {}? | Aká je reakcia na kompliment: {}? | -
+vhodná:Ďakujem, teší ma to;Ďakujem, dala som si záležať;Vďaka, aj tebe to pristane;Som rád, že sa ti páči
+nevhodná:Čo odo mňa chceš?;To je hrozná handra;Ja viem, som najlepší;Nerob si zo mňa žarty
+# Zdravý životný štýl
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+telesné zdravie:pravidelný pohyb;vyvážená strava;osobná hygiena;dostatok tekutín;preventívna prehliadka;spánok
+duševné zdravie:zvládanie stresu;optimizmus;sebaprijatie;zmysluplné ciele;vyjadrenie emócií;relaxácia
+sociálne zdravie:dobré vzťahy v rodine;priateľstvá;spolupráca;pomoc druhým;schopnosť riešiť konflikty
+rizikové faktory:fajčenie;prejedanie;chronický stres;sedavý spôsob života;nadmerné pitie alkoholu;nechránený sex
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+hodnota času=uvedomenie si, že sa nevráti;workoholizmus=závislosť od práce;syndróm vyhorenia=vyčerpanie z dlhodobého stresu;stres=reakcia tela na záťaž;asketizmus=dobrovoľné odriekanie;konvenčné správanie=správanie podľa zvykov spoločnosti;nekonvenčné správanie=správanie odlišné od zvyklostí;zodpovedný vzťah=vzťah s rešpektom a vernosťou;cieľavedomosť=vytrvalé smerovanie k cieľu;disciplína=dodržiavanie poriadku a pravidiel;prokrastinácia=odkladanie povinností;životný cieľ=to, čo chcem v živote dosiahnuť;intimita=dôverná blízkosť, ktorú treba chrániť;konzumná spoločnosť=spoločnosť zameraná na nakupovanie
+# Závislosti a sekty
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+látkové závislosti:alkohol;nikotín;heroín;marihuana;pervitín;lieky na spanie
+nelátkové závislosti:hazardné hry;počítačové hry;nakupovanie;sociálne siete;pornografia;práca
+prejavy závislosti:strata kontroly;abstinenčné príznaky;klamanie o množstve;zanedbávanie školy;zvyšovanie dávok;strata záujmov
+ochrana pred závislosťou:pevné odmietnutie;zmysluplné záľuby;dôvera v rodine;pravdivé informácie;zdravé sebavedomie;kamaráti bez drog
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+závislosť=neovládateľná túžba po látke alebo činnosti;abstinencia=úplné zdržanie sa látky;detoxikácia=odstránenie drogy z tela;prevencia=predchádzanie problému;resocializácia=návrat vyliečeného do života;gambler=človek závislý od hazardu;sekta=uzavretá skupina s neobmedzenou mocou vodcu;kult osobnosti=prehnané uctievanie človeka;nomofóbia=strach byť bez mobilu;kokaín=povzbudzujúca droga z juhoamerického kríka;LSD=halucinogénna droga;nikotín=návyková látka v tabaku;etanol=látka, ktorá opíja;recidíva=návrat k závislosti
+@s | Čo je typické pre {}? | Pre koho je typické: {}? | -
+sektu:zákaz stretávať sa s rodinou;odovzdanie majetku vodcovi;jediná pravda je u nás;strašenie koncom sveta;zákaz pochybovať;tajné obrady pred nováčikmi zamlčané
+slobodné spoločenstvo:možnosť kedykoľvek odísť;otvorené otázky a diskusia;kontakt s rodinou;prehľadné hospodárenie;rešpekt k iným názorom;verejne známe pravidlá
+# Médiá
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+spravodajský žáner:krátka správa;reportáž z miesta;rozhovor s ministrom;predpoveď počasia;športové výsledky
+názorový žáner:komentár;úvodník;recenzia filmu;glosa;fejtón
+zábavný program:sitkom;talentová súťaž;telenovela;zábavný kvíz;reality šou
+reklama:spot na prací prášok;bilbord s autom;platený príspevok influencera;letákové ponuky;sponzorský odkaz
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+komentár=názor autora na udalosť;správa=stručná informácia o udalosti;bulvár=médium založené na senzáciách;verejnoprávne médium=televízia a rozhlas v službe verejnosti;influencer=človek s vplyvom na sociálnych sieťach;algoritmus siete=výber príspevkov podľa správania používateľa;informačná bublina=vidíme len názory podobné našim;kyberšikana=ubližovanie cez internet;grooming=získavanie dôvery dieťaťa na zneužitie;sexting=posielanie intímnych fotografií;clickbait=lákavý titulok na kliknutie;deepfake=umelo vytvorené falošné video;cenzúra=zakazovanie obsahu štátom;digitálna stopa=údaje, ktoré po nás ostanú na internete;phishing=podvodné získavanie hesiel;mediálna gramotnosť=schopnosť kriticky vnímať médiá
+@s | Čo robí {}? | Kto sa správa takto: {}? | -
+kritický divák:porovnáva viac zdrojov;pýta sa, komu správa prospieva;všíma si, čo chýba;rozlišuje fakt a názor;overuje fotografie;obmedzuje čas pri obrazovke
+nekritický divák:verí všetkému, čo vidí;zdieľa bez čítania;pozerá len titulky;kupuje podľa reklamy;napodobňuje celebrity;sleduje všetko do noci

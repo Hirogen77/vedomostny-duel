@@ -1,0 +1,40 @@
+# Jedinečnosť a identita
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+identita=vedomie, kto som;dôstojnosť=hodnota, ktorú má každý človek;sebaprijatie=mám sa rád aj s chybami;zdravé sebavedomie=primerane si verím;pýcha=povyšujem sa nad druhých;komplex menejcennosti=trvalý pocit, že nestačím;tolerancia=rešpektujem odlišnosť;rešpekt=uznávam hodnotu a hranice druhého;nezávislosť=viem sa sám rozhodnúť;sloboda=možnosť voliť s vedomím následkov;zodpovednosť=nesiem následky svojich činov;vernosť=stojím pri tom, čo som sľúbil;záväzok=sľub, ktorý treba splniť;konformita=prispôsobenie sa skupine;autorita=osoba s prirodzenou vážnosťou;tlak skupiny=nátlak rovesníkov na jednotlivca
+@s | Čo je {}? | Aký prejav je toto: {}? | Čo NIE JE {}?
+prejav zdravého sebavedomia:poviem svoj názor pokojne;prijmem kompliment s poďakovaním;požiadam o pomoc, keď ju potrebujem;teším sa z úspechu iných;priznám chybu;skúsim niečo nové
+prejav nízkeho sebavedomia:stále sa ospravedlňujem;bojím sa ozvať;myslím si, že všetci sú lepší;vyhýbam sa každej výzve;neverím pochvale;nechám o sebe rozhodovať
+prejav namyslenosti:vysmievam sa slabším;chválim sa pri každej príležitosti;neznesiem kritiku;pokladám pravidlá za platné len pre iných;nepripustím si chybu;pohŕdam prácou druhých
+# Asertivita a manipulácia
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+manipulácia:Keby si ma mal rád, urobil by si to;Všetci už fajčia, len ty nie;Po tom všetkom, čo som pre teba urobil;Kúp dnes, zajtra bude neskoro;Ak to povieš, stane sa niečo zlé;Si predsa taký šikovný, napíš to za mňa
+asertivita:Chápem ťa, ale nesúhlasím;Nie, cigaretu nechcem;Prosím, vráť mi knihu do piatka;Nepáči sa mi, keď ma prerušuješ;Rozhodnem sa až zajtra;Cením si ponuku, no odmietam
+agresia:Ešte slovo a dostaneš;Vytrhnem mu mobil z ruky;Kričím sprosté slová;Sotím ho o stenu;Vyhrážam sa zverejnením fotky;Kopnem do dverí kabínky
+pasivita:Radšej budem ticho;Urobím to, hoci nechcem;Ujdem od problému;Nechám sa využívať;Čakám, že si niekto všimne;Dám peniaze, aby bol pokoj
+@s | Ktorý spôsob riešenia konfliktu je {}? | Aký je tento spôsob riešenia konfliktu: {}? | -
+vhodný:vyjednávanie;kompromis;mediácia s nestranným človekom;pomenovanie pocitov;hľadanie spoločného cieľa;odloženie rozhovoru, kým sa upokojíme
+nevhodný:vyhrážanie;fyzický útok;mlčanie celé týždne;zapojenie celej triedy proti jednému;ponižovanie na sociálnej sieti;prenášanie viny
+# Rodina
+@s | Čo rodinné vzťahy {}? | Ako pôsobí na rodinné vzťahy: {}? | -
+posilňuje:spoločné večere;poďakovanie za bežné veci;vypočutie súrodenca;spoločný výlet;rozdelenie domácich prác;dodržané sľuby;ospravedlnenie po hádke;návšteva starých rodičov
+oslabuje:porovnávanie súrodencov;večné hádky o peniaze;klamanie;každý len pri svojom mobile;krik a urážky;ignorovanie;tresty bez vysvetlenia;žiarlenie na súrodenca
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+právo dieťaťa v rodine:láska a starostlivosť;súkromie;vyjadriť názor;bezpečie;čas na záľuby;vedieť o veciach, ktoré sa ma týkajú
+povinnosť dieťaťa v rodine:pomáhať v domácnosti;rešpektovať rodičov;chodiť domov v dohodnutom čase;starať sa o svoje veci;učiť sa;oznámiť, kde som
+povinnosť rodiča:zabezpečiť výživu;dbať na vzdelanie;chrániť dieťa;viesť dieťa k slušnosti;starať sa o zdravie dieťaťa
+# Priateľstvo, láska a dospievanie
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+priateľstvo=vzťah založený na dôvere a vzájomnosti;zamilovanosť=silné očarenie druhým človekom;láska=trvalý vzťah, ktorý chce dobro druhého;puberta=obdobie telesného a duševného dospievania;počatie=splynutie vajíčka a spermie;prenatálne obdobie=vývin dieťaťa pred narodením;pohlavná zrelosť=telesná schopnosť splodiť dieťa;rodičovská zrelosť=pripravenosť postarať sa o dieťa;AIDS=choroba spôsobená vírusom HIV;ostych=prirodzená hanblivosť;intimita=dôverná blízkosť medzi ľuďmi;manželstvo=trvalý zväzok muža a ženy
+@q
+Koľko týždňov približne trvá tehotenstvo?|40|20|52|30
+Ako sa HIV neprenáša?|podaním ruky|krvou|pohlavným stykom|z matky na dieťa
+Čo je najlepšou prevenciou pohlavných chorôb u mladých?|zdržanlivosť a zodpovednosť|vitamíny|studená sprcha|časté striedanie partnerov
+Ako sa volá vyvíjajúci sa jedinec od 9. týždňa tehotenstva?|plod|novorodenec|vajíčko|dojča
+# Pomoc odkázaným ľuďom
+@s | Čo je vhodné pri kontakte s osobou: {}? | Komu pomôžeme týmto: {}? | -
+nevidiaci človek:opýtam sa a ponúknem rameno;opíšem prekážku pred nami;nehladkám jeho vodiaceho psa
+nepočujúci človek:stojím tvárou k nemu, aby videl na pery;použijem posunky alebo papier;hovorím zreteľne, ale nekričím
+človek na vozíku:uvoľním bezbariérový vchod;sadnem si, aby sme boli očami v rovine;nechytám vozík bez opýtania
+starý a osamelý človek:trpezlivo vypočujem spomienky;prinesiem nákup;pomôžem s mobilom
+@t pomôcka alebo zariadenie a jeho účel | Komu alebo na čo slúži {}? | Čo slúži na toto: {}?
+Braillovo písmo=čítanie hmatom pre nevidiacich;biela palica=orientácia nevidiacich;posunková reč=dorozumievanie nepočujúcich;hospic=starostlivosť o nevyliečiteľne chorých;domov dôchodcov=bývanie a opatera starých ľudí;linka dôvery=anonymná pomoc v kríze;bezbariérový vstup=prístup pre vozíčkarov;načúvací prístroj=zosilnenie zvuku pre nedoslýchavých;chránená dielňa=práca pre ľudí so znevýhodnením;asistenčný pes=pomoc človeku s postihnutím;charita=zbierky a pomoc núdznym;útulok=prístrešie pre ľudí bez domova

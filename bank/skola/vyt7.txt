@@ -1,0 +1,39 @@
+# Perspektíva a kompozícia
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+lineárna perspektíva=rovnobežky sa zbiehajú v diaľke;úbežník=bod, kde sa zbiehajú čiary;horizont=čiara vo výške očí;zlatý rez=pomer približne 1 : 1,618;symetria=obe strany sú zrkadlovo rovnaké;arytmia=nepravidelné striedanie;automatizmus=kreslenie bez kontroly rozumu;akčná maľba=striekanie a liatie farby gestom;geometrická abstrakcia=obraz z presných tvarov;lyrická abstrakcia=obraz z voľných farebných škvŕn;vtáčia perspektíva=pohľad z veľkej výšky;žabia perspektíva=pohľad od zeme nahor;sfumato=jemné prechody bez obrysov;kompozícia do trojuholníka=pokojné stabilné rozloženie postáv;diagonálna kompozícia=pôsobí pohybom a napätím;centrálna kompozícia=hlavný motív je v strede
+@s | Čo pôsobí v obraze ako {}? | Ako pôsobí v obraze {}? | -
+poriadok:pravidelná mriežka;osová súmernosť;rovnaké rozostupy;opakovanie rovnakého tvaru
+chaos:náhodné škvrny;prekrížené čiary rôznych smerov;neporiadok predmetov;trhané okraje bez usporiadania
+# Renesancia
+@s | Ktoré dielo vytvoril {}? | Kto vytvoril dielo {}? | Ktoré dielo NEVYTVORIL {}?
+Leonardo da Vinci:Mona Lisa;Posledná večera;Dáma s hranostajom;Vitruviov muž
+Michelangelo:Dávid;Pieta;strop Sixtínskej kaplnky;Mojžiš
+Raffael:Aténska škola;Sixtínska madona;Madona so stehlíkom;Stanze vo Vatikáne
+Sandro Botticelli:Zrodenie Venuše;Primavera;Klaňanie troch kráľov s Mediciovcami
+Albrecht Dürer:Zajac;Melanchólia;Rytier, smrť a diabol;Apokalypsa v drevorezoch
+@t osoba, pojem alebo pamiatka renesancie a opis | Čo platí o hesle {}? | Ktoré heslo z renesancie vystihuje: {}?
+Filippo Brunelleschi=postavil kupolu dómu vo Florencii;Masaccio=ako jeden z prvých použil presnú perspektívu;Piero della Francesca=písal o perspektíve;Donatello=vytvoril bronzového Dávida;Tizian=benátsky majster farby;Florencia=kolíska renesancie;Mediciovci=bohatí podporovatelia umelcov;mecenáš=podporovateľ umenia;humanizmus=záujem o človeka;Bardejovská radnica=prvá stavba s renesančnými prvkami u nás;sgrafito=škrabaná výzdoba omietky;Giorgio Vasari=napísal životopisy umelcov;balustráda=zábradlie zo stĺpikov
+# Dada a pop-art
+@s | Čo patrí k hnutiu: {}? | Ku ktorému hnutiu patrí {}? | Čo NEPATRÍ k hnutiu: {}?
+dadaizmus:Marcel Duchamp;Fontána z pisoára;báseň z vystrihnutých slov;Cabaret Voltaire v Zürichu;Hugo Ball
+pop-art:Andy Warhol;Marilyn v sérii farieb;komiksové obrazy Lichtensteina;mäkké plastiky Oldenburga;Campbellova polievka
+nový realizmus:kompresie Césara;akumulácie Armana;Yves Klein;dekoláž z plagátov;Mimmo Rotella
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+ready-made=hotový predmet vyhlásený za umenie;dekoláž=trhanie vrstiev plagátov;konkrétna poézia=báseň, ktorej tvar je obrazom;multiplikácia=zmnoženie motívu;sieťotlač=tlač cez sito;kompresia=zlisovanie predmetov;masmédiá=televízia, tlač a internet;objekt=trojrozmerné dielo, ktoré nie je sochou;ironizovanie=posmešné zobrazenie vážnej veci
+# Architektúra a priestor
+@s | Aký priestor je {}? | Čo je z hľadiska využitia {}? | -
+sakrálny priestor:kaplnka;synagóga;mešita;krypta
+spoločenský priestor:divadlo;reštaurácia;kino;knižničná študovňa
+súkromný priestor:spálňa;kúpeľňa bytu;detská izba
+pracovný priestor:kancelária;dielňa;laboratórium;ateliér
+@s | Ktorý architekt alebo stavba patrí k: {}? | K čomu patrí {}? | -
+slovenskej architektúre:Dušan Jurkovič;mohyla na Bradle;Emil Belluš;Most SNP;Slavín
+svetovej architektúre:Antoni Gaudí;Sagrada Família;Le Corbusier;Opera v Sydney;Frank Lloyd Wright
+# Film, 3D a dizajn
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+storyboard=nakreslený postup scén;námet=stručná myšlienka filmu;klapka=označí začiatok záberu;casting=výber hercov;textúra v 3D=obrázok nanesený na povrch telesa;export=uloženie do iného formátu;render=výpočet výsledného obrazu 3D scény;dizajn=návrh vzhľadu a funkcie výrobku;ergonómia=prispôsobenie výrobku človeku;prototyp=prvý skúšobný kus;transportdizajn=návrh dopravných prostriedkov;zlatá hodina=mäkké svetlo po východe a pred západom slnka;formát na výšku=portrétna orientácia fotky;formát na šírku=krajinárska orientácia fotky
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+legenda alebo povesť:Lomidrevo;kamenná panna na Devíne;poklad na Muráni;Čachtická pani
+ľudový zvyk:vynášanie Moreny;oblievačka;stavanie mája;chodenie s Luciou;fašiangový sprievod
+technická pamiatka:vodný mlyn;banský tajch;Čiernohronská železnica;vysoká pec v Podbieli
+ľudové jedlo:bryndzové halušky;lokše;kapustnica;šúľance s makom

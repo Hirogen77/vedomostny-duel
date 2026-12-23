@@ -1,0 +1,47 @@
+# Postava a priestor
+@s | Ako sa v maľbe vyjadruje {}? | Čo sa v maľbe vyjadruje takto: {}? | -
+blízky predmet:sýte teplé farby;ostré obrysy;veľký rozmer
+vzdialený predmet:svetlé modrasté farby;rozmazané obrysy;malý rozmer
+@q
+Koľkokrát sa hlava dospelého zmestí do výšky postavy?|približne 7 až 8-krát|3-krát|12-krát|5-krát
+Čo má väčšiu hlavu v pomere k telu?|malé dieťa|dospelý muž|dospelá žena|starec
+Kde sú na tvári oči vzhľadom na výšku hlavy?|približne v polovici|v hornej štvrtine|pri brade|na čele
+Čo znamená mierka 1 : 2 pri kreslení?|kreslíme dvakrát menšie|kreslíme dvakrát väčšie|kreslíme rovnako|kreslíme dve kópie
+Čo znamená mierka 2 : 1 pri kreslení?|kreslíme dvakrát väčšie|kreslíme dvakrát menšie|kreslíme dva predmety|kreslíme polovicu
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+op-art=umenie optických klamov;kinetické umenie=umenie, ktoré sa hýbe;mobil=zavesená pohyblivá plastika;optický klam=oko vidí niečo, čo nie je;kontrapost=postoj s váhou na jednej nohe;figúra=ľudská postava v umení;skica=rýchla prípravná kresba;vzdušná perspektíva=diaľky blednú do modra;torzo=socha bez hlavy alebo končatín;busta=socha hlavy s hruďou;jazdecká socha=postava na koni;socha=trojrozmerné umelecké dielo;model=osoba, ktorá pózuje umelcovi;asociácia=spojenie predstáv
+# Gotika
+@s | Čo patrí ku gotike ako {}? | Kam v gotike patrí {}? | -
+stavebný prvok:oporný oblúk;rebrová klenba;fiála;rozetové okno;chrlič
+slovenská pamiatka:Dóm svätej Alžbety v Košiciach;Kostol svätého Jakuba v Levoči;Dóm svätého Martina v Bratislave;Kaplnka v Spišskom Štvrtku
+európska katedrála:Notre-Dame v Paríži;katedrála v Chartres;Kolínsky dóm;Chrám svätého Víta v Prahe
+rytierska výzbroj:brnenie;prilba s hľadím;kopija;štít s erbom;drôtená košeľa
+@s | Čo patrí k slohu: {}? | K akému slohu patrí {}? | Čo NEPATRÍ k slohu: {}?
+románsky sloh:kostolík v Dražovciach;rotunda v Skalici;Bíňa;združené okno s malým stĺpikom
+gotika:lomený oblúk;vitráž;krížová rebrová klenba;tabuľový oltár
+renesancia:sgrafito;arkádové nádvorie;radnica v Levoči;štít v tvare rybieho chvosta
+barok:Univerzitný kostol v Trnave;oválny pôdorys;freska na klenbe;bohaté zlátenie
+# Op-art a galéria
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Victor Vasarely=op-artovými štvorcami a guľami;Bridget Rileyová=vlnivými čiernobielymi pásmi;Alexander Calder=mobilmi;Maurits Cornelis Escher=nemožnými stavbami a schodmi;Jean Tinguely=pohyblivými strojmi zo šrotu;Milan Dobeš=slovenským kinetickým umením;Giotto=začiatkami priestorovej maľby v Padove;Majster Pavol=levočským oltárom;Majster MS=Navštívením Panny Márie z Hontianskych Nemiec;Jan van Eyck=olejomaľbou Svadba Arnolfiniovcov;Hieronymus Bosch=Záhradou pozemských rozkoší;Coco Chanel=malými čiernymi šatami
+@t farba a bežný pocit | Aký pocit sa v našej kultúre najčastejšie spája s farbou {}? | -
+červená=vášeň a nebezpečenstvo;modrá=pokoj a chlad;zelená=príroda a nádej;čierna=smútok a vážnosť;biela=čistota;žltá=slnko a veselosť;zlatá=bohatstvo a sláva
+# Mesto a dedina
+@s | Čo je typické pre {}? | Pre čo je typické: {}? | Čo NIE JE typické pre {}?
+mesto:panelové sídlisko;električka;obchodné centrum;pešia zóna;mrakodrap
+dedinu:humno;potok za domami;gazdovský dvor;drevenica;hospodárske družstvo
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+urbanizmus=plánovanie miest;pôdorys=pohľad zhora na plán stavby;zóna=časť mesta s určitou funkciou;utópia=vysnívaný ideálny svet;námestie=otvorený priestor v centre;bulvár=široká mestská ulica so stromami;panoráma=široký pohľad na krajinu;nadhľad=pohľad zhora;podhľad=pohľad zdola;dominanta mesta=najvýraznejšia stavba;park=mestská zeleň na oddych;periféria=okraj mesta
+# Fotografia, odev a košikárstvo
+@s | Ktorý odev patrí do doby: {}? | Do ktorej doby patrí {}? | Ktorý odev NEPATRÍ do doby: {}?
+starovek:tóga;tunika;sandále na remienky;chitón
+stredovek:plášť s kapucňou;dlhé špicaté topánky;kónický klobúk hennin;brnenie
+barok a rokoko:parochňa;krinolína;čipkové manžety;korzet
+20. storočie:minisukňa;džínsy;tričko;zvonové nohavice;tenisky
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+inscenovaná fotografia=vopred pripravená scéna;protisvetlo=svetlo za predmetom;vrstva=priesvitná hladina v grafickom programe;filter=rýchla zmena vzhľadu fotky;orez=odstránenie okrajov fotografie;retuš=odstránenie chýb na fotke;zostrenie=zvýraznenie obrysov;ruch=skutočný zvuk pozadia vo filme;dabing=nahradenie hlasu herca iným jazykom;titulky=text pod obrazom;prútie=materiál na košíky;košikár=pletie z prútia;strih odevu=šablóna na šitie;módny návrhár=navrhuje oblečenie;kolekcia=súbor modelov na sezónu
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+prírodná štruktúra:včelí plást;žilnatina listu;kryštál soli;letokruhy;pavučina
+hudobno-výtvarný objekt:hrajúca socha z plechov;plechovky na špagáte v prievane;štrkajúca maska;vodná hra s tónmi
+výrobok z prútia:nošnica;kôš na bielizeň;opletená fľaša;detský kočík zo starých čias
+výrobok z dreva:varecha;žrď;črpák;valaška

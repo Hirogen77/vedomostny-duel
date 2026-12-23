@@ -11,7 +11,7 @@ test('každý predmet v každom ročníku má viac ako 1000 platných otázok', 
     for (const x of q) { assert.equal(x.length, 8, id); assert.ok(cats[x[0]], id); assert.equal(new Set(x.slice(4)).size, 4, id + ': ' + x[3]); for (const t of x.slice(3)) assert.ok(typeof t === 'string' && t.trim() && !/undefined|NaN|\{\}|null/.test(t), id + ': ' + x[3]); }
     cats.forEach((c, i) => assert.ok(q.filter(x => x[0] === i).length >= 20, `${id}: ${c}`));
   }
-  assert.equal(n, 63); assert.equal(readdirSync(new URL('../public/skola', import.meta.url)).length, 63);
+  assert.equal(n, 114); assert.equal(readdirSync(new URL('../public/skola', import.meta.url)).length, 114);
 });
 test('výber ročníka a predmetov sa overuje', () => {
   assert.equal(vyber(null), null); assert.deepEqual(vyber({ r: 7, p: ['dej', 'bio', 'bio'] }), { r: 7, p: ['bio', 'dej'] });
@@ -37,7 +37,7 @@ function hra(src, n, opt = {}) {
   assert.equal(g.phase, 'final'); return { g, seen };
 }
 for (const n of [1, 2, 3, 4, 5]) test(`celá školská hra, hráčov: ${n}`, () => {
-  for (const src of [{ r: 7, p: ['geo'] }, { r: 9, p: ['bio', 'che', 'fyz'] }, { r: 1, p: [] }]) for (const sequential of [false, true]) {
+  for (const src of [{ r: 7, p: ['geo'] }, { r: 9, p: ['bio', 'che', 'fyz'] }, { r: 1, p: [] }, { r: 4, p: ['etv', 'hud', 'pvc', 'tev'] }]) for (const sequential of [false, true]) {
     const { seen } = hra(src, n, { sequential }), subj = new Set(seen.map(q => q.cat.p)); assert.deepEqual([...subj].sort(), [...vybrane(src)].sort());
   }
 });

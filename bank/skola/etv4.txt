@@ -1,0 +1,43 @@
+# Úcta medzi chlapcami a dievčatami
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+zdvorilosť a úcta:podržím dvere;pustím druhého sadnúť;nesmejem sa z obľúbenej farby;opýtam sa, či môžem objať;oslovujem menom;ocením, čo druhému ide;počúvam názor dievčat aj chlapcov
+neúctivé správanie:ťahám spolužiačku za vlasy;poviem, že dievčatá nevedia šport;vysmievam sa chlapcovi, že plače;vymýšľam urážlivé prezývky;dotýkam sa niekoho, kto to nechce;vtrhnem do cudzej šatne
+rovnoprávnosť:žena môže byť pilotka;otec varí večeru;dievča hrá futbal;chlapec tancuje v súbore;žena je starostkou;obaja rodičia sa starajú o deti
+predsudok:chlapci neplačú;dievčatá sú slabé na matematiku;muž nesmie umývať riad;autá sú len pre chlapcov;starí ľudia nič nevedia;cudzinci sú zlí
+@q
+Ako znie Zlaté pravidlo?|Správaj sa k druhým tak, ako chceš, aby sa oni správali k tebe|Oko za oko, zub za zub|Kto prvý príde, ten berie|Každý nech sa stará sám o seba
+Čo znamená tolerancia?|rešpektujem, že je niekto iný|všetci musia byť rovnakí|nemám vlastný názor|súhlasím aj so zlom
+Kedy je ticho najdôležitejšie?|na koncerte alebo keď niekto hovorí|pri futbale|na ihrisku|cez hru na naháňačku
+# Vzory okolo nás
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Matka Tereza=pomocou chudobným v Indii;Milan Rastislav Štefánik=odvahou letca, hvezdára a generála;Alexander Fleming=objavom penicilínu;Janusz Korczak=tým, že neopustil deti z detského domova;Florence Nightingalová=starostlivosťou o ranených vojakov;Henri Dunant=založením Červeného kríža;Louis Braille=písmom pre nevidiacich;Nicholas Winton=záchranou židovských detí vlakmi;Albert Schweitzer=liečením ľudí v Afrike;Helen Kellerová=tým, že študovala, hoci nevidela a nepočula;Jane Goodallová=ochranou šimpanzov
+@s | Čo robí {}? | Kto sa správa takto: {}? | Čo NEROBÍ {}?
+dobrý hrdina príbehu:zachráni kamaráta;delí sa s chudobným;prizná svoju chybu;bráni slabších;dodrží slovo;odpustí nepriateľovi
+zlá postava príbehu:klame a podvádza;závidí kráse druhých;týra zvieratá;kradne poklad;zradí priateľa;chce vládnuť strachom
+@s | Aký vplyv televízie a internetu je {}? | Aký je tento vplyv médií: {}? | -
+dobrý:dozviem sa o zvieratách;naučím sa anglické slová;pozriem si náučný film;porozprávam sa s babkou cez kameru;nájdem recept na koláč;sledujem predpoveď počasia
+zlý:nestíham úlohy pre hry;bojím sa po strašidelnom filme;napodobňujem bitky z filmu;chcem všetko z reklamy;nevyspím sa pre seriál;prestanem chodiť von
+# Práva dieťaťa
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+právo dieťaťa:meno a štátna príslušnosť;vzdelanie;hra a voľný čas;zdravotná starostlivosť;ochrana pred násilím;život s rodičmi;vyjadriť svoj názor;súkromie
+porušenie práv dieťaťa:dieťa pracuje v bani;dieťa nesmie chodiť do školy;dieťa bijú;dieťa nedostáva jesť;dieťa musí bojovať vo vojne;dieťa nechajú samé bez pomoci
+povinnosť dieťaťa:chodiť do školy;rešpektovať práva iných;neničiť spoločné veci;počúvať rozumné rady rodičov;pomáhať podľa svojich síl;chrániť prírodu
+želanie, nie právo:mať najnovší mobil;nemusieť sa učiť;jesť len sladkosti;mať vlastného koňa;chodiť spať o polnoci;dostávať každý týždeň darček
+@q
+Koho podľa Dohovoru považujeme za dieťa?|človeka do 18 rokov|človeka do 10 rokov|človeka do 15 rokov|len bábätko
+Ktorá organizácia OSN pomáha deťom?|UNICEF|FIFA|NATO|NASA
+V ktorom roku OSN prijala Dohovor o právach dieťaťa?|1989|1918|1945|2004
+Kedy je Medzinárodný deň detí?|1. júna|1. januára|1. septembra|14. februára
+# Ochrana prírody
+@s | Čo prírode {}? | Čo robí prírode správanie: {}? | -
+pomáha:triedim odpad;zasadím strom;zatváram vodu pri umývaní zubov;idem do školy pešo;prikrmujem vtáky v tuhej zime;používam plátennú tašku;zbieram odpadky v lese;zhasínam svetlo
+škodí:lámem konáre;trhám chránené kvety;vypaľujem trávu;hádžem plasty do potoka;plaším zvieratá krikom;nechám ohnisko horieť;umývam auto pri rieke;vyhadzujem jedlo
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+patriot=človek, ktorý má rád svoju vlasť;región=oblasť so spoločnými zvykmi;vlasť=krajina, kde som doma;kroj=ľudový odev;nárečie=reč typická pre kraj;tradícia=zvyk, ktorý sa odovzdáva;hrad=opevnené sídlo šľachty;skanzen=múzeum ľudových domov;dobrovoľník=pomáha bez odmeny;ekológ=človek, ktorý skúma a chráni prírodu;vytrvalosť=nevzdám sa pri prvej prekážke;vzor=človek, od ktorého sa chcem učiť;záľuba=činnosť, ktorú robím rád vo voľnom čase;solidarita=podpora ľudí v núdzi
+# Náš región a vlasť
+@s | Čo nájdeme v regióne {}? | V ktorom regióne nájdeme: {}? | Čo NENÁJDEME v regióne {}?
+Spiš:Levoča;Spišský hrad;Kežmarok;Spišská Kapitula
+Orava:Oravský hrad;Oravská priehrada;Zuberec;Podbiel
+Liptov:Liptovská Mara;Vlkolínec;Demänovské jaskyne;Pribylina
+Zemplín:Zemplínska šírava;Humenné;Vihorlat;Trebišov
+Gemer:Betliar;Krásna Hôrka;Domica;Rožňava

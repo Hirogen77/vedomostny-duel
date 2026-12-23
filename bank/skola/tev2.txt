@@ -1,0 +1,40 @@
+# Zdravie a pohyb
+@s | Čo telu {}? | Ako pôsobí na telo: {}? | -
+prospieva:ranná rozcvička;desať hodín spánku;chôdza do školy pešo;otužovanie studenou vodou;ovocie na desiatu;hry na čerstvom vzduchu;pitie vody
+škodí:sedenie pri tablete celý deň;fajčenie v blízkosti detí;ponocovanie;prejedanie sladkosťami;ťažká taška na jednom ramene;cvičenie s horúčkou
+@t poranenie a prvá pomoc | Čo urobíme, keď nastane: {}? | Pri čom pomôže toto: {}?
+odreté koleno=umyjeme ranu a prelepíme náplasťou;krvácanie z nosa=sadneme si, predkloníme hlavu a stlačíme nos;pľuzgier na päte=prelepíme ho a zmeníme topánky;udretá hrča=priložíme studený obklad;pichnutie včelou=vyberieme žihadlo a chladíme;úpal=ideme do tieňa a pijeme vodu
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+únava=telo potrebuje oddych;pot=voda, ktorou sa telo chladí;pulz=údery srdca, ktoré cítime na krku;sval=časť tela, ktorá hýbe kosťami;strečing=naťahovanie svalov;otužovanie=zvykanie si na chlad;držanie tela=ako stojíme a sedíme;pitný režim=pravidelné pitie počas dňa;súťaž=porovnanie, kto je lepší;rovnováha=schopnosť nespadnúť;obratnosť=šikovné ovládanie tela;rýchlosť=schopnosť pohnúť sa v krátkom čase;vytrvalosť=schopnosť dlho vydržať;sila=schopnosť zdvihnúť niečo ťažké;pohyblivosť=schopnosť urobiť veľký rozsah pohybu;dopomoc=pomoc učiteľa pri cviku
+# Beh, skok, hod
+@s | Ktoré cvičenie rozvíja najmä {}? | Čo rozvíja najmä: {}? | Ktoré cvičenie NEROZVÍJA najmä {}?
+rýchlosť:krátky šprint;štart na písknutie;naháňačka na 10 metrov
+vytrvalosť:dlhý beh v lese;plávanie viacerých dĺžok;dlhá cyklistická trasa;turistika
+silu:kliky;zhyby na hrazde;hod plnou loptou;preťahovanie lanom
+ohybnosť:predklon s dotykom špičiek;most;roznožka;mačací chrbát
+rovnováhu:chôdza po kladinke;stoj na jednej nohe;jazda na kolobežke;holubička
+@s | Čo robíme pri {}? | Pri čom robíme toto: {}? | -
+skoku do diaľky:rozbehneme sa a odrazíme od dosky;doskočíme do piesku
+hode loptičkou:zaťahneme ruku za hlavu;vypustíme loptičku šikmo hore
+štafetovom behu:odovzdáme kolík;čakáme na spolubežca
+prekážkovom behu:preskakujeme nízke prekážky;striedame beh a preskok
+# Gymnastika
+@t cvik a jeho opis | Ako vyzerá cvik {}? | Ktorý cvik vyzerá takto: {}?
+kotúľ vpred=prevalíme sa cez hlavu dopredu;drep=pokrčíme nohy a sadneme si na päty;stojka na lopatkách=ležíme a nohy držíme hore, sviečka;holubička=stojíme na jednej nohe v predklone;most=prehneme sa bruchom hore na rukách a nohách;klik=ležmo dvíhame telo rukami;ľah-sed=z ľahu sa dvíhame do sedu;roznožka=výskok s nohami od seba;kolíska=hojdanie na chrbte so skrčenými nohami;výpad=dlhý krok s pokrčeným kolenom;čertík=poskok so skrčenými kolenami;prísunný krok=jedna noha prikročí k druhej;turecký sed=sed so skríženými nohami;kľak=opora o kolená;vis=držíme sa rukami a nohy sú vo vzduchu
+@s | Čo patrí k náčiniu: {}? | S ktorým náčiním robíme: {}? | -
+švihadlo:preskoky znožmo;krúženie lanka nad hlavou;preskok skrižmo
+lopta:driblovanie;vyhadzovanie a chytanie;kotúľanie po zemi
+obruč:krúženie okolo pása;podliezanie kruhu;preskok cez kruh na zemi
+stuha:kreslenie vlnoviek vo vzduchu;špirály;osmičky pri tanci
+# Hry a tance
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+loptová hra:vybíjaná;futbal;minihádzaná;prehadzovaná;basketbal
+naháňacia hra:Rybári, rybári;Na čerta;Mrazík;Mačka a myš
+tanečný prvok:polkový krok;cval;otočka;poskočný krok;tlieskanie do rytmu
+hra v prírode:hľadanie pokladu;guľovačka;stavanie snehuliaka;hod šiškou na cieľ
+@q
+Čo znamená fair play?|hrám čestne a rešpektujem pravidlá|vyhrám za každú cenu|hrám len s kamarátmi|nikdy nehrám
+Čo urobím, keď súper spadne?|pomôžem mu vstať|zasmejem sa|preskočím ho|ukradnem mu topánku
+Koľko hráčov je pri futbale v bránke jedného mužstva?|jeden|dvaja|piati|žiadny
+Kde hľadáme pulz?|na krku alebo zápästí|na kolene|na lakti|na päte
+Kedy je najlepšie jesť pred cvičením?|asi dve hodiny predtým|tesne pred behom|počas kotúľov|vôbec celý deň nie

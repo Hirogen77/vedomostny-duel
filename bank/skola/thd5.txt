@@ -1,0 +1,41 @@
+# Technika a príroda
+@s | Aký vplyv techniky je {}? | Aký vplyv na život má {}? | Ktorý vplyv NIE JE {}?
+pozitívny:rýchla záchrana vrtuľníkom;čistička odpadových vôd;menej ťažkej ručnej práce;lekárske prístroje;včasná predpoveď búrok
+negatívny:smog z komínov;hluk diaľnice;ropná škvrna v mori;hory elektroodpadu;výfukové plyny
+@s | Čo patrí medzi {}? | Kam v technike zaradíme: {}? | Čo NEPATRÍ medzi {}?
+ručné náradie:kladivo;pílka;skrutkovač;kliešte;pilník;dláto
+stroje a elektrické náradie:elektrická vŕtačka;uhlová brúska;sústruh;priamočiara píla;akumulátorový skrutkovač
+meradlá a obrysovacie pomôcky:zvinovací meter;uholník;posuvné meradlo;vodováha;oceľová ihla na rysovanie
+ochranné pomôcky:okuliare;rukavice;chrániče sluchu;respirátor;pevná obuv
+@s | Aké správanie v školskej dielni je {}? | Aké je v dielni správanie: {}? | -
+bezpečné:pracujem so súhlasom učiteľa;nosím pracovný odev;obrobok upnem do zveráka;triesky zmetiem metličkou;poškodené náradie nahlásim
+nebezpečné:ofukujem piliny ústami;nechám vlasy rozpustené pri vŕtačke;držím obrobok v ruke pri vŕtaní;beriem náradie bez dovolenia;hádžem kladivo spolužiakovi
+@t bezpečnostná značka a tvar alebo farba | Ako vyzerá značka typu {}? | Aký typ bezpečnostnej značky vyzerá takto: {}?
+zákaz=červený kruh s čiarou;príkaz=modrý kruh s bielym obrázkom;výstraha=žltý trojuholník s čiernym okrajom;únikový východ=zelený obdĺžnik s bežiacou postavou;požiarna ochrana=červený štvorec s hasiacim prístrojom
+# Remeslá a výroba
+@t remeslo a nástroj alebo výrobok | Čo je typické pre remeslo: {}? | Pre ktoré remeslo je typické: {}?
+kováčstvo=nákova a vyhňa;hrnčiarstvo=kruh a hlina;stolárstvo=hoblík a nábytok;tesárstvo=sekera a krovy;tkáčstvo=krosná;garbiarstvo=spracovanie kože;debnárstvo=sudy;kolárstvo=drevené kolesá;košikárstvo=vŕbové prútie;drotárstvo=ohýbanie drôtu;zámočníctvo=kľúče a mreže;mlynárstvo=mletie obilia;kamenárstvo=opracovanie kameňa;sklárstvo=fúkanie taveniny píšťalou;medovnikárstvo=drevené formy a cesto;obuvníctvo=kopyto a dratva;sedlárstvo=postroje pre kone;knihárstvo=viazanie kníh
+@t krok výroby a obsah | Čo robíme v kroku „{}“? | V ktorom kroku vzniku výrobku robíme toto: {}?
+myšlienka=rozmýšľame, čo potrebujeme;náčrt=nakreslíme návrh voľnou rukou;výber materiálu=rozhodneme, z čoho výrobok bude;meranie a obrysovanie=prenesieme rozmery na materiál;opracovanie=režeme, pilujeme a vŕtame;montáž=spojíme jednotlivé diely;povrchová úprava=natrieme alebo nalakujeme;kontrola=overíme rozmery a funkciu;prezentácia=predstavíme výrobok ostatným
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+technika=stroje, zariadenia a postupy vytvorené človekom;surovina=látka získaná z prírody, napríklad ruda;materiál=upravená látka na výrobu;polotovar=čiastočne spracovaný materiál, napríklad doska;výrobok=výsledok pracovnej činnosti;prototyp=prvý skúšobný kus;manufaktúra=ručná výroba s deľbou práce;továreň=sériová výroba na strojoch;automatizácia=stroje pracujú bez obsluhy;robot=programovateľný stroj;remeselník=vyrába ručne na objednávku;technológia=postup výroby;recyklát=materiál z odpadu;pracovný poriadok=pravidlá v dielni;kvalita=miera splnenia požiadaviek;exkurzia=poučná návšteva podniku
+# Darčekové predmety
+@s | Z čoho najčastejšie vyrobíme {}? | Čo najčastejšie vyrobíme z materiálu {}? | -
+stojan na mobil:laťka a kolíček;ohnutý plech
+náušnice:tenký drôt a korálky;lakované kôstky z ovocia
+jesenné zvieratko:gaštany a špajdle;žalude a šípky
+svietnik:pálená hlina;drevený kotúč s otvorom
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+prírodné suroviny:drevo;ropa;železná ruda;bavlna;piesok;kaučuk
+vyrobené materiály:oceľ;plast;papier;sklo;betón;preglejka
+spojovací materiál:klinec;skrutka;matica;nit;lepidlo
+povrchové úpravy:lak;olej;farba;vosk;moridlo
+# Technika okolo nás
+@s | Čo patrí do oblasti techniky: {}? | Do ktorej oblasti techniky patrí {}? | Čo NEPATRÍ do oblasti techniky: {}?
+dopravná technika:lietadlo;vlak;loď;električka;elektromobil;bicykel
+stavebná technika:žeriav;bager;miešačka na betón;buldozér;zbíjačka
+poľnohospodárska technika:kombajn;traktor;pluh;sejačka;dojacie zariadenie
+komunikačná technika:telefón;satelit;rádio;vysielač;router
+zdravotnícka technika:röntgen;ultrazvuk;kardiostimulátor;tlakomer;inkubátor
+@t starý predmet a jeho dnešná náhrada | Čo dnes nahradilo {}? | -
+petrolejovú lampu=elektrické svietidlo;valchu=automatická práčka;telegraf=mobilný telefón a internet;koč s koňmi=automobil;písací stroj=počítač;ručný mlynček=elektrický mlynček;kosu=kosačka a kombajn;ľadovú jamu=chladnička;pero a kalamár=guľôčkové pero;žehličku na uhlie=elektrická žehlička

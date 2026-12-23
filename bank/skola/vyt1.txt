@@ -1,0 +1,54 @@
+# Farby a tvary
+@s | Čo má v prírode zvyčajne farbu {}? | Akú farbu má zvyčajne {}? | Čo NEMÁ zvyčajne farbu {}?
+červenú:zrelá jahoda;paradajka;mak;čerešňa;krv
+žltú:citrón;slnečnica;kuriatko;banán;púpava
+zelenú:tráva;žaba;uhorka;ihličie;hrášok
+modrú:jasná obloha;čučoriedka;nevädza;hlboké more
+hnedú:kôra stromu;medveď;gaštan;zorané pole
+bielu:sneh;mlieko;labuť;soľ
+@t zmiešané farby a výsledok | Akú farbu dostaneme, keď zmiešame {}? | -
+žltú a modrú=zelenú;červenú a žltú=oranžovú;červenú a modrú=fialovú;bielu a červenú=ružovú;čiernu a bielu=sivú;bielu a modrú=svetlomodrú;zelenú a červenú=hnedú
+@s | Ktorá farba je {}? | Aká farba je {}? | -
+teplá:červená;oranžová;žltá
+studená:modrá;tyrkysová;modrozelená
+@s | Čo má tvar: {}? | Aký tvar má {}? | Čo NEMÁ tvar: {}?
+kruh:minca;hodinový ciferník;tanier zhora;koleso;gombík
+štvorec:políčko šachovnice;stena hracej kocky;papierová servítka
+trojuholník:strecha domčeka spredu;kúsok pizze;značka Daj prednosť;vešiak na šaty
+obdĺžnik:dvere;zošit;bankovka;futbalové ihrisko;mobil
+ovál:vajce;zrkadlo v ráme pre babku;rugbyová lopta z boku
+# Čím tvoríme
+@s | Čím sa dá {}? | Čo robíme s pomôckou: {}? | Čím sa NEDÁ dobre {}?
+kresliť:ceruzka;uhlík;krieda;fixka;pero s atramentom;rudka
+maľovať:vodové farby;temperové farby;štetec;akvarel;olejové farby
+modelovať:hlina;plastelína;modurit;slané cesto
+lepiť a strihať:nožnice;lepidlo;farebný papier;lepiaca páska
+@t výtvarná pomôcka a jej úloha | Na čo slúži {}? | Ktorá výtvarná pomôcka slúži na toto: {}?
+štetec=nanášanie farby;paleta=miešanie farieb;stojan=držanie obrazu pri maľovaní;guma=mazanie ceruzky;strúhadlo=ostrenie ceruziek;pohár s vodou=umývanie štetca;zástera=ochrana oblečenia;výkres=papier na kreslenie;pečiatka zo zemiaka=odtláčanie tvarov;handrička=utretie štetca;špachtľa=úprava modelovacej hmoty;obrus z novín=ochrana stola pred farbou
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+škvrna=neurčitý tvar z rozliatej farby;obrys=čiara okolo tvaru;krkváž=obraz z pokrčeného papiera;čmáranica=voľné čiary bez cieľa;odtlačok=stopa po priloženej farbe;portrét=obraz ľudskej tváre;autoportrét=maliar namaľuje sám seba;galéria=dom, kde vystavujú obrazy;maliar=tvorí obrazy;sochár=tvorí sochy;architekt=navrhuje domy;fotograf=zachytáva svet fotoaparátom;ilustrátor=kreslí obrázky do kníh;mozaika=obraz z malých kúskov;rám=okraj, do ktorého dáme obraz
+# Praveké a rozprávkové umenie
+@s | Čo používali {}? | Kto používal alebo používa: {}? | -
+pravekí maliari:kúsky uhlia z ohňa;farebná hlinka;stena jaskyne;prsty namiesto štetca
+dnešní maliari:tuby s farbami;plátno na ráme;tablet s perom;sprej
+@q
+Čo najčastejšie kreslili pravekí ľudia?|zvieratá|autá|hrady|písmená
+Kde našli praveké maľby?|v jaskyniach|v kostoloch|v školách|na lodiach
+Čo je groteska?|smiešny krátky film|smutná pieseň|druh farby|vysoká socha
+Čo vznikne, keď rozfúkame farbu slamkou?|náhodné vetvičky a škvrny|rovná čiara|štvorec|nič
+Akou farbou namaľujeme noc?|tmavomodrou a čiernou|žltou|ružovou|bielou
+Čo je to frotáž?|kreslenie cez papier položený na predmete|maľovanie prstami|strihanie látky|lepenie škatúľ
+@s | Čo patrí k rozprávkovému domu, ktorým je {}? | Ku ktorej rozprávkovej stavbe patrí {}? | Čo NEPATRÍ k stavbe {}?
+zámok:veža;hradby;trónna sála;padací most
+perníková chalúpka:cukrová strecha;perníkové steny;koláčové okno
+domček na stračej nôžke:nôžka, na ktorej sa otáča;Baba Jaga;les okolo
+iglu:snehové kocky;nízky vchod;okrúhla strecha z ľadu
+# Písmená a dizajn
+@s | Ktoré tlačené písmeno má {}? | Čo je na písmene {}? | Ktoré tlačené písmeno NEMÁ {}?
+iba rovné čiary:A;E;F;H;K;L;M;N;T;V;X;Z
+aj oblúk:B;C;D;G;O;P;R;S;U
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+nábytok:stolička;posteľ;skriňa;stôl;kreslo;polica
+doplnky oblečenia:klobúk;šál;opasok;rukavice;náhrdelník;kabelka
+stroje:robot;bager;vysávač;traktor;miešačka
+stavby:most;veža;kostol;domček;škola

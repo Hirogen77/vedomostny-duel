@@ -1,0 +1,38 @@
+# Noty a rytmus
+@t nota alebo značka a jej význam | Čo znamená {}? | Čo má v hudbe tento význam: {}?
+celá nota=znie štyri doby;polová nota=znie dve doby;štvrťová nota=znie jednu dobu;osminová nota=znie pol doby;pomlčka=v tomto čase je ticho;taktová čiara=oddeľuje takty;dvojtaktie 2/4=dve doby v takte;trojdobý takt 3/4=tri doby v takte, ako valčík;dvojitá čiara=koniec skladby;opakovacie znamienko=zahraj ešte raz;bodka za notou=predĺži notu o polovicu;husľový kľúč=určuje, kde leží tón g
+@s | Ako znie {}? | Čo v hudbe opisuje: {}? | -
+piano:potichu ako uspávanka;šepotom ako vánok
+forte:silno ako pochod;hlasno ako hromobitie
+crescendo:postupne silnejšie;akoby sa blížil vlak
+decrescendo:postupne slabšie;akoby sa vlak vzďaľoval
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+tempo=rýchlosť hudby;dynamika=sila zvuku;predohra=hudba pred spevom;medzihra=hudba medzi strofami;dohra=hudba na konci piesne;strofa=časť textu piesne, sloha;ozvena=zopakovanie toho istého slabšie;kánon=rovnaká melódia, nástupy po sebe;improvizácia=vymýšľanie hudby priamo pri hre;kantiléna=spevná plynulá melódia;ladenie nástroja=nastavenie správnej výšky tónov;akcent=dôraz na tón;farba zvuku=podľa nej rozoznám husle od trúbky;tanečníci=ľudia, ktorí hudbu vyjadrujú pohybom;solmizácia=spev na slabiky do, re, mi;gesto dirigenta=pokyn, kedy začať a skončiť
+# Nástroje
+@s | Ktorý nástroj patrí medzi {}? | Medzi aké nástroje patrí {}? | Ktorý nástroj NEPATRÍ medzi {}?
+sláčikové nástroje:husle;viola;violončelo;kontrabas
+dychové nástroje:trúbka;flauta;klarinet;fagot;lesný roh
+bicie nástroje:tympany;malý bubon;činely;xylofón;triangel
+klávesové nástroje:klavír;organ;čembalo;akordeón
+strunové brnkacie nástroje:gitara;harfa;mandolína;citara
+@t nástroj a jeho materiál alebo znak | Čo je typické pre nástroj {}? | Pre ktorý nástroj je typické: {}?
+xylofón=drevené kamene;zvonkohra=kovové platničky;triangel=trojuholník z kovu;fujara=dlhá pastierska píšťala;gajdy=mech a píšťaly;harfa=veľký rám s mnohými strunami;organ=stovky píšťal v kostole;tamburína=blana a plieškové činelky;klavír=biele a čierne klávesy;kontrabas=najväčší sláčikový nástroj;husle=najmenší sláčikový nástroj;cimbal=údery paličkami na struny
+# Hudba rozpráva
+@s | Aká hudba sa hodí k scéne: {}? | Ku ktorej scéne sa hodí hudba: {}? | -
+zaspávanie dieťaťa:pomalá a tichá uspávanka;jemné tóny harfy
+búrka:silné tympany a rýchle husle;hrmenie veľkého bubna
+vojenský pochod:rázny rytmus a trúbky;dvojdobý takt s bubienkom
+ples na zámku:trojdobý valčík;elegantný orchester v tri štvrte
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+ľudová pieseň:Tancuj, tancuj, vykrúcaj;Pec nám spadla;Po nábreží koník beží;Slovenské mamičky;A ja taká dzivočka
+koleda:Tichá noc;Do hory, do lesa, valasi;Narodil sa Kristus Pán;Dobrý pastier;Pásli ovce valasi
+pieseň zo slovenského filmu:Kto pohár smútku;V slepých uličkách;Kohútik jarabý v Pacho, hybský zbojník
+hymnická pieseň:Nad Tatrou sa blýska;Kto za pravdu horí;Hej, Slováci
+@q
+Kto napísal Karneval zvierat?|Camille Saint-Saëns|Wolfgang Amadeus Mozart|Ján Cikker|Ludwig van Beethoven
+Kto zložil rozprávku Peter a vlk?|Sergej Prokofiev|Johann Strauss|Antonio Vivaldi|Bedřich Smetana
+Ktorý nástroj predstavuje vtáčika v rozprávke Peter a vlk?|flauta|fagot|lesné rohy|tympany
+Ktoré nástroje predstavujú vlka v rozprávke Peter a vlk?|lesné rohy|husle|flauty|činely
+Ktorý nástroj predstavuje deda v rozprávke Peter a vlk?|fagot|flauta|trúbka|klavír
+Ktorý nástroj predstavuje mačku v rozprávke Peter a vlk?|klarinet|tuba|lesný roh|bubon
+Ktorý nástroj predstavuje kačku v rozprávke Peter a vlk?|hoboj|trúbka|husle|triangel

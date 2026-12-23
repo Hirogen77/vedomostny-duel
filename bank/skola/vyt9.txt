@@ -1,0 +1,42 @@
+# Moderna 20. storočia
+@s | Kto alebo čo patrí k smeru: {}? | K akému smeru patrí {}? | Čo NEPATRÍ k smeru: {}?
+expresionizmus:Edvard Munch;Ernst Ludwig Kirchner;Franz Marc;skupina Die Brücke
+fauvizmus:Henri Matisse;André Derain;divoké farby;meno podľa šeliem
+futurizmus:Umberto Boccioni;oslava rýchlosti a strojov;Filippo Tommaso Marinetti;Giacomo Balla
+suprematizmus a konštruktivizmus:Kazimir Malevič;Vladimir Tatlin;El Lissitzky;Čierny štvorec
+abstraktný expresionizmus:Jackson Pollock;Mark Rothko;liata farba na zemi;Willem de Kooning
+hyperrealizmus:Chuck Close;obraz ako fotografia;Duane Hanson;verné sochy turistov
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Paul Cézanne=ako otec moderného umenia;Paul Gauguin=obrazmi z Tahiti;Henri Matisse=vystrihovačkami Džez;Vasilij Kandinskij=prvou abstrakciou;Piet Mondrian=červeno-modro-žltými mriežkami;Jackson Pollock=kvapkanou maľbou;Mark Rothko=veľkými farebnými poľami;Frida Kahlo=autoportrétmi z Mexika;Constantin Brâncuși=Nekonečným stĺpom;Henry Moore=ležiacimi postavami s otvormi;Alberto Giacometti=tenkými vysokými postavami;Joan Miró=hravými znakmi z Katalánska;Louise Bourgeoisová=obrovským pavúkom Maman
+# Slovenské umenie
+@s | Kto na Slovensku patrí medzi významných {}? | Čím bol alebo je {}? | Kto NEPATRÍ medzi slovenských {}?
+maliarov:Martin Benka;Ľudovít Fulla;Mikuláš Galanda;Miloš Alexander Bazovský;Ester Šimerová-Martinčeková;Janko Alexy;Albín Brunovský
+sochárov:Ján Koniarek;Alojz Stróbl;Tibor Bártfay;Jozef Jankovič;Ján Kulich
+architektov:Dušan Jurkovič;Emil Belluš;Friedrich Weinwurm;Juraj Tvarožek;Milan Michal Harminc
+fotografov:Martin Martinček;Karol Plicka;Karol Kállay;Ladislav Bielik;Tibor Huszár
+@t dielo a slovenský autor | Kto je autorom diela {}? | -
+Mohyla Milana Rastislava Štefánika=Dušan Jurkovič;film Zem spieva=Karol Plicka;Muž s odhalenou hruďou pred tankom=Ladislav Bielik;Jánošík na bielom koni=Ľudovít Fulla;ilustrácie k Labyrintu sveta=Albín Brunovský;socha Svätopluka na Bratislavskom hrade=Ján Kulich;Dvaja drevorubači a tatranské krajiny=Martin Benka;budova Slovenského národného múzea v Martine=Milan Michal Harminc
+# Architektúra moderny
+@s | Čo je typické pre: {}? | Pre aký štýl je typické: {}? | Čo NIE JE typické pre: {}?
+secesiu:Modrý kostolík v Bratislave;rastlinné krivky;Ödön Lechner;Antoni Gaudí
+funkcionalizmus:ploché strechy;pásové okná;Bauhaus;forma podľa funkcie;Le Corbusier
+postmodernu:hravé citácie starých slohov;pestré farby na fasáde;Tančiaci dom v Prahe;irónia v architektúre
+historizmus:novogotický zámok;napodobňovanie starých slohov;Bojnický zámok;Budínsky parlament
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+Bauhaus=nemecká škola dizajnu a architektúry;železobetón=betón s oceľovou výstužou;mrakodrap=veľmi vysoká budova s oceľovým skeletom;urbanizmus=plánovanie mesta;brutalizmus=architektúra zo surového betónu;zelená architektúra=stavby šetrné k prírode;revitalizácia=oživenie zanedbaného miesta;fasáda=priečelie budovy;funkcia=účel stavby;ornament je zločin=výrok architekta Adolfa Loosa;menej je viac=výrok architekta Miesa van der Rohe;Škola umeleckých remesiel=slovenský Bauhaus v Bratislave
+# Nové médiá
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+digitálne umenie=umenie tvorené počítačom;interaktívne umenie=dielo reaguje na diváka;generatívne umenie=dielo podľa algoritmu;NFT=digitálny certifikát vlastníctva;3D tlač=výroba predmetu po vrstvách;virtuálna realita=umelý priestor cez okuliare;pixel art=obraz z viditeľných bodov;rastrová grafika=obraz z bodov;vektorová grafika=obraz z kriviek;RGB=miešanie farieb svetla na monitore;CMYK=farby pre tlač;GIF=krátka opakujúca sa animácia;autorské právo=ochrana diela tvorcu;Creative Commons=licencia na voľnejšie použitie;webdizajn=návrh vzhľadu stránok;photoshop=program na úpravu fotografií
+@s | Čo dostaneme pri miešaní, ak je výsledkom {}? | Čo vznikne, keď zmiešame: {}? | -
+žltá svetelná farba:červené a zelené svetlo
+biela svetelná farba:červené, zelené a modré svetlo
+purpurová svetelná farba:červené a modré svetlo
+azúrová svetelná farba:zelené a modré svetlo
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+mediálny obraz:fotografia v novinách;televízne spravodajstvo;profilová fotka;reklamný spot;mém
+tradičné umelecké dielo:olejomaľba;bronzová socha;drevoryt;tapiséria;freska v kostole
+úžitkové umenie:porcelánový servis;kreslo od dizajnéra;šperk;obal knihy;tapeta
+gýč:trpaslík v záhrade;západ slnka s jeleňom na každom hrnčeku;plastová zlatá váza;suvenír s blikajúcou Eiffelovkou
+# Dejiny umenia v čase
+@y | V ktorom roku {}? | -
+dokončil Michelangelo strop Sixtínskej kaplnky=1512;namaľoval Picasso Guernicu=1937;namaľoval van Gogh Hviezdnu noc=1889;namaľoval Munch Výkrik=1893;vznikol názov impresionizmus podľa výstavy v Paríži=1874;založili Bauhaus vo Weimare=1919;vystavil Duchamp Fontánu=1917;dokončili mohylu na Bradle=1928;založili Slovenskú národnú galériu=1948;zomrel Leonardo da Vinci=1519;zomrel Rembrandt=1669;otvorili Eiffelovu vežu=1889;otvorili Operu v Sydney=1973;dokončil Majster Pavol levočský oltár=1517;sa premietal prvý film bratov Lumièrovcov=1895

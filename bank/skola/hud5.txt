@@ -1,0 +1,27 @@
+# Hudobná reč
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+pulz=pravidelne sa opakujúci úder;metrum=pravidelné striedanie ťažkých a ľahkých dôb;rytmus=členenie tónov podľa dĺžky;tempo=rýchlosť hudby;melódia=sled tónov rôznej výšky;harmónia=súzvuk tónov a akordov;dynamika=sila zvuku;farba=charakter zvuku nástroja;tonika=základný tón stupnice;durová stupnica=stupnica s jasným veselým charakterom;molová stupnica=stupnica so smutnejším charakterom;krížik=zvýši tón o poltón;béčko=zníži tón o poltón;odrážka=zruší krížik alebo béčko;poltón=najmenšia vzdialenosť na klavíri;celý tón=dva poltóny;pentatonika=stupnica z piatich tónov;grafická partitúra=zápis hudby kresbami a znakmi;kvintakord=akord z troch tónov nad sebou
+@s | Ktoré tempo je {}? | Aké tempo označuje {}? | Ktoré tempo NIE JE {}?
+pomalé:largo;adagio;lento;grave
+stredné:andante;moderato;andantino
+rýchle:allegro;presto;vivace;prestissimo
+# Ľudové piesne a zvyky
+@s | Ktorá pieseň alebo prejav patrí k druhu: {}? | K akému druhu piesní patrí {}? | Čo NEPATRÍ k druhu piesní: {}?
+pracovné piesne:trávnice;žatevné;pastierske;priadkarské
+obradové piesne:svadobné pri čepčení;dožinkové;vynášanie Moreny;pohrebné nárekové
+rodinné piesne:uspávanky;žartovné pri krstinách;detské vyčítanky
+vojenské a zbojnícke piesne:regrútske;verbunkové;jánošíkovské
+@s | Ktorý kalendárny zvyk alebo spev patrí k {}? | Ku ktorému obdobiu patrí {}? | -
+jari:vynášanie Moreny;letečko;stavanie mája
+letu:jánske ohne;žatevné piesne
+zime:chodenie s hviezdou;Lucia;vinšovanie s betlehemom
+jeseni:oberačkové piesne;priadky
+# Nástroje a kultúry sveta
+@t nástroj a krajina alebo oblasť pôvodu | Odkiaľ pochádza alebo kde je typický nástroj {}? | -
+sitár=India;balalajka=Rusko;didgeridoo=Austrália;kastanety=Španielsko;banjo=USA;djembe=západná Afrika;panova flauta=Peru a Andy;koto=Japonsko;škótske gajdy=Škótsko;bandoneón=Argentína;buzuki=Grécko;fujara=Slovensko;alpský roh=Švajčiarsko;steel drum=Trinidad;ukulele=Havaj;gong=Čína a juhovýchodná Ázia
+@s | Ktorý Orffov nástroj je {}? | Aký Orffov nástroj je {}? | Ktorý NIE JE {}?
+rytmický:marakas;drevený blok;prstové činelky;rámový bubon;triangel;guiro
+melodický:xylofón;metalofón;zvonkohra;zobcová flauta
+# Hudba ako príbeh
+@t programová skladba a autor | Kto zložil {}? | Čo z uvedeného zložil {}?
+Štyri ročné obdobia=Antonio Vivaldi;Vltavu=Bedřich Smetana;Obrázky z výstavy=Modest Musorgskij;Karneval zvierat=Camille Saint-Saëns;Čarodejníkovho učňa=Paul Dukas;Petra a vlka=Sergej Prokofiev;Šeherezádu=Nikolaj Rimskij-Korsakov;Pastorálnu symfóniu=Ludwig van Beethoven;Peer Gynta=Edvard Grieg;Krútňavu=Eugen Suchoň;Planéty=Gustav Holst;Labutie jazero=Peter Iľjič Čajkovskij;Bolero=Maurice Ravel;Svätenie jari=Igor Stravinskij

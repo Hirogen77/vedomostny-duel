@@ -1,0 +1,28 @@
+# Dejiny hudby
+@s | Čo je typické pre obdobie: {}? | Pre ktoré obdobie je typické: {}? | Čo NIE JE typické pre obdobie: {}?
+stredovek:gregoriánsky chorál;trubadúri;latinský jednohlas;neumy
+renesancia:madrigal;Giovanni Pierluigi da Palestrina;lutna;Orlando di Lasso;motetá
+barok:generálny bas;concerto grosso;Bachove fúgy;vznik opery;Vivaldiho husľové koncerty
+klasicizmus:Haydnove kvartetá;Mozartove opery;jasná melódia so sprievodom;kladivkový klavír
+romantizmus:Chopinove mazúrky;Lisztove etudy;programová hudba;Verdiho opery;virtuózi
+impresionizmus:Claude Debussy;Maurice Ravel;náladové zvukové obrazy;More
+hudba 20. storočia:atonalita;elektroakustická hudba;minimalizmus;John Cage
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Johann Sebastian Bach=Matúšovými pašiami;Georg Friedrich Händel=Hudbou k ohňostroju;Joseph Haydn=viac ako sto symfóniami;Wolfgang Amadeus Mozart=nedokončeným Requiem;Ludwig van Beethoven=skladaním aj po strate sluchu;Fryderyk Chopin=polonézami pre klavír;Giuseppe Verdi=operou Nabucco;Richard Wagner=Prsteňom Nibelungov;Hector Berlioz=Fantastickou symfóniou;Claude Debussy=skladbou Faunovo popoludnie;Igor Stravinskij=Svätením jari;Béla Bartók=zbieraním ľudových piesní;Leoš Janáček=operou Jej pastorkyňa;Dmitrij Šostakovič=Leningradskou symfóniou;George Gershwin=Rapsódiou v modrom;Johann Nepomuk Hummel=ako klavirista narodený v Bratislave
+# Slovenská hudba
+@t slovenský skladateľ alebo interpret a dielo | Čo patrí k menu {}? | Ku ktorému menu patrí {}?
+Eugen Suchoň=Svätopluk;Ján Cikker=Vzkriesenie;Alexander Moyzes=Dolu Váhom;Mikuláš Schneider-Trnavský=Jednotný katolícky spevník;Ján Levoslav Bella=Osud a ideál;Viliam Figuš-Bystrý=Detvan;Lucia Poppová=sopranistka zo Záhorskej Vsi;Peter Dvorský=tenorista;Edita Gruberová=koloratúrna sopranistka z Rače;Sergej Kopčák=basista;Marián Varga=skupina Collegium Musicum;Dežo Ursiny=Pevnina detstva;Peter Breiner=úpravy hymien;Ondrej Lenárd=dirigent
+@s | Ktorá pieseň alebo skupina patrí k žánru: {}? | K akému žánru patrí {}? | -
+slovenský rock a pop:Elán;Modus;IMT Smile;No Name;Tublatanka
+ľudová hudba:Lúčnica;SĽUK;terchovská muzika;goralská hudba
+duchovná hudba:jednotný katolícky spevník;Tranoscius;gospelový festival Lumen
+# Stupnice a akordy
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+dominanta=piaty stupeň stupnice;subdominanta=štvrtý stupeň stupnice;tonika=prvý stupeň stupnice;predznamenanie=krížiky alebo béčka na začiatku osnovy;modulácia=prechod do inej tóniny;transpozícia=prenesenie skladby do inej výšky;konsonancia=ľubozvučný súzvuk;disonancia=napätý súzvuk;unisono=všetci hrajú rovnaké tóny;polyrytmus=rôzne rytmy súčasne;arpeggio=rozložený akord;glissando=kĺzanie po tónoch;pizzicato=brnkanie na husliach;tremolo=rýchle opakovanie tónu;ladička=pomôcka, ktorá udáva tón a;basový kľúč=kľúč pre hlboké tóny
+# Klasifikácia nástrojov
+@s | Ktorý nástroj patrí medzi {}? | Medzi čo patrí podľa vzniku zvuku {}? | Ktorý nástroj NEPATRÍ medzi {}?
+idiofóny:triangel;xylofón;zvon;kastanety;činely
+membranofóny:tympany;bongá;djembe;malý bubon
+chordofóny:gitara;harfa;cimbal;klavír;husle
+aerofóny:fujara;organ;akordeón;trombón;saxofón
+elektrofóny:syntetizátor;theremin;elektrónkový organ Hammond;digitálny sampler

@@ -1,0 +1,39 @@
+# Biblia
+@s | Čo patrí do {}? | Kam v Biblii patrí {}? | Čo NEPATRÍ do {}?
+Starého zákona:Noemova archa;Dávid a Goliáš;desať prikázaní;Abrahám;Jonáš vo veľrybe;Gedeon;prorok Izaiáš;stvorenie sveta
+Nového zákona:narodenie Ježiša;posledná večera;apoštol Pavol;Zachej;milosrdný Samaritán;Skutky apoštolov;zoslanie Ducha Svätého;vzkriesenie Lazára
+@t biblická postava a čo je o nej známe | Čo vieme o osobe {}? | O ktorej postave Biblie platí: {}?
+Noe=postavil archu pred potopou;Abrahám=otec viery, ktorému Boh sľúbil potomstvo;Mojžiš=vyviedol ľud z Egypta;Gedeon=porazil Madiánčanov s 300 mužmi;Dávid=premohol obra Goliáša prakom;Šalamún=múdry kráľ, ktorý postavil chrám;Jób=zostal verný Bohu aj v utrpení;Jonáš=bol tri dni v bruchu veľkej ryby;Izaiáš=predpovedal, že panna porodí syna Emanuela;Micheáš=predpovedal narodenie Mesiáša v Betleheme;Ján Krstiteľ=krstil v Jordáne;Lazár=Ježiš ho vzkriesil po štyroch dňoch;Marta=sestra Lazára, ktorá obsluhovala hostí;Jozef Egyptský=bratia ho predali do otroctva;Daniel=prežil v jame s levmi;Samson=mal silu vo vlasoch;Samuel=počul v noci Boží hlas
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+Biblia=svätá kniha kresťanov;evanjelium=radostná zvesť o Ježišovi;prorok=človek, ktorý hovorí v Božom mene;proroctvo=posolstvo od Boha o budúcnosti;zasľúbená zem=krajina, ktorú Boh sľúbil Izraelitom;Mesiáš=pomazaný, očakávaný Vykupiteľ;potopa=veľká záplava v čase Noema;dúha=znamenie zmluvy po potope;Emanuel=Boh s nami;vykúpenie=záchrana od hriechu skrze Ježiša;spása=večný život s Bohom;vzkriesenie=návrat zo smrti do života;súcit=spoluúčasť na bolesti iného;ekumenizmus=úsilie o jednotu kresťanov
+# Božie kráľovstvo
+@t podobenstvo a jeho posolstvo | Čo nás učí podobenstvo {}? | Ktoré podobenstvo nás učí toto: {}?
+o rozsievačovi=Božie slovo potrebuje dobré srdce;o horčičnom zrne=z malého začiatku vyrastie veľká vec;o stratenej ovci=Boh hľadá každého, kto zablúdil;o milosrdnom Samaritánovi=blížny je každý, kto potrebuje pomoc;o márnotratnom synovi=Boh odpúšťa tomu, kto sa vráti;o talentoch=treba rozvíjať svoje dary;o poklade v poli=Božie kráľovstvo je najcennejšie;o desiatich pannách=treba byť pripravený;o dome na skale=kto počúva Ježiša, stojí pevne;o kvase=dobro premieňa celý svet;o sieti=na konci sa oddelia dobrí od zlých;o nemilosrdnom sluhovi=máme odpúšťať, ako Boh odpúšťa nám
+@s | Čo Ježiš urobil v súvislosti s: {}? | S čím súvisí tento Ježišov skutok: {}? | -
+prírodou:utíšil búrku;kráčal po mori;zázračný rybolov;premenil vodu na víno
+chorobou:uzdravil slepého;očistil malomocných;postavil na nohy ochrnutého;vrátil sluch hluchému
+smrťou:vzkriesil Lazára;vzkriesil Jairovu dcéru;vzkriesil mládenca z Naimu
+hladom:rozmnožil päť chlebov;nasýtil päťtisíc ľudí;požehnal dve ryby
+# Utrpenie a nádej
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+nádej:verím, že sa uzdravím;po hádke sa zmierime;v tme zapálim sviecu;modlím sa za chorého;teším sa na nový život s Bohom
+strach:bojím sa choroby;trasiem sa pred operáciou;bojím sa samoty;mám obavu zo skúšky
+pomoc trpiacemu:navštívim chorého;podám pohár vody;sedím pri smutnom;darujem krv;modlím sa s nevládnym
+ľahostajnosť:odvrátim sa od chorého;nevšimnem si plač;poviem, nie je to moja starosť;prepnem správy o hlade
+@t sviatosť a jej význam | Čo sa deje pri sviatosti {}? | Pri ktorej sviatosti sa deje toto: {}?
+krst=stávame sa Božími deťmi;birmovanie=prijímame dary Ducha Svätého;Eucharistia=prijímame Kristovo telo;zmierenie=Boh nám odpúšťa hriechy;pomazanie chorých=chorý dostáva posilu;posvätný stav=muž sa stáva diakonom, kňazom alebo biskupom;manželstvo=muž a žena si sľúbia vernosť
+# Cirkvi a chrámy
+@s | Čo je typické pre: {}? | Pre koho je typické: {}? | Čo NIE JE typické pre: {}?
+katolícku cirkev:pápež;ruženec;spovednica;svätostánok;úcta k svätým
+evanjelickú cirkev:Martin Luther;Biblia a kázeň v strede bohoslužby;kohút na veži;Tranoscius
+pravoslávnu cirkev:ikonostas;dvojitý kríž so šikmým ramenom;patriarcha;cibuľovité kupoly
+judaizmus:synagóga;Dávidova hviezda;rabín;sobota ako sviatočný deň
+islam:mešita;minaret;Korán;polmesiac
+@t svätec a čím je známy | Čím je známy svätec alebo svätica: {}? | Ktorý svätec alebo svätica je známa týmto: {}?
+svätý Martin=rozdelil plášť so žobrákom;svätý František=miloval prírodu a chudobu;svätá Alžbeta=rozdávala chlieb chudobným;svätý Mikuláš=tajne obdarúval;svätý Cyril=zostavil slovanské písmo;svätý Metod=bol arcibiskupom Slovanov;svätý Peter=prvý pápež;svätý Pavol=apoštol pohanov;svätý Štefan=prvý mučeník;matka Tereza=slúžila chudobným v Kalkate;svätý Ján Bosco=staral sa o chlapcov z ulice;svätý Gorazd=žiak Metoda;svätý Václav=český knieža a patrón;svätá Terézia z Lisieux=malá cesta lásky
+# Modlitba
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+prosba:Daj nám dnes chlieb;Uzdrav moju babku;Pomôž mi pri skúške;Ochráň nás na ceste
+vďaka:Ďakujem za rodičov;Vďaka ti za nový deň;Ďakujem za zdravie;Vďaka za priateľov
+chvála:Sláva Bohu na výsostiach;Aký si veľký, Bože;Chváľte Pána všetky národy;Svätý, svätý, svätý
+odprosenie:Prepáč, Bože, že som klamal;Zmiluj sa nado mnou;Ľutujem svoje hriechy;Odpusť mi moju pýchu

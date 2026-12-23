@@ -1,0 +1,52 @@
+# Farba a svetlosť
+@t postup a výsledok | Čo sa stane, keď {}? | -
+pridáme do farby bielu=zosvetlí sa;pridáme do farby čiernu=stmavne;pridáme do akvarelu viac vody=bude priehľadnejšia;zmiešame doplnkové farby=vznikne hnedosivá;položíme vedľa seba červenú a zelenú=obe pôsobia výraznejšie
+@s | Ktorá farba patrí medzi {}? | Medzi aké farby patrí {}? | Ktorá farba NEPATRÍ medzi {}?
+základné farby:červená;žltá;modrá
+druhotné farby:oranžová;zelená;fialová
+nepestré farby:čierna;biela;sivá
+zemité farby:okrová;tehlová;umbra;hnedá
+@t farba a jej doplnková farba | Ktorá farba je doplnková k farbe {}? | -
+červená=zelená;modrá=oranžová;žltá=fialová;zelená=červená;oranžová=modrá;fialová=žltá
+@s | Čo má tvar telesa: {}? | Aký priestorový tvar má {}? | Čo NEMÁ tvar telesa: {}?
+kocka:hracia kocka;kockový cukor;Rubikov hlavolam
+valec:konzerva;rolka papiera;hrnček bez ucha;komín
+guľa:lopta;glóbus;pomaranč;bublina
+kužeľ:kornútok na zmrzlinu;dopravný kužeľ;indiánsky stan
+ihlan:egyptská pyramída;strecha veže so štvorcovou základňou
+kváder:tehla;škatuľa od topánok;kniha;chladnička
+# Vône, chute a umenie
+@s | Aká farba sa najčastejšie spája s chuťou: {}? | S akou chuťou sa zvyčajne spája {}? | -
+kyslá:citrónovožltá;ostrá žltozelená
+sladká:jemná ružová;krémová
+pálivá:ohnivočervená;sýta oranžová
+horká:tmavohnedá;čiernozelená
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+paketáž=balenie predmetov ako umenie;akumulácia=hromadenie rovnakých predmetov;presáž=stláčanie a lisovanie predmetov;valér=stupeň svetlosti farby;kontrast=výrazný rozdiel;scénografia=výprava javiska alebo filmu;kulisa=maľované pozadie na javisku;atribút=predmet, podľa ktorého spoznáme postavu;patrón=ochranca povolania alebo mesta;reliéf=plastický obraz vystupujúci z plochy;amfora=grécka nádoba s dvoma uchami;mýtus=príbeh o bohoch a hrdinoch;parafráza=nové stvárnenie známeho diela;rekonštrukcia=doplnenie chýbajúcich častí;zátišie=obraz neživých predmetov;krajinomaľba=obraz prírody;figúra=postava na obraze
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+Christo=balením budov do látky;Arman=hromadením predmetov;César=lisovaním áut;Leonardo da Vinci=obrazom Mona Lisa;Vincent van Gogh=obrazom Slnečnice;Pablo Picasso=obrazom Guernica;Martin Benka=obrazmi Slovenska a dedinčanov;Ľudovít Fulla=obrazom Jánošík na bielom koni;Majster Pavol z Levoče=najvyšším gotickým oltárom na svete;Andy Warhol=plechovkami polievky;Claude Monet=obrazmi lekien;Albrecht Dürer=obrazom Zajac;Dušan Kállay=ilustráciami k Alici v krajine zázrakov;Vincent Hložník=ilustráciami a grafikou
+# Antika
+@s | Ktorý znak patrí k slohu: {}? | K akému stĺpu patrí {}? | -
+dórsky stĺp:jednoduchá hlavica bez ozdôb;bez pätky
+iónsky stĺp:hlavica so závitmi;štíhly driek s volútami
+korintský stĺp:hlavica s listami akantu;najzdobnejšia hlavica
+@s | Čo patrí k umeniu a životu: {}? | Kam patrí {}? | Čo NEPATRÍ k umeniu a životu: {}?
+Grékov:Parthenón;čiernofigúrové vázy;socha Venuše Mélskej;chitón;olympijské hry
+Rimanov:Koloseum;akvadukt;tóga;víťazný oblúk;socha cisára na koni
+Egypťanov:pyramída v Gíze;busta Nefertiti;papyrus;obelisk
+# Svätci a patróni
+@t svätec a jeho atribút | Podľa čoho spoznáme na obraze: {}? | Koho na obraze spoznáme podľa tohto: {}?
+svätý Florián=vedro s vodou a horiaci dom;svätý Juraj=kôň a drak;svätý Martin=plášť a meč;svätý Peter=kľúče;svätý Urban=strapec hrozna;svätá Barbora=veža;svätá Katarína=koleso;svätý Mikuláš=tri zlaté gule;svätý Hubert=jeleň s krížom;svätý Ján Nepomucký=päť hviezd a most;svätá Cecília=organ;svätý Krištof=dieťa na pleciach
+@t patrón a koho chráni | Koho patrónom je {}? | Kto je patrónom ľudí: {}?
+svätý Florián=hasičov;svätá Barbora=baníkov;svätý Urban=vinohradníkov;svätý Hubert=poľovníkov;svätá Cecília=hudobníkov;svätý Krištof=vodičov;svätý Lukáš=maliarov
+# Architektúra, foto a film
+@s | Čo patrí do skupiny „{}“? | Do ktorej skupiny patrí {}? | Čo NEPATRÍ do skupiny „{}“?
+sakrálna stavba:kostol;kaplnka;synagóga;mešita;kláštorný chrám
+obytná stavba:rodinný dom;panelák;drevenica;vila;iglu
+obranná stavba:hrad;pevnosť;hradby;bunker;strážna veža
+dopravná stavba:most;tunel;železničná stanica;letisko
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+prostredie filmu:strašidelný les;kráľovská sála;vesmírna loď;školská trieda;pirátska loď
+filmové povolanie:režisér;kameraman;strihač;maskérka;kostymérka
+filmový žáner:komédia;rozprávka;western;dokument;detektívka
+filmová technika:kamera;reflektor;klapka;zelené plátno;mikrofón na tyči

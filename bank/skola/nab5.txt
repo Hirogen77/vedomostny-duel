@@ -1,0 +1,52 @@
+# Sväté písmo
+@s | Čo patrí medzi {}? | Kam v Biblii zaradíme: {}? | Čo NEPATRÍ medzi {}?
+päť kníh Mojžišových:Genezis;Exodus;Levitikus;Numeri;Deuteronómium
+evanjeliá:Matúš;Marek;Lukáš;Ján
+prorocké knihy:Izaiáš;Jeremiáš;Ezechiel;Daniel;Jonáš;Micheáš;Malachiáš
+listy apoštola Pavla:Rimanom;Korinťanom;Galaťanom;Efezanom;Filipanom;Solúnčanom
+múdroslovné knihy:Žalmy;Príslovia;Kniha Jób;Kazateľ;Pieseň piesní
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+Vulgáta=latinský preklad Biblie;kánon=zoznam uznaných kníh Biblie;evanjelista=autor evanjelia;žalm=biblická pieseň;Pentateuch=päť kníh Mojžišových;Apokalypsa=posledná kniha Biblie, Zjavenie;kapitola a verš=údaje, podľa ktorých hľadáme v Biblii;inšpirácia=pôsobenie Ducha Svätého na pisateľov;hebrejčina=pôvodný jazyk väčšiny Starého zákona;gréčtina=pôvodný jazyk Nového zákona;svätý Hieronym=preložil Bibliu do latinčiny
+@t symbol a evanjelista | Ktorého evanjelistu znázorňuje {}? | Aký symbol má evanjelista {}?
+okrídlený človek=Matúš;lev=Marek;býk=Lukáš;orol=Ján
+# Cyril a Metod
+@s | Čo sa týka osoby: {}? | Koho sa týka toto: {}? | Čo sa NETÝKA osoby: {}?
+Konštantín Cyril:zostavil hlaholiku;zomrel v Ríme;napísal Proglas;prezývka Filozof
+Metod:stal sa arcibiskupom;väznili ho v Bavorsku;zomrel na Veľkej Morave;vymenoval nástupcu Gorazda
+Rastislav:poslal posolstvo do Carihradu;knieža, ktoré pozvalo vierozvestcov;oslepili ho Frankovia
+svätý Bystrík:podľa tradície biskup v Nitre;uctieva sa v Považskej Bystrici;mučeník umučený pri Váhu
+@q
+V ktorom roku prišli Cyril a Metod na Veľkú Moravu?|863|907|1000|1467
+Odkiaľ pochádzali Cyril a Metod?|zo Solúna|z Ríma|z Kyjeva|z Prahy
+Do akého jazyka preložili bohoslužobné texty?|do staroslovienčiny|do latinčiny|do nemčiny|do maďarčiny
+Kedy slávime sviatok svätých Cyrila a Metoda?|5. júla|1. novembra|29. augusta|24. decembra
+Ktorý pápež schválil slovanskú liturgiu?|Hadrián II.|Ján Pavol II.|Peter|Pius X.
+Čoho sú Cyril a Metod patrónmi?|Európy|hasičov|lekárov|športovcov
+# Modlitba a Dávid
+@t biblická postava a súvislosť | Čo platí o osobe: {}? | O kom z Biblie platí: {}?
+Dávid=kráľ, ktorému sa pripisujú žalmy;Šalamún=prosil Boha o múdrosť;Goliáš=filištínsky obor;Šaul=prvý kráľ Izraela;Samuel=prorok, ktorý pomazal Dávida;Jonatán=verný priateľ Dávida;Nátan=prorok, ktorý napomenul Dávida;Absolón=syn, ktorý sa vzbúril proti Dávidovi;Betsabe=matka Šalamúna;Izai=otec Dávida
+@s | Čo je príkladom: {}? | Čo vystihuje tento príklad: {}? | Čo NIE JE príkladom: {}?
+prosba:Príď kráľovstvo tvoje;Daj mi múdre srdce;Zbav nás Zlého;Ukáž mi cestu
+nárek:Bože môj, prečo si ma opustil?;Dokedy budeš na mňa zabúdať?;Z hlbín volám k tebe;Moje slzy sú mi pokrmom
+chvála:Chváľ, duša moja, Pána;Nebesia rozprávajú o sláve Boha;Velebí moja duša Pána;Hosana na výsostiach
+vďaka:Ďakujem ti, že si ma vypočul;Oslavujte Pána, lebo je dobrý;Vďaka za dar viery;Ďakujem za odpustenie
+# Liturgický rok a chrám
+@t liturgická farba a obdobie | Kedy sa v liturgii používa {}? | Ktorá liturgická farba sa používa: {}?
+fialová farba=v advente a pôste;biela farba=na Vianoce a Veľkú noc;zelená farba=v období cez rok;červená farba=na Turíce a sviatky mučeníkov;ružová farba=na tretiu adventnú nedeľu
+@s | Čo patrí do obdobia: {}? | Do ktorého obdobia patrí {}? | Čo NEPATRÍ do obdobia: {}?
+advent:roráty;štyri sviece;očakávanie Mesiáša;svätá Lucia
+vianočné obdobie:Zjavenie Pána;Svätá rodina;polnočná omša;svätý Štefan
+pôst:Popolcová streda;krížová cesta;pokánie;fialové rúcho po 40 dní
+veľkonočné obdobie:Nanebovstúpenie Pána;paškál;Turíce;spev Aleluja
+@t časť kostola a význam | Čo je v kostole {}? | Ako sa v kostole volá {}?
+oltár=stôl obety;ambóna=miesto ohlasovania slova;svätostánok=schránka na Eucharistiu;krstiteľnica=nádoba na krstnú vodu;chór=vyvýšené miesto pre organ a spevákov;sakristia=miestnosť, kde sa oblieka kňaz;presbytérium=priestor okolo oltára;loď=priestor pre veriacich;spovednica=miesto sviatosti zmierenia;kropenička=nádobka na svätenú vodu;krypta=podzemné pohrebisko;veža=miesto so zvonmi
+# Obeta a služba
+@t osobnosť a jej význam | Čím je známa osobnosť: {}? | Ktorá osobnosť je známa týmto: {}?
+svätý Vincent de Paul=službou chudobným a zakladaním charity;matka Tereza=službou umierajúcim v Kalkate;svätá Alžbeta Uhorská=založením nemocnice pre chudobných;svätý Kamil=ošetrovaním chorých;svätý František z Assisi=životom v chudobe;svätý Damián de Veuster=službou malomocným;svätý Ján z Boha=založením rehole milosrdných bratov;svätý Maximilián Kolbe=obetovaním života v Osvienčime;Zdenka Schelingová=pomocou väzneným kňazom;svätý Don Bosco=výchovou opustených chlapcov
+@s | Čo patrí k {}? | K čomu patrí {}? | -
+službe kňaza:slávi omšu;udeľuje rozhrešenie;káže evanjelium;krstí
+službe rodičov:vychovávajú deti;živia rodinu;učia deti prvé modlitby
+službe miništranta:nosí sviece;zvoní pri premenení;podáva kňazovi vodu a víno
+službe charity:rozdáva polievku;stará sa o ľudí bez domova;navštevuje chorých doma
+@t pojem a jeho vysvetlenie | Čo znamená pojem {}? | Ktorý pojem znamená: {}?
+obeta=dar prinesený Bohu;žertva=staré slovo pre obetu;Baránok Boží=Ježiš, ktorý sa obetoval;celibát=život bez manželstva pre Božie kráľovstvo;farnosť=spoločenstvo veriacich pod vedením farára;charita=cirkevná pomoc núdznym;paliatívna starostlivosť=mierni bolesť nevyliečiteľne chorých;zasvätený život=život podľa sľubov chudoby, čistoty a poslušnosti;almužna=dar chudobnému;rehoľa=spoločenstvo mníchov alebo sestier
